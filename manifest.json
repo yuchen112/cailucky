@@ -1,0 +1,16 @@
+{
+  "windows": {
+    "version": "0.12.3",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.3/CxQ-RiftSummon-Windows-0.12.3.exe",
+    "bytes": 682167840,
+    "sha256": "b6d6d91a14c2c25cd47950b6f943bea41efe89507dc34ec256f4384522ff55cb",
+    "notes": "開機更新、Google 保持登入、完整營地配樂"
+  },
+  "android": {
+    "version": "0.12.3",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.3/CxQ-RiftSummon-Android-0.12.3.apk",
+    "bytes": 628894418,
+    "sha256": "ee7d6f075d61519c6d8c2a3e12e0ce2f13ccab4560679ec8c3e791229cbfc03f",
+    "notes": "開機更新、Google 保持登入、完整營地配樂"
+  }
+}
