@@ -1,16 +1,16 @@
 {
   "windows": {
-    "version": "0.12.3",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.3/CxQ-RiftSummon-Windows-0.12.3.exe",
-    "bytes": 682167840,
-    "sha256": "b6d6d91a14c2c25cd47950b6f943bea41efe89507dc34ec256f4384522ff55cb",
-    "notes": "開機更新、Google 保持登入、完整營地配樂"
+    "version": "0.12.5",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.5/CxQ-RiftSummon-Windows-0.12.5.exe",
+    "bytes": 682177296,
+    "sha256": "3a9803e8e1da9f9ffdb4888401a871bfd0b59b8cf1a8908c27df3d7ff88171cb",
+    "notes": "手機操作、章節滑動、退出戰鬥、金幣升級及信箱整理"
   },
   "android": {
-    "version": "0.12.3",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.3/CxQ-RiftSummon-Android-0.12.3.apk",
-    "bytes": 628894418,
-    "sha256": "ee7d6f075d61519c6d8c2a3e12e0ce2f13ccab4560679ec8c3e791229cbfc03f",
-    "notes": "開機更新、Google 保持登入、完整營地配樂"
+    "version": "0.12.5",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.5/CxQ-RiftSummon-Android-0.12.5.apk",
+    "bytes": 628902610,
+    "sha256": "51d9f3a6cb99762ce58f2dcbd81197cbe38f7d076af79a36258604eb2915f794",
+    "notes": "手機操作、章節滑動、退出戰鬥、金幣升級及信箱整理"
   }
 }
