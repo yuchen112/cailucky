@@ -35,8 +35,8 @@
     "cover": "assets/game-covers/redrawn-20261008/fairytale-defense-thumb.webp?v=20261008-polish3",
     "description": "集結英雄與部隊，守護童話世界。",
     "group": "官網遊戲",
-    "width": 16,
-    "height": 9,
+    "width": 9,
+    "height": 16,
     "open": true
   },
   {
@@ -87,7 +87,8 @@
     "group": "官網遊戲",
     "width": 16,
     "height": 9,
-    "open": true
+    "open": false,
+      "status": "手遊開發中"
   },
   {
     "name": "CxQ 心境織境",
