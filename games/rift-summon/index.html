@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#141022">
-  <meta name="description" content="CxQ 裂界召喚手遊製作中。搶先看看全新橫向卡牌戰鬥、英雄編隊與符文。">
+  <meta name="description" content="CxQ 裂界召喚手遊製作中。了解橫向回合制卡牌戰鬥、99 章冒險、每日秘境、召喚與隊伍養成。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="CxQ 裂界召喚｜手遊製作中">
-  <meta property="og:description" content="探索全新手遊版的英雄編隊、符文與卡牌戰鬥。">
-  <meta property="og:image" content="https://yuchen112.github.io/cailucky/games/rift-summon/mobile-preview/cover.webp">
+  <meta property="og:description" content="探索全新手遊版的橫向卡牌戰鬥、99 章冒險、每日秘境與隊伍養成。">
+  <meta property="og:image" content="https://yuchen112.github.io/cailucky/games/rift-summon/mobile-preview/game-poster.webp">
   <title>CxQ 裂界召喚｜手遊製作中</title>
   <link rel="icon" href="../../favicon.ico">
-  <link rel="stylesheet" href="mobile-preview/intro.css?v=1">
+  <link rel="stylesheet" href="mobile-preview/intro.css?v=2">
 </head>
 <body>
   <header class="cover">
@@ -26,21 +26,71 @@
       <a class="preview-link" href="#preview">查看手遊開發畫面 <span aria-hidden="true">↓</span></a>
     </div>
   </header>
-  <main class="shell" id="preview">
+  <main class="shell intro" id="preview">
     <div class="section-head">
       <h2>手遊開發畫面</h2>
-      <p>以下為新版開發畫面，內容將隨製作調整。</p>
+      <p>《CxQ 裂界召喚》是一款橫向回合制卡牌冒險遊戲。從星隙觀測站出發，收集英雄、卡牌與符文，組成能應對不同關卡的隊伍。</p>
     </div>
-    <div class="features">
-      <figure>
-        <img src="mobile-preview/battle.webp" alt="新版橫向卡牌戰場上，符文晶鏡顯示觸發成功" loading="lazy">
-        <figcaption><h3>橫向卡牌戰鬥</h3><p>部署手牌，掌握技能與符文的觸發時機，為下一回合保留選擇。</p></figcaption>
-      </figure>
-      <figure>
-        <img src="mobile-preview/lineup.webp" alt="新版編隊畫面中可挑選英雄、卡牌和符文" loading="lazy">
-        <figcaption><h3>英雄、卡牌與符文</h3><p>選擇出戰英雄，調整卡牌出戰順序，搭配符文組成自己的隊伍。</p></figcaption>
-      </figure>
-    </div>
+    <nav class="contents" aria-label="遊戲內容">
+      <a href="#combat">戰鬥玩法</a><a href="#adventure">冒險與秘境</a><a href="#summon">召喚與養成</a><a href="#journey">新手旅程</a><a href="#account">帳號與信箱</a>
+    </nav>
+
+    <section class="game-section" id="combat" aria-labelledby="combat-title">
+      <div class="section-head">
+        <h2 id="combat-title">一場戰鬥怎麼玩</h2>
+        <p>先看敵方配置，再決定帶誰上場。戰鬥以回合推進，每回合都能依敵方戰線重新安排出牌。</p>
+      </div>
+      <ol class="steps">
+        <li><h3>編隊備戰</h3><p>挑選出戰英雄，安排牌組順序，搭配兩個符文。出戰前可查看敵方英雄、卡牌等級與技能效果。</p></li>
+        <li><h3>部署手牌</h3><p>等卡牌的部署倒數結束，將它放上戰線。按下「進攻」前，可以收回本回合剛放上的牌重新部署；長按卡牌可查看效果。</p></li>
+        <li><h3>回合交鋒</h3><p>按下進攻後結算交鋒。觀察生命、護盾與效果狀態，點擊上方符文可查看觸發條件。戰鬥中可切換倍速或查看戰報。</p></li>
+      </ol>
+      <div class="features">
+        <figure><a href="mobile-preview/battle.webp"><img src="mobile-preview/battle.webp" alt="橫向戰場的符文晶鏡顯示觸發成功" loading="lazy" width="1120" height="630"></a><figcaption><h3>橫向卡牌戰鬥</h3><p>手牌、戰線、英雄生命與符文狀態集中在同一個畫面。</p></figcaption></figure>
+        <figure><a href="mobile-preview/lineup.webp"><img src="mobile-preview/lineup.webp" alt="編隊畫面可挑選英雄、卡牌和符文" loading="lazy" width="1120" height="630"></a><figcaption><h3>英雄、卡牌與符文</h3><p>可保存三組隊伍，依關卡更換配置，也能在演練場測試牌組。</p></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="game-section split" id="adventure" aria-labelledby="adventure-title">
+      <div>
+        <h2 id="adventure-title">主線冒險與每日秘境</h2>
+        <dl class="game-facts"><div><dt>主線章節</dt><dd>99</dd></div><div><dt>主線關卡</dt><dd>396</dd></div><div><dt>每日秘境</dt><dd>4 座</dd></div></dl>
+        <p>沿主線從斷橋哨站一路推進，每章包含四關與章末守將。關卡可查看敵方配置及獎勵。</p>
+        <p>四座每日秘境各有十層。熔金寶庫提供金幣、星晶裂谷提供鑽石、星火藏書塔提供經驗素材、秘技典藏庫提供技能強化素材。符合條件的關卡可掃蕩。</p>
+      </div>
+      <figure><a href="mobile-preview/vault-preview.webp"><img src="mobile-preview/vault-preview.webp" alt="新版每日秘境的關卡與獎勵畫面" loading="lazy" width="1120" height="630"></a><figcaption><h3>每日秘境</h3><p>依隊伍目前所需的資源，選擇不同秘境挑戰。</p></figcaption></figure>
+    </section>
+
+    <section class="game-section split" id="summon" aria-labelledby="summon-title">
+      <div>
+        <h2 id="summon-title">召喚、收藏與養成</h2>
+        <ul class="feature-list">
+          <li><strong>召喚</strong><span>英雄、卡牌、符文各有召喚池。金幣和鑽石可用於相應召喚，支援單抽、十連、逐件揭曉與全部揭曉。</span></li>
+          <li><strong>背包與圖鑑</strong><span>背包管理已取得的物品，圖鑑查看角色與卡牌資料。背包可依名稱、品階與取得順序等條件查找。</span></li>
+          <li><strong>強化與突破</strong><span>用材料提升等級和效果，卡牌還可使用同名卡突破。每張卡分開保存養成進度。</span></li>
+          <li><strong>星鑄工坊</strong><span>將符合條件的多餘卡牌分解成碎片，再到工坊兌換指定卡牌。</span></li>
+        </ul>
+      </div>
+      <figure><a href="mobile-preview/summon-preview.webp"><img src="mobile-preview/summon-preview.webp" alt="新版召喚大廳，畫面包含英雄、卡牌及符文召喚選項" loading="lazy" width="1120" height="630"></a><figcaption><h3>召喚大廳</h3><p>在召喚前查看機率與保底進度。</p></figcaption></figure>
+    </section>
+
+    <section class="game-section split" id="journey" aria-labelledby="journey-title">
+      <div>
+        <h2 id="journey-title">新手教學跟著章節走</h2>
+        <p>選擇第一位英雄後，隨第一章的關卡逐步學會部署、編隊和搭配符文。新手旅程會依序引導英雄、卡牌、符文各一次鑽石十連，再準備迎戰章末守將。</p>
+        <p>營地是冒險的起點，可從這裡前往召喚、編隊、圖鑑、背包、星鑄工坊，以及主線與每日秘境。</p>
+      </div>
+      <figure><a href="mobile-preview/camp-preview.webp"><img src="mobile-preview/camp-preview.webp" alt="新版營地上可進入主線、每日秘境、召喚與編隊" loading="lazy" width="1120" height="630"></a><figcaption><h3>星隙觀測站</h3><p>回到營地整理隊伍，決定下一段冒險。</p></figcaption></figure>
+    </section>
+
+    <section class="game-section account" id="account" aria-labelledby="account-title">
+      <h2 id="account-title">登入、存檔與遊戲設定</h2>
+      <div class="features">
+        <div><h3>訪客與 Google 登入</h3><p>訪客進度存於裝置，遊戲內也可綁定 Google 帳號。Google 登入支援保持工作階段與雲端存檔。</p></div>
+        <div><h3>官方信箱與遊玩設定</h3><p>Google 登入後可讀取官方通知及領取信件附件。設定可調整音樂、音效、營地曲目、戰鬥倍速與動效。</p></div>
+      </div>
+      <p class="development-note"><strong>手遊製作中</strong><span>圖片為新版遊戲開發畫面。功能、數值及正式上架資訊以後續公告為準。</span></p>
+    </section>
   </main>
   <footer class="shell"><span>CxQ 裂界召喚</span><a href="../../">返回 CxQ official</a></footer>
 </body>

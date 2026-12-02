@@ -36,3 +36,34 @@ footer{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;border
   main{padding-block:24px 48px}
   .features{grid-template-columns:1fr}
 }
+.intro .section-head p{max-width:70ch}
+.contents{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 12px}
+.contents a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);border-bottom:1px solid var(--rule)}
+.contents a:hover,.contents a:focus-visible{color:var(--paper)}
+.game-section{padding-block:52px;border-bottom:1px solid var(--rule);scroll-margin-top:16px}
+.game-section:last-child{border-bottom:0;padding-bottom:0}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 30px;margin:0 0 30px;padding-left:1.4em}
+.steps li{padding-left:4px}
+.steps li::marker{color:var(--gold);font-weight:700}
+.steps p,.split p,.account p{color:var(--soft)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 38px;align-items:center}
+.game-facts{display:flex;flex-wrap:wrap;gap:12px 27px;margin:20px 0}
+.game-facts div{display:flex;flex-direction:column-reverse}
+.game-facts dt{font-size:.95rem;color:var(--soft)}
+.game-facts dd{margin:0;color:var(--gold);font-size:1.65rem;font-weight:700;line-height:1.2}
+.feature-list{margin:15px 0 0;padding:0;list-style:none}
+.feature-list li{padding:8px 0;border-bottom:1px solid #57445f66}
+.feature-list li:last-child{border-bottom:0}
+.feature-list strong{display:block;color:var(--gold)}
+.feature-list span{color:var(--soft)}
+.account .features{margin-top:23px}
+.development-note{margin:24px 0 0;padding:15px 0 0;border-top:1px solid var(--rule)}
+.development-note strong{display:block;color:var(--gold)}
+figure a{display:block;border-radius:8px}
+figure a:hover img{border-color:var(--gold)}
+@media(max-width:680px){
+ .game-section{padding-block:34px}
+ .steps,.split{grid-template-columns:1fr}
+ .steps{gap:0}
+ .contents{column-gap:14px}
+}
