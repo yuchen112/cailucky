@@ -1,20 +1,20 @@
 {
   "windows": {
-    "version": "0.12.7",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.7/CxQ-RiftSummon-Windows-0.12.7.exe",
-    "bytes": 682195680,
-    "sha256": "9ba2441746a3a604fa104bcec05d85d08d79392eb955eb250d4e7c9fff0e660a",
-    "notes": "主線與每日秘境選關、戰鬥與結算、手機背包篩選、Android 登入返回遊戲。"
+    "version": "0.12.8",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.8/CxQ-RiftSummon-Windows-0.12.8.exe",
+    "bytes": 682210016,
+    "sha256": "e38352404f216d8119792fffbfa4a0e59c7bc2ed2d67259ff4d910384a776a52",
+    "notes": "新版卡牌培養、同名收藏、符文實戰說明、手機編隊與全介面文字及按鈕調整。"
   },
   "android": {
-    "version": "0.12.7",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.7/CxQ-RiftSummon-Android-0.12.7.apk",
-    "bytes": 628923241,
-    "sha256": "4e905c205fd4938a256d253f12465b93b9c495acb9a234b912e232b5d0fb8e61",
-    "notes": "主線與每日秘境選關、戰鬥與結算、手機背包篩選、Android 登入返回遊戲。"
+    "version": "0.12.8",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.8/CxQ-RiftSummon-Android-0.12.8.apk",
+    "bytes": 628935529,
+    "sha256": "77eb7fae26b7e51742f7350297c717f0e467737c405d5e9c281817098547445e",
+    "notes": "新版卡牌培養、同名收藏、符文實戰說明、手機編隊與全介面文字及按鈕調整。"
   },
   "resources": {
-    "base_version": "0.12.7",
+    "base_version": "0.12.8",
     "files": {
       "art/command-accept.webp": {
         "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.6/2177927c86675f7d8018441c0080bd7ffb228d350af651133b30aaeeee93500a.webp",
