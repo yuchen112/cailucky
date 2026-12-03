@@ -1,20 +1,20 @@
 {
   "windows": {
-    "version": "0.12.8",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.8/CxQ-RiftSummon-Windows-0.12.8.exe",
-    "bytes": 682210016,
-    "sha256": "e38352404f216d8119792fffbfa4a0e59c7bc2ed2d67259ff4d910384a776a52",
-    "notes": "新版卡牌培養、同名收藏、符文實戰說明、手機編隊與全介面文字及按鈕調整。"
+    "version": "0.12.9",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.9/CxQ-RiftSummon-Windows-0.12.9.exe",
+    "bytes": 682215344,
+    "sha256": "e44122da7c96276091a8ff3f6036628e1b90cd35eb1080c89059602430bf9dda",
+    "notes": "卡牌等級與效果等級同頁直接操作、實際效果變化預覽與批次培養。"
   },
   "android": {
-    "version": "0.12.8",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.8/CxQ-RiftSummon-Android-0.12.8.apk",
-    "bytes": 628935529,
-    "sha256": "77eb7fae26b7e51742f7350297c717f0e467737c405d5e9c281817098547445e",
-    "notes": "新版卡牌培養、同名收藏、符文實戰說明、手機編隊與全介面文字及按鈕調整。"
+    "version": "0.12.9",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.9/CxQ-RiftSummon-Android-0.12.9.apk",
+    "bytes": 628943721,
+    "sha256": "18a3da79429450ee6f31708adc749fe00afd9cae3820a603ad7f94c52a8f1ed3",
+    "notes": "卡牌等級與效果等級同頁直接操作、實際效果變化預覽與批次培養。"
   },
   "resources": {
-    "base_version": "0.12.8",
+    "base_version": "0.12.9",
     "files": {
       "art/command-accept.webp": {
         "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.6/2177927c86675f7d8018441c0080bd7ffb228d350af651133b30aaeeee93500a.webp",
