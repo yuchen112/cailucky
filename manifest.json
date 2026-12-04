@@ -1,17 +1,17 @@
 {
   "windows": {
-    "version": "0.12.9",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.9/CxQ-RiftSummon-Windows-0.12.9.exe",
-    "bytes": 682215344,
-    "sha256": "e44122da7c96276091a8ff3f6036628e1b90cd35eb1080c89059602430bf9dda",
-    "notes": "卡牌等級與效果等級同頁直接操作、實際效果變化預覽與批次培養。"
+    "sha256": "4aad2d806c106366ec1f8b02e884e8240952ef7f6cb03520db018ffeebe2d0cf",
+    "version": "0.13.1",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.1/CxQ-RiftSummon-Windows-0.13.1.exe",
+    "notes": "重製按鈕、商店與詳情美術，加入全十位英雄專屬展示框及八種品階卡框，改善新手引導、出戰準備與戰鬥觸控，更新勝敗結算。",
+    "bytes": 719619920
   },
   "android": {
-    "notes": "圖鑑式自選與指定領取、好運值商店與召喚包、營地重排、章節滑動、六池雙演出與三座秘境專屬戰場。",
-    "version": "0.13.0",
-    "sha256": "7a8aadd6f4267d3acef8cb2723fd3afe05ba743f8fae89e39f27a9084ee212e9",
-    "bytes": 647408705,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.0/CxQ-RiftSummon-Android-0.13.0.apk"
+    "sha256": "7740499080bbfa2b249cf7c67081e0a5afbf74d99f6ea89cdae5515f29282398",
+    "version": "0.13.1",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.1/CxQ-RiftSummon-Android-0.13.1.apk",
+    "notes": "重製按鈕、商店與詳情美術，加入全十位英雄專屬展示框及八種品階卡框，改善新手引導、出戰準備與戰鬥觸控，更新勝敗結算。",
+    "bytes": 666451896
   },
   "resources": {
     "base_version": "0.12.9",
