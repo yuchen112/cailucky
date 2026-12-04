@@ -7,11 +7,11 @@
     "bytes": 719619920
   },
   "android": {
-    "sha256": "7740499080bbfa2b249cf7c67081e0a5afbf74d99f6ea89cdae5515f29282398",
-    "version": "0.13.1",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.1/CxQ-RiftSummon-Android-0.13.1.apk",
-    "notes": "重製按鈕、商店與詳情美術，加入全十位英雄專屬展示框及八種品階卡框，改善新手引導、出戰準備與戰鬥觸控，更新勝敗結算。",
-    "bytes": 666451896
+    "sha256": "c8735a2468f389c45b4cbb94c39c1840e9249570b252e2e071857071826262a6",
+    "notes": "重繪八種品階卡框與角色適框，更新戰鬥狀態疊層、收藏排序與介面美術，修正召喚影片破圖。",
+    "bytes": 650655662,
+    "version": "0.13.2",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.2/CxQ-RiftSummon-Android-0.13.2.apk"
   },
   "resources": {
     "base_version": "0.12.9",
