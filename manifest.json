@@ -7,11 +7,11 @@
     "notes": "卡牌等級與效果等級同頁直接操作、實際效果變化預覽與批次培養。"
   },
   "android": {
-    "version": "0.12.9",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.12.9/CxQ-RiftSummon-Android-0.12.9.apk",
-    "bytes": 628943721,
-    "sha256": "18a3da79429450ee6f31708adc749fe00afd9cae3820a603ad7f94c52a8f1ed3",
-    "notes": "卡牌等級與效果等級同頁直接操作、實際效果變化預覽與批次培養。"
+    "notes": "圖鑑式自選與指定領取、好運值商店與召喚包、營地重排、章節滑動、六池雙演出與三座秘境專屬戰場。",
+    "version": "0.13.0",
+    "sha256": "7a8aadd6f4267d3acef8cb2723fd3afe05ba743f8fae89e39f27a9084ee212e9",
+    "bytes": 647408705,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.0/CxQ-RiftSummon-Android-0.13.0.apk"
   },
   "resources": {
     "base_version": "0.12.9",
