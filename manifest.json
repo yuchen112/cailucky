@@ -1,17 +1,17 @@
 {
   "windows": {
-    "notes": "重繪八種品階卡框與角色適框，統一攻擊、生命、護盾三格，改善戰鬥狀態疊層與讀數。更新背包、圖鑑、編隊、工坊、信箱與演練場美術，記住收藏排序，並修正召喚影片破圖。",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.2/CxQ-RiftSummon-Windows-0.13.2.exe",
-    "bytes": 703676280,
-    "version": "0.13.2",
-    "sha256": "9070d4bc5548e19ffd6c7fc41c91b10082aa39046b5419ce6276241e33699f1c"
+    "sha256": "eedd13456ea07aa7361476393a542db7c6af1dc953f5c7d7f2199635076f9ddf",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.3/CxQ-RiftSummon-Windows-0.13.3.exe",
+    "bytes": 703677976,
+    "version": "0.13.3",
+    "notes": "調整卡牌插畫入框，移除兩側重複填圖，逐張檢查 152 張卡牌及 4 種召喚物，並微調個別構圖。"
   },
   "android": {
-    "notes": "重繪八種品階卡框與角色適框，統一攻擊、生命、護盾三格，改善戰鬥狀態疊層與讀數。更新背包、圖鑑、編隊、工坊、信箱與演練場美術，記住收藏排序，並修正召喚影片破圖。",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.2/CxQ-RiftSummon-Android-0.13.2.apk",
-    "bytes": 650655662,
-    "version": "0.13.2",
-    "sha256": "c8735a2468f389c45b4cbb94c39c1840e9249570b252e2e071857071826262a6"
+    "sha256": "52916999b580aef8d75470f7724ca9ce09a07f0d5fa825363d6ac9e19e0c69b8",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.3/CxQ-RiftSummon-Android-0.13.3.apk",
+    "bytes": 650659758,
+    "version": "0.13.3",
+    "notes": "調整卡牌插畫入框，移除兩側重複填圖，逐張檢查 152 張卡牌及 4 種召喚物，並微調個別構圖。"
   },
   "resources": {
     "base_version": "0.12.9",
