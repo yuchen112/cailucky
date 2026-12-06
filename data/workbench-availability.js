@@ -8,7 +8,7 @@
     .then(response => response.ok ? response.json() : [])
     .then(catalog => {
       if (!Array.isArray(catalog)) return;
-      const blocked = new Set(catalog.filter(game => game && game.open === false && typeof game.path === 'string')
+      const blocked = new Set(catalog.filter(game => game && game.open === false && game.siteOpen !== true && typeof game.path === 'string')
         .map(game => new URL(game.path, site)).filter(url => url.origin === site.origin).map(key));
       if (!blocked.size) return;
       function update() {

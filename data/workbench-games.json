@@ -77,7 +77,7 @@
     "group": "官網遊戲",
     "width": 0,
     "height": 0,
-    "open": false
+    "open": true
   },
   {
     "name": "CxQ 裂界召喚",
@@ -88,7 +88,8 @@
     "width": 16,
     "height": 9,
     "open": false,
-      "status": "手遊開發中"
+    "siteOpen": true,
+    "status": "手遊開發中"
   },
   {
     "name": "CxQ 心境織境",
