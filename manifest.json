@@ -1,17 +1,17 @@
 {
   "windows": {
-    "sha256": "eedd13456ea07aa7361476393a542db7c6af1dc953f5c7d7f2199635076f9ddf",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.3/CxQ-RiftSummon-Windows-0.13.3.exe",
-    "bytes": 703677976,
-    "version": "0.13.3",
-    "notes": "調整卡牌插畫入框，移除兩側重複填圖，逐張檢查 152 張卡牌及 4 種召喚物，並微調個別構圖。"
+    "notes": "重製英雄、卡牌與符文的金幣及鑽石召喚短片，單抽與十連各自編排。十連支援逐一揭曉、全部揭曉及再次十連。",
+    "version": "0.13.4",
+    "sha256": "14be658a99468890698e9845f2e680c2b5a9f2f2edadb1698ba9912dcdda8c6b",
+    "bytes": 605360744,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.4/CxQ-RiftSummon-Windows-0.13.4.exe"
   },
   "android": {
-    "sha256": "52916999b580aef8d75470f7724ca9ce09a07f0d5fa825363d6ac9e19e0c69b8",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.3/CxQ-RiftSummon-Android-0.13.3.apk",
-    "bytes": 650659758,
-    "version": "0.13.3",
-    "notes": "調整卡牌插畫入框，移除兩側重複填圖，逐張檢查 152 張卡牌及 4 種召喚物，並微調個別構圖。"
+    "notes": "重製英雄、卡牌與符文的金幣及鑽石召喚短片，單抽與十連各自編排。十連支援逐一揭曉、全部揭曉及再次十連。",
+    "version": "0.13.4",
+    "sha256": "3dad217b8b427abac1f030b057aeee638df6d0e05440ac373ec9834900958555",
+    "bytes": 552699192,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.4/CxQ-RiftSummon-Android-0.13.4.apk"
   },
   "resources": {
     "base_version": "0.12.9",
