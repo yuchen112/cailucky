@@ -1,17 +1,17 @@
 {
   "windows": {
-    "notes": "重製英雄、卡牌與符文的金幣及鑽石召喚短片，單抽與十連各自編排。十連支援逐一揭曉、全部揭曉及再次十連。",
-    "version": "0.13.4",
-    "sha256": "14be658a99468890698e9845f2e680c2b5a9f2f2edadb1698ba9912dcdda8c6b",
-    "bytes": 605360744,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.4/CxQ-RiftSummon-Windows-0.13.4.exe"
+    "notes": "圖鑑新增卡牌升級預覽，支援獨立調整卡牌與效果等級並比較素質。調整八品階卡牌和英雄牌面文字的字級及對位。",
+    "bytes": 733253864,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.5/CxQ-RiftSummon-Windows-0.13.5.exe",
+    "sha256": "25a8940b93c1dc0998da7454fad4afbdbe330154ab20d1b3d1f026b8229bb30b",
+    "version": "0.13.5"
   },
   "android": {
-    "notes": "重製英雄、卡牌與符文的金幣及鑽石召喚短片，單抽與十連各自編排。十連支援逐一揭曉、全部揭曉及再次十連。",
-    "version": "0.13.4",
-    "sha256": "3dad217b8b427abac1f030b057aeee638df6d0e05440ac373ec9834900958555",
-    "bytes": 552699192,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.4/CxQ-RiftSummon-Android-0.13.4.apk"
+    "notes": "圖鑑新增卡牌升級預覽，支援獨立調整卡牌與效果等級並比較素質。調整八品階卡牌和英雄牌面文字的字級及對位。",
+    "bytes": 679477048,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.5/CxQ-RiftSummon-Android-0.13.5.apk",
+    "sha256": "742e56116997699cf11e191bc6e443a538271ede3b60929443135db4718007ca",
+    "version": "0.13.5"
   },
   "resources": {
     "base_version": "0.12.9",
