@@ -29,7 +29,22 @@ article p,li,p{margin:.45rem 0}
 article,details{background:#fff;border:1px solid #e6d7ed;border-radius:16px;padding:18px 22px}
 .tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .tool-grid a{display:inline-block;margin-top:5px;font-weight:650}
-.guide-stack{display:grid;gap:10px}
+.guide-stack{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.guide-shot{margin:1rem 0 0}
+.guide-shot-link{display:block;width:fit-content;max-width:100%;margin-inline:auto;border-radius:12px;cursor:zoom-in}
+.guide-shot-frame{position:relative;display:block;width:var(--shot-width);max-width:100%;border:1px solid #e6d7ed;border-radius:12px;background:#f7f1fb}
+.guide-shot-frame img{display:block;width:100%;height:auto;border-radius:inherit}
+.guide-shot-spot{position:absolute;left:var(--shot-x);top:var(--shot-y);width:var(--shot-w);height:var(--shot-h);border:2px solid #63368a;border-radius:5px;box-shadow:0 0 0 1px #fff;pointer-events:none}
+.guide-shot-number{position:absolute;top:0;left:0;transform:translate(-42%,-46%);display:grid;place-items:center;width:24px;height:24px;border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 1px #593183;background:#593183;color:#fff;font-size:14px;font-weight:750;line-height:1}
+.guide-shot figcaption{margin-top:.7rem}
+.guide-viewer{width:min(1040px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid #d9c5e5;border-radius:16px;color:inherit;background:#fffcff}
+.guide-viewer::backdrop{background:#20102bbc}
+.guide-viewer-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid #e6d7ed}
+.guide-viewer-bar h2{margin:0;font-size:clamp(18px,4vw,24px)}
+.guide-viewer-bar button{min-height:44px;padding:4px 12px;border:1px solid #ccb5db;border-radius:8px;background:#fff;color:#593183;cursor:pointer;white-space:nowrap}
+.guide-viewer-stage{max-height:64dvh;overflow:auto;padding:12px}
+.guide-viewer-stage .guide-shot-frame{width:min(var(--shot-width),960px);max-width:none;margin-inline:auto}
+.guide-viewer-notes{padding:0 16px 12px}
 article[id]{scroll-margin-top:16px}
 ol{padding-inline-start:1.4rem;margin:.45rem 0}
 summary{cursor:pointer;font-weight:650}

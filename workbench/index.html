@@ -7,8 +7,9 @@
 <meta name="description" content="認識 CxQ 工作台。從匯入影片開始，學會多軌剪輯、本機字幕和匯出 MP4／SRT，並查看影音下載、轉檔、AI 影像增強和電腦管理指南。">
 <title>CxQ 工作台｜介紹與使用指南</title>
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="guide.css">
+<link rel="stylesheet" href="guide.css?v=guide-shots">
 <script defer src="download.js"></script>
+<script defer src="guide-images.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">跳至主要內容</a>
@@ -50,6 +51,7 @@
  <section id="video-guide" aria-labelledby="video-guide-title">
   <h2 id="video-guide-title">第一次剪輯，從一支影片開始</h2>
   <p>用已開通影音工具的帳號登入，從側欄選「剪輯與字幕」，或按首頁的「開啟剪輯」。</p>
+  <p>以下是使用自製練習影片的實際操作畫面。點圖可放大，手機可在放大圖內左右滑動。</p>
   <div class="guide-stack">
    <article id="editor-import">
     <h3>匯入素材與設定畫面</h3>
@@ -66,6 +68,25 @@
      <li>展開「素材與精確調整」，用「加入配樂」、「加入旁白」或「加入音效」放入音檔。拖動片段改變出現的時間，再調整原聲和各軌音量。要另存主素材原聲時，按「分離原聲 WAV」。</li>
     </ol>
     <p>剪掉主影片片段時，後面的素材和字幕會隨時間軸調整。下次要接著剪，請按「儲存專案」並保留原始素材，之後從「開啟專案」回到編輯。</p>
+    <figure class="guide-shot">
+     <a class="guide-shot-link" href="guide-images/timeline.png" data-title="多軌時間軸" aria-label="放大多軌時間軸截圖">
+      <span class="guide-shot-frame" style="--shot-width:1120px">
+       <img src="guide-images/timeline.png" width="1120" height="896" alt="實際 CxQ 工作台 0.7.24 的多軌剪輯畫面，主影片為自製幾何圖形，時間軸上可見疊加、配樂、旁白和音效。" loading="lazy" decoding="async">
+      <span class="guide-shot-spot" style="--shot-x:28.661%;--shot-y:69.978%;--shot-w:66.875%;--shot-h:2.679%" aria-hidden="true"><span class="guide-shot-number">1</span></span>
+      <span class="guide-shot-spot" style="--shot-x:31.25%;--shot-y:63.616%;--shot-w:10.982%;--shot-h:3.795%" aria-hidden="true"><span class="guide-shot-number">2</span></span>
+      <span class="guide-shot-spot" style="--shot-x:42.232%;--shot-y:46.875%;--shot-w:10.625%;--shot-h:4.576%" aria-hidden="true"><span class="guide-shot-number">3</span></span>
+      <span class="guide-shot-spot" style="--shot-x:42.589%;--shot-y:75.558%;--shot-w:29.821%;--shot-h:3.013%" aria-hidden="true"><span class="guide-shot-number">4</span></span>
+      </span>
+     </a>
+     <figcaption>
+      <ol>
+      <li><strong>時間尺</strong> 點一下定位，或按住拖曳選取要剪的範圍。</li>
+      <li><strong>分割或刪除選取</strong> 在播放位置分割主影片，或刪除剛選取的範圍。</li>
+      <li><strong>加入圖片／影片</strong> 加入疊加素材，再到預覽拖曳位置或拉右下角調大小。</li>
+      <li><strong>多軌素材片段</strong> 在疊加、配樂、旁白或音效軌拖移片段，調整出現時間。</li>
+      </ol>
+     </figcaption>
+    </figure>
    </article>
    <article id="editor-subtitles">
     <h3>產生本機字幕與校稿</h3>
@@ -75,6 +96,25 @@
      <li>按「播放選取句」核對文字和時間，必要時拆句或與下一句合併。繁中與英文是獨立軌道。辨識會寫入原文，另一語字幕可用「匯入 SRT」加到對應軌道，再用「雙軌預覽」一起檢查。</li>
     </ol>
     <p>第一次辨識需連網下載約 <strong>148 MB</strong> 的模型。模型備妥後，辨識在電腦本機完成，音訊無須上傳。</p>
+    <figure class="guide-shot">
+     <a class="guide-shot-link" href="guide-images/subtitles.png" data-title="字幕辨識與校稿" aria-label="放大字幕辨識與校稿截圖">
+      <span class="guide-shot-frame" style="--shot-width:1456px">
+       <img src="guide-images/subtitles.png" width="1456" height="866" alt="實際 CxQ 工作台 0.7.24 字幕校稿畫面，右側顯示辨識選項、播放按鈕和自寫的練習字幕。" loading="lazy" decoding="async">
+      <span class="guide-shot-spot" style="--shot-x:64.354%;--shot-y:13.395%;--shot-w:25%;--shot-h:4.734%" aria-hidden="true"><span class="guide-shot-number">1</span></span>
+      <span class="guide-shot-spot" style="--shot-x:89.354%;--shot-y:13.395%;--shot-w:4.945%;--shot-h:4.619%" aria-hidden="true"><span class="guide-shot-number">2</span></span>
+      <span class="guide-shot-spot" style="--shot-x:69.712%;--shot-y:21.363%;--shot-w:5.907%;--shot-h:4.042%" aria-hidden="true"><span class="guide-shot-number">3</span></span>
+      <span class="guide-shot-spot" style="--shot-x:64.698%;--shot-y:40.069%;--shot-w:31.044%;--shot-h:3.926%" aria-hidden="true"><span class="guide-shot-number">4</span></span>
+      </span>
+     </a>
+     <figcaption>
+      <ol>
+      <li><strong>字幕軌、辨識語言與來源</strong> 選擇要寫入的字幕軌、原文語言和用來辨識的音訊。</li>
+      <li><strong>辨識字幕</strong> 選好來源後，按這裡在本機產生字幕。</li>
+      <li><strong>播放選取句</strong> 點選一列字幕再按播放，核對文字和時間。</li>
+      <li><strong>待確認的字幕列</strong> 依需要修改開始時間、結束時間或字幕文字。</li>
+      </ol>
+     </figcaption>
+    </figure>
    </article>
    <article id="editor-export">
     <h3>匯出 MP4 或字幕檔</h3>
@@ -83,6 +123,25 @@
      <li>要交付影片，勾選「MP4 影片」。要讓字幕固定顯示在畫面上，再勾「燒錄字幕到影片」，選繁中、英文或雙語。</li>
      <li>要交付可另行載入的字幕，勾選「繁中 SRT」或「英文 SRT」，兩種可一起勾選。只要字幕時，取消勾選 MP4。按「選擇儲存位置」完成匯出。</li>
     </ol>
+    <figure class="guide-shot">
+     <a class="guide-shot-link" href="guide-images/export.png" data-title="匯出剪輯與字幕" aria-label="放大匯出剪輯與字幕截圖">
+      <span class="guide-shot-frame" style="--shot-width:479px">
+       <img src="guide-images/export.png" width="479" height="460" alt="工作台的實際匯出畫面，顯示成品規格、影片和字幕選項及選擇儲存位置按鈕。" loading="lazy" decoding="async">
+      <span class="guide-shot-spot" style="--shot-x:5.846%;--shot-y:5.217%;--shot-w:87.891%;--shot-h:23.478%" aria-hidden="true"><span class="guide-shot-number">1</span></span>
+      <span class="guide-shot-spot" style="--shot-x:12.317%;--shot-y:44.13%;--shot-w:31.733%;--shot-h:13.043%" aria-hidden="true"><span class="guide-shot-number">2</span></span>
+      <span class="guide-shot-spot" style="--shot-x:6.054%;--shot-y:69.348%;--shot-w:37.996%;--shot-h:7.391%" aria-hidden="true"><span class="guide-shot-number">3</span></span>
+      <span class="guide-shot-spot" style="--shot-x:73.904%;--shot-y:87.826%;--shot-w:23.173%;--shot-h:9.565%" aria-hidden="true"><span class="guide-shot-number">4</span></span>
+      </span>
+     </a>
+     <figcaption>
+      <ol>
+      <li><strong>成品規格</strong> 確認比例、解析度、幀率和片長。</li>
+      <li><strong>燒錄字幕到影片</strong> 要讓字幕顯示在 MP4 畫面上，勾選這項及所需語言。</li>
+      <li><strong>繁中 SRT 或英文 SRT</strong> 勾選要另存的字幕檔。</li>
+      <li><strong>選擇儲存位置</strong> 確認輸出項目後，按這裡開始匯出。</li>
+      </ol>
+     </figcaption>
+    </figure>
    </article>
   </div>
  </section>
@@ -163,6 +222,14 @@
   </div>
  </section>
 </main>
+<dialog id="guide-image-viewer" class="guide-viewer" aria-labelledby="guide-image-title">
+ <form method="dialog" class="guide-viewer-bar">
+  <h2 id="guide-image-title">操作截圖</h2>
+  <button type="submit" autofocus>關閉</button>
+ </form>
+ <div class="guide-viewer-stage" tabindex="0" role="region" aria-label="放大截圖，可上下和左右捲動"></div>
+ <div class="guide-viewer-notes"></div>
+</dialog>
 <footer class="container"><a href="#download">回到下載</a><a href="../">回 CxQ 官網</a></footer>
 </body>
 </html>
