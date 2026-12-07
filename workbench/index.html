@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f1fb">
-<meta name="description" content="CxQ 工作台的 Windows 安裝檔與使用指南。了解如何管理電腦、下載影音、轉換檔案和增強影像。">
+<meta name="description" content="認識 CxQ 工作台。從匯入影片開始，學會多軌剪輯、本機字幕和匯出 MP4／SRT，並查看影音下載、轉檔、AI 影像增強和電腦管理指南。">
 <title>CxQ 工作台｜介紹與使用指南</title>
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="guide.css">
@@ -20,38 +20,70 @@
  <section class="hero" id="download" aria-labelledby="title">
   <div class="hero-copy">
    <h1 id="title">CxQ 工作台</h1>
-   <p>用同一個 Windows 程式管理電腦、下載影音、轉換檔案與增強影像。CxQ 官網和遊戲館也可以直接從工作台開啟。</p>
+   <p>在 Windows 上剪影片、做字幕，再輸出 MP4 或 SRT。工作台也整合影音下載、檔案轉檔、AI 影像增強、電腦管理和 CxQ 遊戲館。</p>
    <p class="meta">版本 0.7.24 · Windows x64 · 完整安裝約 1.59 GB</p>
    <div class="actions">
     <a class="primary download" href="https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.24/CxQ-Workbench-Setup-0.7.24-x64.exe">下載 Windows x64 完整安裝包</a>
     <button id="copy" type="button" hidden>複製頁面連結</button>
    </div>
+   <p><a class="meta" href="#video-guide">第一次剪輯？跟著新手指南開始</a></p>
    <p><a class="meta" href="#updates">已安裝工作台？查看 0.7.24 更新方式</a></p>
-   <p>開啟工作台時需用 Google 帳號登入。</p>
+   <p>工作台使用 Google 帳號登入。剪輯與字幕、影音下載、檔案轉檔和 AI 影像增強目前限已開通的帳號使用。</p>
    <p class="mobile">可把這個頁面傳到 Windows 電腦再下載與安裝。</p>
    <p id="copy-status" role="status" hidden></p>
   </div>
   <img class="hero-icon" src="icon.png" width="256" height="256" alt="">
  </section>
- <section id="updates" aria-labelledby="updates-title">
-  <h2 id="updates-title">0.7.24 更新重點</h2>
-  <article>
-   <h3>一鍵更新，安裝後自動重開</h3>
-   <p>修正舊版工作台退出時，小型更新可能出現的「存取被拒」。符合官方安裝基準的 0.7.20 至 0.7.23 可直接升級。從 0.7.21 升級約需下載 <strong>5.97 MB</strong>。</p>
-   <ol>
-    <li>開啟工作台的「設定 → 工作台更新」，按「檢查更新」。</li>
-    <li>看到 0.7.24 後，按一次「下載並安裝」。工作台會在背景安裝，完成後自動開回新版。</li>
-   </ol>
-   <p>升級會保留原有設定、登入快取和下載紀錄。 <a href="https://github.com/yuchen112/cailucky/releases/tag/workbench-v0.7.24">查看發行說明</a></p>
-  </article>
- </section>
  <section id="tools" aria-labelledby="tools-title">
   <h2 id="tools-title">工具介紹</h2>
   <div class="tool-grid">
+   <article><h3>多軌剪輯</h3><p>在時間軸剪掉多餘畫面，加入疊圖、影片、配樂、旁白和音效，並調整畫面位置與音量。</p><a href="#editor-timeline">查看時間軸操作</a></article>
+   <article><h3>本機字幕</h3><p>從影片原聲或旁白辨識字幕，逐句播放與校稿。繁中和英文字幕可分軌編輯與預覽。</p><a href="#editor-subtitles">產生與校對字幕</a></article>
+   <article><h3>影片與字幕匯出</h3><p>在同一個視窗確認成品規格，輸出 MP4、把字幕燒錄到畫面，或分別另存繁中與英文 SRT。</p><a href="#editor-export">選擇匯出方式</a></article>
    <article><h3>影音下載</h3><p>讀取單支作品、作者頁或播放清單，在勾選視窗挑選要下載的項目。進度、重試和完成紀錄集中在下載管理。</p><a href="#media">影音下載步驟</a></article>
    <article><h3>檔案轉檔</h3><p>在同一批次加入不同類型的檔案，逐檔或統一選擇輸出格式，也能執行 PDF 合併等批次作業。</p><a href="#convert">轉檔步驟</a></article>
    <article><h3>AI 影像增強</h3><p>在本機處理圖片、影片，先預覽前後差異，再調整放大倍率、模型和增強強度。</p><a href="#enhance">影像增強步驟</a></article>
    <article><h3>電腦管理</h3><p>依用途開啟螢幕管理、睡眠聽歌、資源監控和系統工具。螢幕亮度控制會依裝置支援情況而異。</p><a href="#pc">電腦管理步驟</a></article>
+   <article><h3>官網與遊戲館</h3><p>在工作台內瀏覽 CxQ 官網、查看遊戲館作品和開放狀態，直接開始已開放的遊戲。</p><a href="#games">開啟官網與遊戲館</a></article>
+  </div>
+ </section>
+ <section id="video-guide" aria-labelledby="video-guide-title">
+  <h2 id="video-guide-title">第一次剪輯，從一支影片開始</h2>
+  <p>用已開通影音工具的帳號登入，從側欄選「剪輯與字幕」，或按首頁的「開啟剪輯」。</p>
+  <div class="guide-stack">
+   <article id="editor-import">
+    <h3>匯入素材與設定畫面</h3>
+    <ol>
+     <li>按「匯入素材」選一支影片。只想做字幕時，也可匯入錄音檔。</li>
+     <li>在「畫布」選「原始比例」，或換成直式 9:16、橫式 16:9、方形 1:1 或 4:5。要保留完整畫面，關閉「填滿裁切」。</li>
+    </ol>
+   </article>
+   <article id="editor-timeline">
+    <h3>多軌剪輯與混音</h3>
+    <ol>
+     <li>在時間軸點時間尺定位，按「分割」切開主影片。要移除中段，可在時間尺拖出範圍，再按「刪除選取」。</li>
+     <li>按「加入圖片／影片」建立疊加畫面。選取疊加片段後，可在預覽拖動位置，拉右下角調整大小。</li>
+     <li>展開「素材與精確調整」，用「加入配樂」、「加入旁白」或「加入音效」放入音檔。拖動片段改變出現的時間，再調整原聲和各軌音量。要另存主素材原聲時，按「分離原聲 WAV」。</li>
+    </ol>
+    <p>剪掉主影片片段時，後面的素材和字幕會隨時間軸調整。下次要接著剪，請按「儲存專案」並保留原始素材，之後從「開啟專案」回到編輯。</p>
+   </article>
+   <article id="editor-subtitles">
+    <h3>產生本機字幕與校稿</h3>
+    <ol>
+     <li>開啟字幕面板。若視窗較窄，按右上的「字幕工具」。先選「繁中」或「英文」字幕軌，再選「辨識語言」。</li>
+     <li>用主素材原聲，或在加入旁白後選「時間軸旁白」，再按「辨識字幕」。如果影片包含多個原聲音軌，可先選要辨識的音軌。</li>
+     <li>按「播放選取句」核對文字和時間，必要時拆句或與下一句合併。繁中與英文是獨立軌道。辨識會寫入原文，另一語字幕可用「匯入 SRT」加到對應軌道，再用「雙軌預覽」一起檢查。</li>
+    </ol>
+    <p>第一次辨識需連網下載約 <strong>148 MB</strong> 的模型。模型備妥後，辨識在電腦本機完成，音訊無須上傳。</p>
+   </article>
+   <article id="editor-export">
+    <h3>匯出 MP4 或字幕檔</h3>
+    <ol>
+     <li>按「匯出」，先核對「成品規格」顯示的比例、解析度、幀率與片長。</li>
+     <li>要交付影片，勾選「MP4 影片」。要讓字幕固定顯示在畫面上，再勾「燒錄字幕到影片」，選繁中、英文或雙語。</li>
+     <li>要交付可另行載入的字幕，勾選「繁中 SRT」或「英文 SRT」，兩種可一起勾選。只要字幕時，取消勾選 MP4。按「選擇儲存位置」完成匯出。</li>
+    </ol>
+   </article>
   </div>
  </section>
  <section id="guide" aria-labelledby="guide-title">
@@ -72,12 +104,53 @@
     </ol>
     <p><a href="https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app">Microsoft 的保護歷程記錄說明</a></p>
    </article>
-   <article id="media"><h3>影音下載</h3><ol><li>貼上網址，確認「讀取模式」與輸出資料夾，再按「讀取作品」。預設會自動判斷，也可指定單一作品、作者或播放清單。</li><li>清單出現後勾選作品並加入佇列。播放清單會在輸出位置建立專用資料夾。</li><li>按「開啟下載佇列」，再按「開始下載」。管理視窗可調整大小，完成後從「下載歷史」開啟成品或所在位置。</li></ol><p>需要登入時，可先進入「平台帳號」選擇平台。抖音若無法直接讀取，請按網址欄旁的「瀏覽器解析」，在原頁播放作者允許下載的作品後按「偵測目前頁面」。</p></article>
-   <article id="convert"><h3>檔案轉檔</h3><ol><li>加入檔案或資料夾，也可直接拖入。</li><li>選擇輸出資料夾，確認清單中各檔案的格式。批次工具可套用同一格式到相容檔案。</li><li>將清單加入轉檔佇列後按「開始／繼續」。完成後可開啟輸出資料夾或儲存轉檔報告。</li></ol></article>
-   <article id="enhance"><h3>AI 影像增強</h3><ol><li>加入圖片或影片，選擇輸出資料夾。</li><li>選擇素材並按「產生對照預覽」，以滑桿比較原始與增強畫面。倍率和模型可在「增強參數」設定。</li><li>確認效果後加入佇列，按「開始／繼續」。完成後從紀錄開啟成品。</li></ol></article>
+   <article id="media">
+    <h3>影音下載</h3>
+    <ol>
+     <li>貼上作品、作者頁或播放清單網址。多個作品網址可一行一個。確認畫質、格式和輸出資料夾，再按「讀取作品」。</li>
+     <li>勾選作品加入佇列，在「目前佇列」按「開始下載」，查看進度或重試失敗項目。</li>
+     <li>完成後到「下載歷史」開啟成品，或選取成品按「接著處理」，送到剪輯與字幕、影像增強或檔案轉檔。</li>
+    </ol>
+    <p>來源需要登入時，先開啟「平台帳號」。抖音若無法直接讀取，可用「瀏覽器解析」，在原頁播放作者允許下載的作品後按「偵測目前頁面」。</p>
+   </article>
+   <article id="convert">
+    <h3>檔案轉檔</h3>
+    <ol>
+     <li>加入檔案或資料夾，也可直接拖入，並指定輸出資料夾。</li>
+     <li>逐筆選擇輸出格式，或用「套用至相容檔案」統一格式。需要合併 PDF 時，從「批次與輸出工具」選「PDF 合併」。</li>
+     <li>按「開始轉檔」，完成後可開啟輸出資料夾或儲存轉檔報告。</li>
+    </ol>
+   </article>
+   <article id="enhance">
+    <h3>AI 影像增強</h3>
+    <ol>
+     <li>加入圖片或影片並選擇輸出資料夾。</li>
+     <li>選擇素材，按「產生對照預覽」，拖曳滑桿比較原始與增強畫面，再依需要調整倍率和模型。</li>
+     <li>按「開始增強」，完成後從「開啟工作與紀錄」或輸出資料夾找成品。</li>
+    </ol>
+   </article>
    <article id="pc"><h3>電腦管理</h3><ol><li>在「螢幕管理」選擇螢幕。硬體亮度可用時調整並套用，也可使用軟體調暗。</li><li>在「睡眠聽歌」設定停止時間並開始計時。</li><li>在「資源監控」查看即時用量，或在「系統工具」開啟對應的 Windows 功能。</li></ol></article>
-   <article id="games"><h3>官網與遊戲館</h3><p>左側的「CxQ 官網」與「CxQ 遊戲館」是獨立入口。從遊戲館選擇作品後，遊戲會在獨立視窗開啟。具備方向設定的作品會以對應的橫向或直向比例顯示。</p></article>
+   <article id="games">
+    <h3>官網與遊戲館</h3>
+    <p>從左側「CxQ 官網」瀏覽網站，或選「CxQ 遊戲館」查看作品和開放狀態。可遊玩的作品可從遊戲館啟動，支援方向設定的作品會依橫向或直向比例開啟。</p>
+   </article>
+   <article id="preferences">
+    <h3>設定與背景工作</h3>
+    <p>在「設定」可調整介面主題、文字大小、下載通知和關閉時是否保留在系統匣。「工作台更新」可查看目前版本並下載新版。</p>
+   </article>
   </div>
+ </section>
+ <section id="updates" aria-labelledby="updates-title">
+  <h2 id="updates-title">0.7.24 更新重點</h2>
+  <article>
+   <h3>一鍵更新，安裝後自動重開</h3>
+   <p>修正舊版工作台退出時，小型更新可能出現的「存取被拒」。符合官方安裝基準的 0.7.20 至 0.7.23 可直接升級。從 0.7.21 升級約需下載 <strong>5.97 MB</strong>。</p>
+   <ol>
+    <li>開啟工作台的「設定 → 工作台更新」，按「檢查更新」。</li>
+    <li>看到 0.7.24 後，按一次「下載並安裝」。工作台會在背景安裝，完成後自動開回新版。</li>
+   </ol>
+   <p>升級會保留原有設定、登入快取和下載紀錄。 <a href="https://github.com/yuchen112/cailucky/releases/tag/workbench-v0.7.24">查看發行說明</a></p>
+  </article>
  </section>
  <section id="faq" aria-labelledby="faq-title">
   <h2 id="faq-title">常見問題</h2>
