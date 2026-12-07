@@ -83,13 +83,13 @@
     "name": "CxQ 裂界召喚",
     "path": "games/rift-summon/index.html",
     "cover": "assets/game-covers/rift-summon-arena-thumb.jpg",
-    "description": "收集角色、編組卡牌與符文，展開橫式卡牌對戰。",
+    "description": "橫向回合制卡牌冒險。查看 Android 與 Windows 實測版、玩法介紹及版本更新。",
     "group": "官網遊戲",
     "width": 16,
     "height": 9,
     "open": false,
     "siteOpen": true,
-    "status": "手遊開發中"
+    "status": "0.13.5 實測版"
   },
   {
     "name": "CxQ 心境織境",

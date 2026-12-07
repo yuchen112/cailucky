@@ -16,6 +16,13 @@ h1 span{display:block;margin-bottom:.5rem;color:var(--gold);font:700 .32em/1 sys
 .lead{font-size:clamp(1.1rem,2.15vw,1.55rem);color:var(--soft);margin:1.4rem 0}
 .preview-link{display:inline-flex;align-items:center;gap:1em;min-height:48px;padding:9px 20px;background:var(--gold);color:#21172c;font-weight:750;border-radius:5px}
 .preview-link:hover{background:var(--paper)}
+.cover-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.secondary-link{background:#1b132b;border:1px solid var(--gold);color:var(--paper)}
+.secondary-link:hover{background:#312342}
+.text-link{display:inline-flex;align-items:center;min-height:44px;gap:.5em;color:var(--gold);text-decoration:underline;text-underline-offset:.26em}
+.text-link:hover{color:var(--paper)}
+.cover-actions .text-link{padding-inline:6px}
+.update-hint{margin:.66rem 0 0;color:var(--soft);font-size:.94rem}
 main{padding-block:56px 68px}
 .section-head{border-bottom:1px solid var(--rule);padding-bottom:24px;margin-bottom:28px}
 h2{font-size:clamp(1.7rem,4vw,2.4rem)}
@@ -57,8 +64,6 @@ footer{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;border
 .feature-list strong{display:block;color:var(--gold)}
 .feature-list span{color:var(--soft)}
 .account .features{margin-top:23px}
-.development-note{margin:24px 0 0;padding:15px 0 0;border-top:1px solid var(--rule)}
-.development-note strong{display:block;color:var(--gold)}
 figure a{display:block;border-radius:8px}
 figure a:hover img{border-color:var(--gold)}
 @media(max-width:680px){
