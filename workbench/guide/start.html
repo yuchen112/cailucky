@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbfaf7">
+<meta name="description" content="第一次開啟工作台，先完成安裝和登入，再從側欄選工具。">
+<title>安裝與登入｜CxQ 工作台使用說明</title>
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="stylesheet" href="../guide.css?v=guide-topics">
+
+
+</head>
+<body>
+<a class="skip" href="#main">跳至主要內容</a>
+<header class="site-header">
+ <div class="container topline">
+  <a class="brand" href="../../"><img src="../../assets/brand/cxq-app-icon-192.png" width="44" height="44" alt="">CxQ official</a>
+  <nav class="toplinks" aria-label="工作台導覽">
+   <a href="../#tools">功能總覽</a><a class="is-active" href="start.html">使用說明</a><a href="../#download">下載</a>
+  </nav>
+ </div>
+</header>
+<main id="main" class="container">
+<nav class="crumbs" aria-label="目前位置"><a href="../">工作台</a><span aria-hidden="true">›</span><a href="../#tools">使用說明</a><span aria-hidden="true">›</span><span aria-current="page">安裝與登入</span></nav>
+<header class="doc-intro"><h1>安裝與登入</h1><p>第一次開啟工作台，先完成安裝和登入，再從側欄選工具。</p></header>
+<div class="doc-layout">
+ <aside class="doc-aside" aria-label="說明分類"><nav class="doc-menu" aria-label="全部使用說明">
+ <a href="start.html" aria-current="page">安裝與登入</a>
+ <a href="edit.html">多軌剪輯</a>
+ <a href="subtitles.html">本機字幕</a>
+ <a href="export.html">匯出影片與字幕</a>
+ <a href="download.html">影音下載</a>
+ <a href="convert.html">檔案轉檔</a>
+ <a href="enhance.html">AI 影像增強</a>
+ <a href="computer.html">電腦管理</a>
+ <a href="games.html">官網與遊戲館</a>
+ <a href="settings.html">設定與更新</a>
+</nav></aside>
+ <details class="topic-toggle"><summary>切換說明主題</summary><nav class="doc-menu" aria-label="全部使用說明">
+ <a href="start.html" aria-current="page">安裝與登入</a>
+ <a href="edit.html">多軌剪輯</a>
+ <a href="subtitles.html">本機字幕</a>
+ <a href="export.html">匯出影片與字幕</a>
+ <a href="download.html">影音下載</a>
+ <a href="convert.html">檔案轉檔</a>
+ <a href="enhance.html">AI 影像增強</a>
+ <a href="computer.html">電腦管理</a>
+ <a href="games.html">官網與遊戲館</a>
+ <a href="settings.html">設定與更新</a>
+</nav></details>
+ <article class="doc-body" aria-label="安裝與登入操作">
+
+<section id="install"><h2>首次安裝與登入</h2>
+<ol class="flow">
+<li>下載 Windows x64 完整安裝包</li>
+<li>執行安裝程式</li>
+<li>從開始功能表開啟工作台</li>
+<li>使用 Google 登入</li>
+</ol>
+<ol>
+ <li>使用 Windows 10 版本 2004 或更新版本的 Windows x64 電腦。到<a href="../#download">工作台下載區</a>取用完整安裝包，等下載完成再開啟。</li>
+ <li>從 Windows 開始功能表開啟「CxQ 工作台」，按「使用 Google 登入」，在瀏覽器完成登入後回到工作台。</li>
+ <li>左側底部可核對登入名稱與信箱。剪輯與字幕、影音下載、檔案轉檔和 AI 影像增強限已開通影音工具的帳號使用。</li>
+</ol>
+<p>已安裝工作台時，可從<a href="settings.html#check">工作台內檢查更新</a>。</p>
+</section><section id="choose"><h2>第一次使用先找哪個工具</h2>
+<ul>
+ <li>手上有一支影片時，從<a href="edit.html">剪輯與字幕</a>匯入，接著<a href="subtitles.html">產生字幕</a>和<a href="export.html">匯出</a>。</li>
+ <li>手上是作品網址時，先看<a href="download.html">影音下載</a>。成品可直接送到剪輯、轉檔或增強。</li>
+ <li>要調螢幕、聽歌熄屏或看資源用量，開啟<a href="computer.html">電腦管理</a>。</li>
+</ul>
+</section><section id="faq"><h2>安裝或使用遇到問題</h2>
+<details><summary>手機可以安裝嗎？</summary><p>這份安裝包適用於 Windows x64 電腦。可在手機瀏覽說明並複製<a href="../#download">工作台下載頁</a>的連結，再到電腦開啟。</p></details>
+<details><summary>為什麼影音工具顯示尚未開通？</summary><p>核對左側底部的帳號名稱或信箱。影音工具會根據目前登入帳號的開通狀態顯示。</p></details>
+<details><summary>安裝檔被安全性軟體攔截時怎麼辦？</summary><p>先確認檔案來自官網下載入口，再使用 <kbd>Get-FileHash -Algorithm SHA256</kbd> 比對下方校驗值。若校驗值不同、檔案遭隔離或防毒軟體回報威脅，請停止安裝並查看 Windows 安全性的「保護歷程記錄」。</p><p><a href="https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app">Microsoft 的保護歷程記錄說明</a></p></details>
+<details><summary>SHA-256 校驗值</summary><p>可在 PowerShell 用 <kbd>Get-FileHash</kbd> 計算下載檔的 SHA-256，再依檔名比對對應的官方校驗值。<a href="https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.24/CxQ-Workbench-Setup-0.7.24-x64-SHA256.txt">完整安裝包 SHA-256</a> · <a href="https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.24/CxQ-Workbench-Update-0.7.23-to-0.7.24-x64-SHA256.txt">0.7.23 小型更新包 SHA-256</a> · <a href="https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.24/CxQ-Workbench-Update-0.7.22-to-0.7.24-x64-SHA256.txt">0.7.22 小型更新包 SHA-256</a> · <a href="https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.24/CxQ-Workbench-Update-0.7.21-to-0.7.24-x64-SHA256.txt">0.7.21 小型更新包 SHA-256</a> · <a href="https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.24/CxQ-Workbench-Update-0.7.20-to-0.7.24-x64-SHA256.txt">0.7.20 小型更新包 SHA-256</a></p></details>
+</section>
+  <nav class="doc-next" aria-label="相鄰說明">
+   <a class="button" href="../#tools">← 全部使用說明</a>
+   <a class="button" href="edit.html">多軌剪輯 →</a>
+  </nav>
+ </article>
+</div>
+</main>
+
+<footer class="site-footer"><div class="container"><span>CxQ official · 工作台</span><span><a href="../">工作台首頁</a> · <a href="../../">回 CxQ 官網</a></span></div></footer>
+</body>
+</html>
