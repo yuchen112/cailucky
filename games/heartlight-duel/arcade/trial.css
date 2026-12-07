@@ -1,0 +1,165 @@
+:root{color-scheme:dark}
+body{background:#090e18}
+#cabinet{background:#111b2d}
+#screen{isolation:isolate}
+#cabinet:not([data-screen=battle]) #screen::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(90deg,#0c142579,#10172936 26%,#0d1422d9 50%,#10172936 74%,#0c142579);
+}
+.trial-logo{left:370px;top:45px;width:540px;margin:0;text-align:center;
+  font:800 68px/1.1 Georgia,"Noto Serif TC","Microsoft JhengHei",serif;
+  color:#fff1cb;letter-spacing:.12em;text-shadow:0 4px 20px #040810}
+.trial-logo small{display:block;color:#f2cd81;font:700 21px/1.2 system-ui;letter-spacing:.3em;margin-bottom:12px}
+.art-button,.control,.portrait[data-action]{border:1px solid #ad9065;border-radius:12px;
+  background:linear-gradient(155deg,#303952f5,#131c31f6);color:#fff4da;box-shadow:0 4px 12px #070a1680}
+.art-button:hover,.art-button:focus-visible,.control.pressed,.portrait[data-action]:focus-visible{
+  border-color:#ffe5aa;background:#424260;outline:2px solid #ffe5aa;outline-offset:2px}
+.art-button>img,.control>img,.frame{display:none}
+.art-button small{display:block;font-size:14px;color:#dbc9ae}
+[data-screen=home] .menu-stack{left:460px!important;top:225px!important}
+.roster{left:calc(50% - 112px);grid-template-columns:repeat(2,104px)}
+.roster .portrait .face{object-fit:contain;object-position:top}
+.roster .portrait .name{bottom:2px;background:#10182ee6;border-radius:6px}
+.hud .portrait{background:#19253bee;border:1px solid #bca073;border-radius:12px;overflow:hidden}
+.hud .face{object-fit:contain;object-position:top}
+.hud .bar-frame,.energy>img{background:#111a2cea;border:1px solid #ad9065;border-radius:12px}
+.hud .bar-frame{height:49px;top:31px}
+.hud .fill{background:linear-gradient(90deg,#53845d,#c2ed9c);border-radius:5px}
+.hud.p2 .fill{background:linear-gradient(90deg,#cdb6ff,#895abd)}
+.energy .fill{background:linear-gradient(90deg,#d39e4a,#ffdf9b);border-radius:4px}
+.clock,.intro-line,.round-wins,.fps{color:#fff3d5;text-shadow:0 2px 5px #070a11,0 1px 8px #070a11}
+#joystick .base{border:2px solid #e7c795;border-radius:50%;background:#172845b5}
+#joystick .knob{border:2px solid #f8dba6;border-radius:50%;background:#546780}
+.control{appearance:none;border-radius:50%;touch-action:none}
+.control span{position:static;display:block;font-weight:800;font-size:18px}
+.control[data-control=skill],.control[data-control=super]{background:#58447ae8}
+#modal{background:#15203a!important;border:2px solid #b99d70;border-radius:20px;box-shadow:0 16px 70px #060a13}
+.announcement{font-size:88px;font-weight:950;text-align:center;color:#ffebbd;text-shadow:0 5px 12px #152039}
+.result-logo{display:none}
+.battle-hint{pointer-events:none;background:#141b30d9;border-radius:12px}
+.battle-hint:empty{display:none}
+@media(pointer:fine){.control-area{opacity:.35}.control-area:hover{opacity:var(--controls-opacity)}}
+html,body{position:fixed;inset:0;overflow:hidden;overscroll-behavior:none}
+#cabinet{transform:scale(0)}
+#scene{pointer-events:none}
+#screen{z-index:1}
+#modal{touch-action:pan-y}
+#modal textarea{touch-action:auto;user-select:text}
+.hud .fill-window,.energy .fill-window{z-index:2}
+.hud .health,.hud .guard,.energy .value{z-index:3}
+.hud .fill{background:#a9db87!important}
+.hud.p2 .fill{background:#cdb6ff!important}
+.energy .fill{background:#ffd48a!important}
+button{-webkit-tap-highlight-color:transparent}
+#cabinet[data-screen=select] .fighter-copy .tip{top:355px;background:#16223be8;padding:9px 13px;border-radius:8px}
+#cabinet[data-screen=result] .result-copy{background:#101a2ce8;padding:22px 28px;border-radius:14px}
+/* Tournament trial shell. */
+#cabinet[data-screen=home] #screen::before,#cabinet[data-screen=select] #screen::before,#cabinet[data-screen=setup] #screen::before,#cabinet[data-screen=result] #screen::before{display:none}
+.duel-cover,.duel-select,.duel-setup,.duel-result{position:absolute;inset:0}
+.duel-cover{background:linear-gradient(90deg,#101124 0%,#13172cdd 29%,#1b203440 61%,#10112416),url(trial-art/cover.webp) center/cover}
+.cover-content{position:absolute;left:90px;top:108px;width:500px}
+.cover-content h1,.duel-result h1{font:800 68px/1.12 "Noto Serif TC","Microsoft JhengHei",serif;letter-spacing:.05em;margin:0;color:#fff0ce;text-shadow:0 3px 18px #070a18}
+.cover-content p{font-size:24px;color:#eac995;margin:17px 0 34px}
+.cover-options{display:grid;grid-template-columns:220px 220px;gap:12px}
+.cover-options .art-button{width:auto;height:68px}
+.primary-action.art-button{background:#f2c884;color:#201426;border-color:#f5dba6}
+.duel-select,.duel-setup,.duel-result{background:linear-gradient(150deg,#101525fa,#222240f5 52%,#291d3ae8)}
+.duel-select header,.duel-setup header{text-align:center;margin:31px 0 20px}
+.duel-select header h1,.duel-setup header h1{font-size:43px;margin:0}
+.duel-select header p,.duel-setup header p{font-size:22px;color:#e8c693;margin:5px 0 0}
+.duel-cards{display:flex;gap:24px;justify-content:center}
+.duel-card{position:relative;width:330px;height:460px;text-align:left;background:#1d3044;border:2px solid #6b798c;border-radius:19px;overflow:hidden}
+.duel-card:last-child{background:#342746}
+.duel-card.selected{border:3px solid #ffd68b;box-shadow:0 0 26px #edbd7450}
+.duel-card img{display:block;margin:6px auto 0;width:268px;height:318px;object-fit:contain}
+.duel-card strong,.duel-card small,.duel-card>span{display:block;margin:3px 24px}
+.duel-card strong{font-size:32px}.duel-card small{font-size:18px;color:#e8c997}.duel-card>span{font-size:17px}
+.duel-select footer,.duel-setup footer{position:absolute;bottom:24px;left:52px;right:52px;display:flex;justify-content:space-between}
+.stage-card{position:relative;margin:0 auto;width:690px;height:352px;border:1px solid #bc9871;border-radius:18px;background-size:cover;background-position:center}
+.stage-card span{position:absolute;bottom:0;width:100%;padding:10px 20px;background:#14162ddf;border-radius:0 0 18px 18px;font-size:19px}
+.setup-difficulty{display:flex;gap:12px;justify-content:center;margin:16px}
+.setup-difficulty .art-button{width:150px}
+.setup-difficulty .art-button[aria-pressed=true]{border:2px solid #ffd68b}
+.duel-result{display:grid;grid-template-columns:46% 54%;align-items:center;padding:64px 74px}
+.result-character img{width:100%;height:530px;object-fit:contain}
+.result-panel{padding:25px 36px}
+.result-panel p{font-size:20px;color:#eac995}
+.result-panel h1{font-size:82px}
+.result-panel dl{display:flex;gap:23px;margin:30px 0}
+.result-panel dl>div{flex:1;padding:15px;background:#ffffff13;border-radius:8px}
+.result-panel dt{font-size:18px;color:#eac995}
+.result-panel dd{font-size:32px;margin:5px 0 0}
+.result-buttons{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.result-buttons .art-button{width:auto}
+.control-pad{grid-template-columns:repeat(4,85px)}
+.control{width:85px;height:85px}
+.control[data-control=dash],.control[data-control=jump]{background:#245b58e8}
+@media(pointer:coarse){.battle-hint{left:218px;width:620px;font-size:17px}}
+[data-screen=battle] .hud .bar-frame{height:37px;top:36px;border-radius:5px;background:#111a2ced}
+[data-screen=battle] .hud .portrait{border-radius:9px}
+[data-screen=battle] .energy{top:98px}
+[data-screen=battle] .energy>img{border:0;background:#11182bd9;border-radius:5px;height:46px}
+[data-screen=battle] .clock{top:15px;font-variant-numeric:tabular-nums}
+[data-screen=battle] .clock small{font-size:14px;letter-spacing:.12em}
+[data-screen=battle] .round-wins{display:none}
+[data-screen=battle] .top-actions{top:111px!important}
+[data-screen=battle] .training-tools{left:577px;top:158px}
+[data-screen=battle] .control{border-color:#e7c898aa}
+.control-pad{grid-template-columns:repeat(6,56px);gap:8px;bottom:12px}
+.control-pad .control{width:auto;height:70px;grid-column:span 2;border-radius:15px}
+.control-pad .control[data-control=light],.control-pad .control[data-control=heavy]{height:88px;grid-column:span 3;border-radius:21px}
+.control[data-control=skill2]{background:#594374e8}
+.control[data-control=light]{background:#365e6de8}
+.control[data-control=heavy]{background:#6b473ae8}
+.passive{position:absolute;top:27px;right:-48px;min-width:55px;padding:8px 6px;border:1px solid #a88b68;border-radius:8px;background:#192137;color:#f6dba4;text-align:center;font-size:15px}
+.hud.p2 .passive{left:-48px;right:auto}
+.passive.charged{background:#59402e;box-shadow:0 0 12px #f6cb85}
+.training-exit{position:absolute;left:34px;top:159px}
+.training-exit .art-button{width:155px;height:42px;font-size:17px}
+.cloud-fields{display:grid;gap:13px;margin:22px auto;width:580px}
+.cloud-fields label{display:flex;gap:16px;align-items:center;justify-content:space-between}
+.cloud-fields input{width:350px;padding:10px;background:#222b44;color:#fff;border:1px solid #998567;border-radius:8px}
+#stick-test{position:relative;width:180px;height:180px;margin:20px auto;background:#192843;border:2px solid #b59872;border-radius:50%;touch-action:none}
+#stick-test i{position:absolute;inset:59px;border:2px solid #e6c38b;border-radius:50%;background:#425b80;pointer-events:none}
+/* Split normal-attack disc and the three thumb-reach skill buttons. */
+.control-pad{position:absolute;right:calc(24px + var(--control-x,0px));bottom:calc(17px + var(--control-y,0px));width:330px;height:315px;display:block}
+.control-pad .control{position:absolute;display:grid;place-items:center;width:83px;height:83px;border-radius:50%;border:2px solid #e3c68bc0;box-shadow:0 3px 10px #080b18b0;color:#fff4d2}
+.control-pad .control span{font-size:23px;letter-spacing:.05em;text-shadow:0 2px 8px #101321}
+.control-pad .control[data-control=skill]{left:3px;bottom:37px;background:radial-gradient(circle at 32% 22%,#5b6295,#282743)}
+.control-pad .control[data-control=skill2]{left:64px;bottom:136px;background:radial-gradient(circle at 32% 22%,#6f578e,#312745)}
+.control-pad .control[data-control=super]{left:169px;bottom:193px;background:radial-gradient(circle at 32% 22%,#8b6380,#412a47)}
+.control-pad .control[data-control=light],.control-pad .control[data-control=heavy]{width:94px;height:186px;bottom:0;border-width:2px}
+.control-pad .control[data-control=light]{right:94px;border-radius:100px 0 0 100px;background:linear-gradient(145deg,#4a7f80,#203848);border-right-width:1px}
+.control-pad .control[data-control=heavy]{right:0;border-radius:0 100px 100px 0;background:linear-gradient(145deg,#9f6853,#4b3449);border-left-width:1px}
+.control-pad .control[data-control=light] span{padding-left:15px}
+.control-pad .control[data-control=heavy] span{padding-right:15px}
+.control-pad .control.pressed{filter:brightness(1.5)}
+@media(pointer:coarse){.battle-hint{left:195px;width:595px}}
+
+.arena-map{position:absolute;left:550px;bottom:52px;width:180px;height:6px;border-radius:5px;background:#141933d9;border:1px solid #9c8e73;pointer-events:none}
+.arena-map i{position:absolute;top:-4px;width:10px;height:10px;transform:translateX(-50%);border-radius:50%;background:#d4ed9f;border:1px solid #122322}
+.arena-map i+i{background:#dbbbff}
+[data-screen=battle] .duel-result{pointer-events:none}
+.route-card{color:#ffe093;font-size:13px!important}
+.route-menu{display:grid;gap:6px}
+.route-row{display:grid;grid-template-columns:minmax(0,1fr) 122px 122px;align-items:center;gap:8px;padding:5px 9px 5px 14px;border:1px solid #9d835c88;border-radius:10px;background:#101a30e8}
+.route-row strong,.route-row small{display:block}
+.route-row small{font-size:16px;color:#ebd9b6}
+#modal .route-row .art-button,#modal .compact .art-button{width:100%;height:38px;font-size:16px}
+#modal .compact .art-button{width:143px}
+#modal .actions.compact{margin-top:7px;gap:7px}
+.route-hud{position:absolute;top:209px;left:34px;width:360px;text-align:center;background:#132034e8;border:1px solid #a78452;border-radius:12px;padding:7px}
+.route-hud strong,.route-hud small{display:block}
+.route-hud small{font-size:17px;color:#f3d9a4}
+.route-hud[data-complete=true] strong{color:#bbf996}
+
+.control-pad .control:is([data-control="skill"],[data-control="skill2"],[data-control="super"]) span{font-size:13px;white-space:nowrap}
+#rotate a{display:inline-flex;min-height:44px;align-items:center;padding:8px 18px;border:1px solid #87d5da;border-radius:12px;color:#e9ffff;background:#173840;text-decoration:none}
+#scene{background:#11192a url(trial-art/workshop.webp) center/cover}
+[data-screen=recover] #screen{opacity:.45}
+
+.duel-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;max-width:1060px;margin:auto}
+.duel-cards .duel-card{width:100%;height:196px;text-align:center}
+.duel-cards .duel-card img{width:calc(100% - 16px);height:128px;margin:4px auto 0}
+.duel-cards .duel-card strong{font-size:23px;margin:0}
+.duel-cards .duel-card small{margin:0}
