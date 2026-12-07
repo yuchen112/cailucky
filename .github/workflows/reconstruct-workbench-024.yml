@@ -1,0 +1,89 @@
+name: Reconstruct verified Workbench 0.7.24 full installer
+
+on:
+  push:
+    branches: [cxq-workbench-024-release-transfer]
+    paths:
+      - .github/workflows/reconstruct-workbench-024.yml
+      - .asset-staging/workbench-024/workbench-full-023-to-024.vcdiff
+
+permissions:
+  contents: write
+
+concurrency:
+  group: workbench-024-release-transfer
+  cancel-in-progress: false
+
+jobs:
+  reconstruct:
+    if: github.repository == 'yuchen112/cailucky'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Reconstruct and verify approved installer bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+
+          full023='CxQ-Workbench-Setup-0.7.23-x64.exe'
+          full024='CxQ-Workbench-Setup-0.7.24-x64.exe'
+          delta='workbench-full-023-to-024.vcdiff'
+          xdelta='xdelta3-3.2.2-linux-x86_64.tar.gz'
+
+          curl -fsSL --retry 3 --retry-delay 2 --connect-timeout 15 --max-time 120 \
+            "https://github.com/jmacd/xdelta/releases/download/v3.2.2/$xdelta" -o "$xdelta"
+          echo "a8ce7d2c943ae2b3d308942643cb36d4805a1f16775abe1be64fee292d7c2506  $xdelta" | sha256sum --check --strict
+          mkdir xdelta-tool
+          tar -xzf "$xdelta" -C xdelta-tool
+          decoder=$(find xdelta-tool -type f -name xdelta3 -print -quit)
+          test -x "$decoder"
+
+          curl -fsSL --retry 4 --retry-all-errors --retry-delay 2 --connect-timeout 15 --max-time 120 \
+            "https://raw.githubusercontent.com/yuchen112/cailucky/$GITHUB_SHA/.asset-staging/workbench-024/$delta" -o "$delta"
+          echo "f2be18b82208f01a54004a3d36a7f32453ec502822d985580f0806d650a81f04  $delta" | sha256sum --check --strict
+
+          curl -fsSL --retry 2 --retry-delay 3 --connect-timeout 15 --max-time 600 \
+            "https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.23/$full023" -o "$full023"
+          test "$(stat -c%s "$full023")" = 1592325394
+          echo "d7acf912c1fc372d6ec543597c44a81afb16d6af63c19702001ba6ed1e1862dc  $full023" | sha256sum --check --strict
+
+          "$decoder" -d -D -R -s "$full023" "$delta" "$full024"
+          test "$(stat -c%s "$full024")" = 1592326656
+          echo "bfe27fe250bdcf087afbb0b804e84730980eba5aacad82f27d0df906415ddf95  $full024" | sha256sum --check --strict
+
+      - name: Add verified candidate to the existing unpublished draft
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          draft_id=471836427
+          candidate='CxQ-Workbench-Setup-0.7.24-x64-transfer-candidate.exe'
+          canonical='CxQ-Workbench-Setup-0.7.24-x64.exe'
+          digest='sha256:bfe27fe250bdcf087afbb0b804e84730980eba5aacad82f27d0df906415ddf95'
+          draft=$(gh api "repos/yuchen112/cailucky/releases/$draft_id")
+          jq -e '.draft == true and .tag_name == "workbench-v0.7.24"' <<< "$draft" > /dev/null
+
+          if jq -e --arg name "$canonical" --arg digest "$digest" \
+            'any(.assets[]; .name == $name and .state == "uploaded" and .size == 1592326656 and .digest == $digest)' \
+            <<< "$draft" > /dev/null; then
+            echo 'The approved installer is already present under its canonical name.'
+            exit 0
+          fi
+
+          if jq -e --arg name "$candidate" 'any(.assets[]; .name == $name)' <<< "$draft" > /dev/null; then
+            uploaded=$(jq --arg name "$candidate" '.assets[] | select(.name == $name)' <<< "$draft")
+          else
+            uploaded=$(curl -fsS --connect-timeout 15 --max-time 900 --request POST \
+              --header "Authorization: Bearer $GH_TOKEN" \
+              --header 'Content-Type: application/octet-stream' \
+              --header 'Accept: application/vnd.github+json' \
+              --upload-file "$canonical" \
+              "https://uploads.github.com/repos/yuchen112/cailucky/releases/$draft_id/assets?name=$candidate")
+          fi
+
+          jq -e --arg name "$candidate" --arg digest "$digest" \
+            'select(.name == $name and .state == "uploaded" and .size == 1592326656 and .digest == $digest) | {id, name, state, size, digest}' \
+            <<< "$uploaded"
