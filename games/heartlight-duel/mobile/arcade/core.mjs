@@ -1,5 +1,5 @@
 import {ROUTES,trackRouteHit} from './routes.mjs';
-import {BY_ID,STAGES} from './cast.mjs?v=20261008-complete2';
+import {BY_ID,STAGES} from './cast.mjs?v=20261207-mobile142';
 export const WIDTH=1280,HEIGHT=720,FLOOR=546,DT=1/60;
 // Airborne opponents can pass when hips and shoulders clear each other.
 const AIRBORNE_PUSH_CLEARANCE=108;

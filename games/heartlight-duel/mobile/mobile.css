@@ -1,1 +1,26 @@
 :root{color-scheme:dark;font-family:system-ui,sans-serif;color:#f9f1de;background:#101a2c}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(180deg,#10182bb5,#101a2c 54vh),url(arcade/trial-art/workshop.webp) top center/auto 66vh no-repeat}main{max-width:750px;margin:auto;padding:calc(20px + env(safe-area-inset-top)) 16px calc(92px + env(safe-area-inset-bottom))}header{position:relative;padding:0 0 20px}h1,h2,h3,p{margin:0 0 .45em}h1{font-size:clamp(23px,6vw,40px);color:#ffe7a3}.eyebrow{font-size:12px;color:#8ae7e7;letter-spacing:.12em}.points{display:inline-block;border:1px solid #bd9e61;border-radius:20px;background:#211c2b;padding:4px 12px;color:#ffe5a7}.options,.catalog{display:grid;grid-template-columns:1fr 1fr;gap:10px}.starter,article{min-width:0}.starter img,.catalog img{display:block;height:135px;width:100%;object-fit:contain;margin-bottom:8px}.starter strong,.starter small,.bouts strong,.bouts small{display:block}.starter small,.bouts small{color:#c1cbdb;margin-top:6px}.panel,.feature,article{margin-bottom:12px;padding:15px;border:1px solid #536682;border-radius:17px;background:#16233be8}.panel p{color:#c8d5e6;line-height:1.6}.feature{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:180px;background:linear-gradient(115deg,#202f47ed,#2d234ddd)}.figure{height:160px;width:min(42%,170px);object-fit:contain}.moon{filter:hue-rotate(72deg)}button,a.secondary,.bouts a{min-height:44px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font:inherit;cursor:pointer;color:inherit;border:1px solid #7192a1;border-radius:10px;background:#263855;padding:8px 11px;margin:3px 3px 3px 0}button:disabled{opacity:.52;cursor:default}.primary{background:#126673;border-color:#7ff2ee}.choices{display:flex;gap:6px;flex-wrap:wrap}.bouts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.bouts a{display:block;text-align:center;font-size:14px}nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,750px);padding:6px 8px calc(6px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(5,1fr);gap:5px;background:#121e33;border:1px solid #526585;z-index:3}nav button{margin:0;padding:4px;font-size:14px}nav button[aria-current=page]{background:#146371;border-color:#95efec}ul{list-style:none;padding:0;margin:0}li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #364666}button:focus-visible,a:focus-visible{outline:3px solid #9be9ee;outline-offset:2px}
+
+body{background:radial-gradient(ellipse at 24% -8%,#26355a 0,#121c31 48%,#0b1221 95%);font-family:system-ui,"PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:640px;padding-left:clamp(16px,5vw,32px);padding-right:clamp(16px,5vw,32px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-bottom:15px}
+header h1{margin:0;font-size:clamp(22px,4.8vw,33px);letter-spacing:.025em}
+header .points{white-space:nowrap;font-size:13px;padding:5px 9px}
+header.launch{display:flex;align-items:end;justify-content:start;min-height:clamp(215px,48vh,480px);margin:0 0 12px;border-radius:20px;padding:20px;background:linear-gradient(0deg,#091224 1%,transparent 72%),url(cover-0142.webp) center 34%/cover no-repeat;border:1px solid #506176;overflow:hidden}
+header.launch h1{font-size:clamp(31px,8vw,54px);line-height:1.08;text-shadow:0 2px 12px #000}
+header.launch p{color:#e7e1d9;margin:9px 0 0}
+.starter{outline:none;border-color:#657293;border-radius:15px;display:flex;flex-direction:column;align-items:center;padding:9px 4px 13px;margin:0;background:linear-gradient(150deg,#26404c,#18283d);min-height:170px}
+.starter:last-child{background:linear-gradient(150deg,#3d2c58,#232442)}
+.starter img{height:clamp(92px,21vw,146px)}
+.starter strong{font-size:20px}
+.starter small{font-size:11px}
+.panel{border-color:#34425c;background:#151e34;padding:16px}
+.feature{padding:18px 17px;border-color:#586382;overflow:hidden}
+.hero-feature{min-height:clamp(200px,58vw,300px);position:relative;isolation:isolate;background:linear-gradient(90deg,#101e38f7 14%,#101e3894 57%,#101e3845),url(arcade/trial-art/workshop.webp) center/cover}
+.hero-feature .figure{width:45%;height:clamp(155px,45vw,240px);object-position:bottom;filter:drop-shadow(0 8px 10px #0009)}
+.hero-feature .figure.moon{filter:hue-rotate(72deg) drop-shadow(0 8px 10px #0009)}
+.hero-feature h2{font-size:clamp(32px,8vw,54px)}
+nav{width:min(100%,640px);background:#101b2fef;border-color:#2c3e58;backdrop-filter:blur(16px)}
+nav button{border:none;background:transparent;color:#c3cfe1;border-radius:8px;font-weight:650}
+nav button[aria-current=page]{background:#254b5b;color:#c7fff2}
+button.primary{background:#aeead8;color:#142b3a;font-weight:800;border-color:#c8f6e9}
+

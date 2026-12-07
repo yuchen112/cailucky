@@ -1,16 +1,16 @@
 import {HEROES,readProgress,settle} from '../progress.mjs';
 import {ROUTES,ROUTE_NAMES,practiceText} from './routes.mjs';
-import {arenaWidth} from './core.mjs?v=20261008-complete2';
+import {arenaWidth} from './core.mjs?v=20261207-mobile142';
 import {App} from './native.mjs';
 import {cloudSync} from './cloud-save.mjs';
 import {TRAINING_CHALLENGES,challengeState,updateChallenge,challengeText} from './training-challenges.mjs';
 let exercise=null,routePractice=null;
 import * as audioV2 from './audio-v2.mjs';
-import {CAST,BY_ID,STAGES,MODES,LINES,ENDINGS,CONTROLS,ACTION_NAMES,ART,makeJourney,journeyOptions,advanceJourney,VERSION} from './cast.mjs?v=20261008-complete2';
-import {createMatch,step,DT,nextRound,resetTraining,prepareRoute,demonstration,restore,skillStatus,breakReady} from './core.mjs?v=20261008-complete2';
-import {storage} from './save.mjs?v=20261008-complete2';
-import {Painter,SELECT_ASSETS} from './render.mjs?v=20261008-complete2';
-import {Input} from './input.mjs?v=20261008-complete2';
+import {CAST,BY_ID,STAGES,MODES,LINES,ENDINGS,CONTROLS,ACTION_NAMES,ART,makeJourney,journeyOptions,advanceJourney,VERSION} from './cast.mjs?v=20261207-mobile142';
+import {createMatch,step,DT,nextRound,resetTraining,prepareRoute,demonstration,restore,skillStatus,breakReady} from './core.mjs?v=20261207-mobile142';
+import {storage} from './save.mjs?v=20261207-mobile142';
+import {Painter,SELECT_ASSETS} from './render.mjs?v=20261207-mobile142';
+import {Input} from './input.mjs?v=20261207-mobile142';
 const $=s=>document.querySelector(s),screen=$('#screen'),modal=$('#modal'),cabinet=$('#cabinet'),db=storage();
 let page='home',match=null,run=null,paused=false,loaded=false,selection={mode:'free',p1:'growth',p2:'dream',stage:'workshop',difficulty:'normal',cursor:0},result=null,roundHandled=false,storyRecorded=false,eventCursor=0,message='',messageUntil=0,frameTime=performance.now(),accumulator=0,hudAt=0,saveAt=0,fpsFrames=0,fpsAt=performance.now(),fps=0,lowSamples=0,music=null,musicId='',audioUnlocked=false,soundContext=null,soundAt=0,menuIndex=0,remapping=false;
 const cloud=cloudSync(db,()=>{const line=$('#cloud-status');if(line)line.textContent=cloud.values().status;if(page==='home'&&loaded&&modal.hidden&&!!screen.querySelector('[data-action=resume]')!==!!resumable())render();});
@@ -32,9 +32,32 @@ const button=(label,action,data='',cls='')=>'<button type="button" class="art-bu
 const portrait=(id,extras='')=>'<img class="face" src="'+asset(BY_ID[id].portrait)+'" alt="'+BY_ID[id].name+'"><img class="frame" src="'+asset(ART.card)+'" alt="">'+extras;
 function fileProgress(completed,total){const state={completed,total,failed:0,percent:total?Math.floor(completed/total*100):100,ready:completed===total};$('#load-status').textContent='準備試玩素材 '+state.percent+'%';}
 const paint=new Painter($('#scene'),prefs),input=new Input(cabinet,()=>match,()=>loaded&&page==='battle'&&!paused&&!orientationBlocked()&&modal.hidden&&!document.hidden,prefs,menuKey);
-function orientationBlocked(){return document.documentElement.clientHeight>document.documentElement.clientWidth;}
-function rotationReturn(){const gate=$('#rotate');if(gate.querySelector('a'))return;const a=document.createElement('a');a.className='rotation-return';a.href=mobile?'../':'../../../?view=game-hub&v='+VERSION;a.setAttribute('aria-label','返回遊戲中心');const img=document.createElement('img');img.src=asset(ART.return);img.alt='返回遊戲中心';a.append(img);gate.append(a);}
-function resize(){const style=getComputedStyle(document.documentElement),safe=side=>parseFloat(style.getPropertyValue('--safe-'+side))||0,left=safe('left'),right=safe('right'),top=safe('top'),bottom=safe('bottom'),width=document.documentElement.clientWidth-left-right,height=document.documentElement.clientHeight-top-bottom,scale=Math.min(width/1280,height/720);cabinet.style.transform='scale('+scale+')';cabinet.style.left=left+(width-1280*scale)/2+'px';cabinet.style.top=top+(height-720*scale)/2+'px';const blocked=orientationBlocked(),was=!$('#rotate').hidden;$('#rotate').hidden=!blocked;if(blocked){input.reset();if(page==='battle'){paused=true;capture();}}else if(was&&page==='battle'){paused=true;showPause();}paint.resize();}
+function viewport(){
+ const v=window.visualViewport;
+ const width=v?.width||window.innerWidth||document.documentElement.clientWidth;
+ const height=v?.height||window.innerHeight||document.documentElement.clientHeight;
+ return {width,height,x:v?.offsetLeft||0,y:v?.offsetTop||0};
+}
+function orientationBlocked(){const {width,height}=viewport();return height>width;}
+function rotationReturn(){
+ const a=$('#rotate a');
+ if(a)a.href=mobile?'../':'../../../?view=game-hub&v='+VERSION;
+}
+function resize(){
+ const style=getComputedStyle(document.documentElement),safe=side=>parseFloat(style.getPropertyValue('--safe-'+side))||0;
+ const v=viewport(),left=safe('left'),right=safe('right'),top=safe('top'),bottom=safe('bottom');
+ const w=Math.max(1,v.width-left-right),h=Math.max(1,v.height-top-bottom),scale=Math.min(w/1280,h/720);
+ cabinet.style.transform='scale('+scale+')';
+ cabinet.style.left=v.x+left+(w-1280*scale)/2+'px';
+ cabinet.style.top=v.y+top+(h-720*scale)/2+'px';
+ const blocked=orientationBlocked(),was=!$('#rotate').hidden;
+ $('#rotate').hidden=!blocked;
+ if(blocked&&!was){input.reset();if(page==='battle'){paused=true;capture();}}
+ else if(was&&!blocked&&page==='battle'&&loaded)showPause();
+ paint.resize();
+}
+let resizeRequest=0;
+function queueResize(){cancelAnimationFrame(resizeRequest);resizeRequest=requestAnimationFrame(resize);}
 function preferences(){cabinet.style.setProperty('--controls-size',prefs().buttonSize);cabinet.style.setProperty('--controls-opacity',prefs().opacity);cabinet.style.setProperty('--control-x',prefs().offsetX+'px');cabinet.style.setProperty('--control-y',prefs().offsetY+'px');paint.resize();syncAudio();}
 function barGeometry(type,i){const life=type==='life',a=paint.meta[life?'life-frame':'energy-frame'],b=a?.bounds,s=a?.slot,W=life?420:265,H=life?63:47,X=life?(i?0:70):0,Y=life?26:0;if(!b||!s)return{x:life?(i?25:92):27,y:life?41:15,w:life?368:210,h:life?22:15};const x=(s.x-b.x)/b.w*W,w=s.w/b.w*W;return{x:X+(i?W-x-w:x),y:Y+(s.y-b.y)/b.h*H,w,h:s.h/b.h*H};}
 function fitBars(){for(let i=0;i<2;i++)for(const type of ['life','energy']){const g=barGeometry(type,i),window=$('#'+type+'-'+i),img=window.querySelector('img');window.style.left=g.x+'px';window.style.top=g.y+'px';window.style.width=g.w+'px';window.style.height=g.h+'px';img.style.width=g.w+'px';img.style.height=g.h+'px';}}
@@ -65,11 +88,11 @@ function render(){cabinet.dataset.screen=page;if(['select','setup'].includes(pag
  const c=BY_ID[result.hero];
  screen.innerHTML='<div class="duel-result"><div class="result-character"><img src="'+asset(c.poses[result.win?'victory':'hurt'])+'" alt="'+c.name+'"></div><div class="result-panel"><p>'+c.name+' · 星願工坊</p><h1>'+ (result.win?'勝利':'落敗')+'</h1><dl><div><dt>最高連擊</dt><dd>'+result.combo+'</dd></div><div><dt>總傷害</dt><dd>'+result.damage+'</dd></div><div><dt>斷魔</dt><dd>'+result.escapes+'</dd></div></dl>'+(mobile&&result.reward?'<p>本場獎勵 ＋'+result.reward+' 點</p>':'')+(result.route?'<p>本場完成 · '+ROUTE_NAMES[result.route]+'</p>':'')+'<div class="result-buttons">'+button('再戰','retry','','primary-action')+(mobile?'':button('換角','select'))+button(result.route?'重練本場連段':'練招','result-training')+button('主選單','home')+'</div></div></div>';return;
  }}
-async function start(options,existing=null,route=null){if(!loaded)return;const prepareAt=performance.now();exercise=null;routePractice=null;input.reset();const next=existing||createMatch(options);match=next;if(run?.mode==='survival'&&run.health!==null&&!existing)match.fighters[0].hp=Math.min(match.fighters[0].maxHp,Math.max(1,run.health));if(next.mode!=='training'){db.capture(next,run);cloud.dirty();}loaded=false;paused=true;music?.pause();$('#loading').hidden=false;try{await paint.battle(next,fileProgress);loaded=true;cabinet.dataset.matchReadyMs=Math.round(performance.now()-prepareAt);$('#loading').hidden=true;selection={...selection,...options};match=next;if(route){prepareRoute(next,route);routePractice=route;}page='battle';paused=false;roundHandled=false;storyRecorded=false;eventCursor=0;paint.seen=0;paint.effects=[];accumulator=0;fpsFrames=0;fpsAt=performance.now();lowSamples=0;render();resize();capture();syncAudio();sound('ready');}catch(e){loaded=true;$('#loading').hidden=true;paused=true;dialog('對戰素材載入失敗','<p class="notice error">'+esc(e.message)+'<br>可重新開始或接續對戰，已保存的進度仍保留。</p><div class="actions">'+button('返回主選單','home')+'</div>');}}
+async function start(options,existing=null,route=null){if(!loaded)return;const prepareAt=performance.now();exercise=null;routePractice=null;input.reset();const next=existing||createMatch(options);match=next;if(run?.mode==='survival'&&run.health!==null&&!existing)match.fighters[0].hp=Math.min(match.fighters[0].maxHp,Math.max(1,run.health));if(next.mode!=='training'){db.capture(next,run);cloud.dirty();}loaded=false;paused=true;music?.pause();$('#loading').hidden=false;try{await paint.battle(next,fileProgress);loaded=true;cabinet.dataset.matchReadyMs=Math.round(performance.now()-prepareAt);selection={...selection,...options};match=next;if(route){prepareRoute(next,route);routePractice=route;}page='battle';paused=false;roundHandled=false;storyRecorded=false;eventCursor=0;paint.seen=0;paint.effects=[];accumulator=0;fpsFrames=0;fpsAt=performance.now();lowSamples=0;render();resize();paint.draw(match,0);$('#loading').hidden=true;capture();syncAudio();sound('ready');}catch(e){loaded=true;$('#loading').hidden=true;paused=true;dialog('對戰素材載入失敗','<p class="notice error">'+esc(e.message)+'<br>可重新開始或接續對戰，已保存的進度仍保留。</p><div class="actions">'+button('返回主選單','home')+'</div>');}}
 function begin(){
  if(mobile){
   const p=readProgress(),hero=selection.p1;
-  start({...selection,mobileGuest:selection.mode==='free'?{id:crypto.randomUUID(),hero,difficulty:selection.difficulty}:null,mobileSkill:selection.mode==='free'?(p.skills[hero]||0):null,mobileWear:p.wear[hero]?hero:null});
+  start({...selection,mobileGuest:selection.mode==='free'?{id:typeof crypto.randomUUID==='function'?crypto.randomUUID():Array.from(crypto.getRandomValues(new Uint32Array(4)),part=>part.toString(16).padStart(8,'0')).join(''),hero,difficulty:selection.difficulty}:null,mobileSkill:selection.mode==='free'?(p.skills[hero]||0):null,mobileWear:p.wear[hero]?hero:null});
   return;
  }
  run=['story','survival'].includes(selection.mode)?makeJourney(selection.mode,selection.p1,selection.difficulty,selection.stage):null;start(run?journeyOptions(run):selection);}
@@ -132,7 +155,9 @@ function unpause(){if(orientationBlocked())return;close();input.reset();paused=f
 async function action(a,el={dataset:{}}){const d=el.dataset;
  if(a==='select-training'){selection={...selection,mode:'training'};begin();}else if(a==='result-training'){run=null;start({...selection,mode:'training',p1:result.hero,p2:result.opponent},null,result.route||'combo');}else if(a==='mode')mode(d.mode);else if(a==='pick'){selection[selection.cursor?'p2':'p1']=d.id;render();}else if(a==='cursor'){selection.cursor=Number(d.player);render();}else if(a==='confirm')confirmSelection();
  else if(a==='home'){if(mobile){location.href='../';return;}capture();input.reset();page='home';paused=false;match=null;run=null;render();syncAudio();}else if(a==='select'||a==='leave'){capture();input.reset();page='select';selection.cursor=0;paused=false;render();}
- else if(a==='stage'){selection.stage=d.stage;render();warmAssets([STAGES.find(s=>s.id===selection.stage).art]);}else if(a==='difficulty'){selection.difficulty=d.difficulty;render();}else if(a==='start')begin();
+ else if(a==='stage'){selection.stage=d.stage;render();warmAssets([STAGES.find(s=>s.id===selection.stage).art]);}else if(a==='difficulty'){selection.difficulty=d.difficulty;render();}else if(a==='start'){
+ try{begin();}catch(e){dialog('無法開始對戰','<p class="notice error">'+esc(e.message)+'</p><div class="actions">'+button('返回大廳','home')+'</div>');}
+ }
  else if(a==='resume'&&resumable()){try{const s=db.get();run=s.run?structuredClone(s.run):null;start({mode:s.active.mode,p1:s.active.fighters[0].id,p2:s.active.fighters[1].id,stage:s.active.stage,difficulty:s.active.difficulty},restore(s.active));}catch(e){dialog('接續失敗','<p class="notice error">'+esc(e.message)+'</p><div class="actions">'+button('完成','close')+'</div>');}}
  else if(a==='pause')showPause();else if(a==='unpause')unpause();else if(a==='close')close();else if(a==='settings')settings();else if(a==='keys')keySettings();else if(a==='moves')moves();else if(a==='help')help();
  else if(a==='exercise'){resetTraining(match,'close');match.dummy=d.exercise==='throw'?'guard':'stand';exercise=challengeState(d.exercise,match.nextId);unpause();}else if(a==='training')training();else if(a==='rules-training'||a==='rules-pressure'){
@@ -162,19 +187,25 @@ modal.addEventListener('change',async e=>{const el=e.target;if(el.dataset.settin
 function syncAudio(){audioV2.configure({...prefs(),music:prefs().music&&!paused},page,match?.stage||selection.stage);}
 function sound(type,event={}){audioV2.play(type,{character:match?.fighters[event.fighter]?.id,key:event.key,side:event.fighter||0});}
 for(const event of ['pointerdown','keydown'])document.addEventListener(event,()=>{audioUnlocked=true;audioV2.unlock();syncAudio();},{once:true});
-function frame(t){const elapsed=Math.min(.1,(t-frameTime)/1000);frameTime=t;input.poll();if(loaded){if(page==='battle'&&match){if(!paused&&!orientationBlocked()&&!document.hidden){accumulator+=elapsed;let n=0;while(accumulator>=DT&&n++<8){step(match);accumulator-=DT;}if(n>=8)accumulator=0;}else accumulator=0;paint.draw(match,elapsed);for(const e of match.events){if(e.id<=eventCursor)continue;eventCursor=e.id;if(['hit','block','super','counter','jump','dash','throw','shield','break','fight','land-impact'].includes(e.type))sound(e.type,e);if(e.type==='attack'){sound('swing',e);if(e.key==='skill')sound('skill',e);}if(e.type==='reject')notify(e.why);if(e.type==='break')notify('格擋崩解！');if(e.type==='knock-limit')notify((e.fighter+1)+'P · 擊倒值已滿');
+function frame(t){const elapsed=Math.min(.1,(t-frameTime)/1000);frameTime=t;input.poll();if(loaded){if(page==='battle'&&match){if(!paused&&!orientationBlocked()&&!document.hidden){accumulator+=elapsed;let n=0;while(accumulator>=DT&&n++<8){step(match);accumulator-=DT;}if(n>=8)accumulator=0;}else accumulator=0;try{paint.draw(match,elapsed);}catch(e){
+  paused=true;input.reset();
+  dialog('戰鬥畫面已暫停','<p class="notice error">'+esc(e.message)+'</p><div class="actions">'+button('重新進場','start')+button('返回大廳','home')+'</div>');
+  page='recover';
+ }for(const e of match.events){if(e.id<=eventCursor)continue;eventCursor=e.id;if(['hit','block','super','counter','jump','dash','throw','shield','break','fight','land-impact'].includes(e.type))sound(e.type,e);if(e.type==='attack'){sound('swing',e);if(e.key==='skill')sound('skill',e);}if(e.type==='reject')notify(e.why);if(e.type==='break')notify('格擋崩解！');if(e.type==='knock-limit')notify((e.fighter+1)+'P · 擊倒值已滿');
  if(e.type==='escape')notify((e.fighter+1)+'P · 斷魔 −'+e.cost+' MP');}if(t-hudAt>66){hud();hudAt=t;}if(match.phase==='round'&&!roundHandled&&!orientationBlocked()){roundHandled=true;paused=true;capture();setTimeout(()=>{if(page!=='battle'||match.phase!=='round')return;dialog(match.result.winner<0?'本回合平手':BY_ID[match.fighters[match.result.winner].id].name+' 拿下本回合','<p class="notice">'+match.wins.join(' : ')+' · '+(match.result.reason==='TIME'?'時間到':'K.O.')+'</p><div class="actions">'+button(match.result.matchOver?'查看戰績':'下一回合',match.result.matchOver?'match-result':'next-round')+'</div>');},900);}if(t-saveAt>10000){capture();saveAt=t;}}
  else if(page==='home')paint.menu(t/1000);else if(page==='select'||page==='setup')paint.showcase(selection.p1,selection.p2,t/1000);else if(page==='result')paint.result(result.hero,result.win);
  fpsFrames++;if(t-fpsAt>=1000){fps=Math.round(fpsFrames*1000/(t-fpsAt));fpsFrames=0;fpsAt=t;if(page==='battle'&&!paused&&prefs().quality==='auto'&&fps<45)lowSamples++;else lowSamples=0;if(lowSamples>=3&&!paint.low){paint.low=true;paint.resize();notify('已切換效能模式，維持操作流暢');}}}requestAnimationFrame(frame);}
 cabinet.addEventListener('scroll',()=>{if(cabinet.scrollTop||cabinet.scrollLeft){cabinet.scrollTop=0;cabinet.scrollLeft=0;}},{passive:true});
-window.addEventListener('resize',resize);document.addEventListener('visibilitychange',()=>{if(document.hidden&&page==='battle')showPause();input.reset();syncAudio();});window.addEventListener('pagehide',()=>{capture();input.reset();audioV2.pause();});
+window.addEventListener('resize',queueResize);
+window.addEventListener('orientationchange',queueResize);
+window.visualViewport?.addEventListener('resize',queueResize);document.addEventListener('visibilitychange',()=>{if(document.hidden&&page==='battle')showPause();input.reset();syncAudio();});window.addEventListener('pagehide',()=>{capture();input.reset();audioV2.pause();});
 if(App){
  App.addListener('appStateChange',({isActive})=>{if(!isActive&&page==='battle'){showPause();audioV2.pause();}});
  if(globalThis.Capacitor.getPlatform()==='android'){
   App.addListener('backButton',()=>{if(page==='home'&&modal.hidden)App.minimizeApp();else if(page==='battle'&&!modal.hidden&&match?.phase==='round')capture();else menuKey('Escape');});
  }
 }
-try{resize();await paint.load(fileProgress);loaded=true;cabinet.dataset.menuReadyMs=Math.round(performance.now());$('#loading').hidden=true;preferences();render();if(db.damaged())dialog('存檔需要檢查','<p class="notice">無法讀取本機存檔。已有帳號的玩家可重新登入同步。</p><div class="actions">'+button('操作設定','settings')+button('完成','close')+'</div>');}catch(e){$('#load-status').textContent='載入失敗：'+e.message+'。請重新整理再試。';}
+try{rotationReturn();resize();await paint.load(fileProgress);loaded=true;cabinet.dataset.menuReadyMs=Math.round(performance.now());$('#loading').hidden=true;preferences();render();if(db.damaged())dialog('存檔需要檢查','<p class="notice">無法讀取本機存檔。已有帳號的玩家可重新登入同步。</p><div class="actions">'+button('操作設定','settings')+button('完成','close')+'</div>');}catch(e){$('#load-status').textContent='載入失敗：'+e.message+'。請重新整理再試。';}
 requestAnimationFrame(frame);
 
 

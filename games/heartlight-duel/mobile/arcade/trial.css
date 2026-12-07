@@ -154,3 +154,6 @@ button{-webkit-tap-highlight-color:transparent}
 .route-hud[data-complete=true] strong{color:#bbf996}
 
 .control-pad .control:is([data-control="skill"],[data-control="skill2"],[data-control="super"]) span{font-size:13px;white-space:nowrap}
+#rotate a{display:inline-flex;min-height:44px;align-items:center;padding:8px 18px;border:1px solid #87d5da;border-radius:12px;color:#e9ffff;background:#173840;text-decoration:none}
+#scene{background:#11192a url(trial-art/workshop.webp) center/cover}
+[data-screen=recover] #screen{opacity:.45}

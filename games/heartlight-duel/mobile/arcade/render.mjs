@@ -1,10 +1,16 @@
 import {FRAME_BOXES,battlePose,RECOVERY_LEAD,recoveryFramesAt} from './animation.mjs';
 import {available} from './trial-art/poses.mjs';
-import {CAST,BY_ID,STAGES,ART} from './cast.mjs?v=20261008-complete2';
-import {WIDTH,HEIGHT,FLOOR,hurtBox,attackBox,arenaWidth,WORKSHOP_PLATFORMS} from './core.mjs?v=20261008-complete2';
+import {CAST,BY_ID,STAGES,ART} from './cast.mjs?v=20261207-mobile142';
+import {WIDTH,HEIGHT,FLOOR,hurtBox,attackBox,arenaWidth,WORKSHOP_PLATFORMS} from './core.mjs?v=20261207-mobile142';
 export const BOOT_ASSETS=[ART.return,ART.menu,ART.logo,ART.button,ART.panel,BY_ID.growth.poses.idle,BY_ID.dream.poses.idle,BY_ID.growth.poses['walk-a'],BY_ID.growth.poses['walk-b']];
 export const SELECT_ASSETS=[ART.select,ART.card,...CAST.filter(c=>['growth','dream'].includes(c.id)).flatMap(c=>[c.portrait,c.poses.idle])].filter(src=>!BOOT_ASSETS.includes(src));
 export function matchAssets(m){return [...Object.values(ART),STAGES.find(s=>s.id===m.stage).art,...m.fighters.flatMap(f=>Object.values(BY_ID[f.id].poses))];}
+async function mapImages(entries,load){
+ let index=0;
+ await Promise.all(Array.from({length:Math.min(4,entries.length)},async()=>{
+  while(index<entries.length){const entry=entries[index++];await load(entry);}
+ }));
+}
 export class Painter {
  constructor(canvas,settings){this.canvas=canvas;this.ctx=canvas.getContext('2d',{alpha:false});this.settings=settings;this.images=new Map();this.frameImages=new Map();this.meta={};this.pending=new Map();this.urls=new Map();this.sources=new Map();this.effects=[];this.seen=0;this.camera=null;this.outlines=new Map();this.low=false;addEventListener("cxq-quality-change",event=>{if(this.settings().quality==="auto"){this.low=event.detail.quality==="economy";this.resize();}});}
  url(src){return this.path(src)||'trial-art/clear.png';}
@@ -21,20 +27,27 @@ export class Painter {
   }
   return null;
  }
+ image(path){
+  if(!this.pending.has(path)){
+   const result=new Promise((resolve,reject)=>{
+    const image=new Image();
+    const timer=setTimeout(()=>reject(Error('圖片載入逾時：'+path)),14000);
+    image.onload=()=>{clearTimeout(timer);resolve(image);};
+    image.onerror=()=>{clearTimeout(timer);reject(Error('無法讀取圖片：'+path));};
+    image.src=path;
+   }).catch(error=>{this.pending.delete(path);throw error;});
+   this.pending.set(path,result);
+  }
+  return this.pending.get(path);
+ }
  async group(files, progress=()=>{}){
   let complete=0;
   const sources=[...new Set(files)].filter(src=>this.path(src));
   progress(0,sources.length);
-  await Promise.all(sources.map(async src=>{
-   const path=this.path(src);
-   if(!this.pending.has(path))this.pending.set(path,(async()=>{
-    const image=new Image();
-    image.src=path;
-    try{await image.decode();return image;}catch(error){this.pending.delete(path);throw error;}
-   })());
-   this.images.set(src,await this.pending.get(path));
+  await mapImages(sources,async src=>{
+   this.images.set(src,await this.image(this.path(src)));
    progress(++complete,sources.length);
-  }));
+  });
  }
  async load(progress){await this.group(BOOT_ASSETS,progress);this.resize();}
  source(src){return this.sources.get(src)||src;}
@@ -44,18 +57,16 @@ export class Painter {
   const frames=[...available].filter(frame=>ids.some(id=>frame.startsWith(id+'-')));
   let loaded=0;
   progress(0,frames.length);
-  await Promise.all(frames.map(async frame=>{
-   const path='trial-art/'+frame+'.webp';
-   if(!this.pending.has(path))this.pending.set(path,(async()=>{
-    const image=new Image();
-    image.src=path;
-    try{await image.decode();return image;}catch(error){this.pending.delete(path);throw error;}
-   })());
-   this.frameImages.set(frame,await this.pending.get(path));
+  await mapImages(frames,async frame=>{
+   try{this.frameImages.set(frame,await this.image('trial-art/'+frame+'.webp'));}
+   catch(error){console.warn(error.message);if(frame.endsWith('-idle'))throw error;}
    progress(++loaded,frames.length);
-  }));
+  });
  }
- resize(){const quality=this.settings().quality,ratio=quality==='low'||this.low?1:Math.min(1.5,devicePixelRatio||1);this.canvas.width=WIDTH*ratio;this.canvas.height=HEIGHT*ratio;this.ctx.setTransform(ratio,0,0,ratio,0,0);}
+ resize(){const quality=this.settings().quality,ratio=quality==='low'||this.low||(quality==='auto'&&matchMedia('(pointer: coarse)').matches)?1:Math.min(1.5,devicePixelRatio||1);if(!this.ctx)throw Error('此瀏覽器無法啟用戰鬥畫布');
+  const width=Math.round(WIDTH*ratio),height=Math.round(HEIGHT*ratio);
+  if(this.canvas.width!==width||this.canvas.height!==height){this.canvas.width=width;this.canvas.height=height;}
+  this.ctx.setTransform(width/WIDTH,0,0,height/HEIGHT,0,0);}
  sprite(id,pose,x,y,height,facing=1,alpha=1,lean=0){
   const fallback={windup:'guard',recover:'idle',sweep:'heavy',launcher:'skill',air:'jump',finisher:'heavy',throw:'heavy','walk-pass':'idle'};
   const artPose=available.has(id+'-'+pose)?pose:fallback[pose]||'idle';
@@ -79,7 +90,7 @@ export class Painter {
  }
  groundedPose(f,pose,angle,offset=0,lift=0,alpha=1){
   const id=f.id,img=this.frameImages.get(id+'-'+pose);
-  if(!img)return;
+  if(!img){this.sprite(id,'idle',f.x,f.y,BY_ID[id].height,f.knockFacing||f.facing,alpha);return;}
   const [anchor,length]=FRAME_BOXES[id][pose],aspect=img.width/img.height;
   const w=pose==='collapsed'?length:length*aspect,h=w/aspect;
   const key=id+'-'+pose;
@@ -212,7 +223,7 @@ export class Painter {
   c.restore();return;
  }const b=this.meta[src.split('/').pop().replace('.webp','')]?.bounds||{x:0,y:0,w:1,h:1},c=this.ctx;c.save();c.globalAlpha=alpha;c.translate(flip?x+w:x,y);if(flip)c.scale(-1,1);c.drawImage(img,-w*b.x/b.w,-h*b.y/b.h,w/b.w,h/b.h);c.restore();}
  draw(m,elapsed=1/60){this.costume=m.options?.mobileWear;const c=this.ctx;c.clearRect(0,0,WIDTH,HEIGHT);const stage=STAGES.find(s=>s.id===m.stage)||STAGES[0];const view=this.view(m,elapsed);
- this.bitmap(stage.art,0,0,WIDTH,HEIGHT);
+ if(arenaWidth(m)===WIDTH)this.bitmap(stage.art,0,0,WIDTH,HEIGHT);else{c.fillStyle='#10192c';c.fillRect(0,0,WIDTH,HEIGHT);}
  c.save();
  c.translate(-view.x*view.scale,FLOOR*(1-view.scale));
  c.scale(view.scale,view.scale);

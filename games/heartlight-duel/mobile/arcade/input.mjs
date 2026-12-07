@@ -1,5 +1,5 @@
-import {CONTROLS} from './cast.mjs?v=20261008-complete2';
-import {command,setHeld,clearInputs} from './core.mjs?v=20261008-complete2';
+import {CONTROLS} from './cast.mjs?v=20261207-mobile142';
+import {command,setHeld,clearInputs} from './core.mjs?v=20261207-mobile142';
 const heldKeys=['left','right','up','down','lightHeld'];
 export class Input {
  constructor(stage,getMatch,active,settings,menu){this.stage=stage;this.getMatch=getMatch;this.active=active;this.settings=settings;this.menu=menu;this.sources=new Map();this.order=0;this.attacks=new Map();this.taps=[{},{}];this.gamepadPrevious=[];this.pointerMoves=new Map();this.stickId=null;this.bind=null;
