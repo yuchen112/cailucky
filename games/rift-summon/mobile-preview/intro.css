@@ -1,74 +1,20 @@
-:root{color-scheme:dark;--base:#141022;--paper:#fff5e2;--soft:#dccfe4;--gold:#f4d391;--rule:#57445f}
+:root{color-scheme:dark;--base:#141022;--paper:#fff5e2;--soft:#ded2e5;--gold:#f4d391;--rule:#57445f}
 *{box-sizing:border-box}
-body{margin:0;background:var(--base);color:var(--paper);font-family:"PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.65}
-a{color:inherit;text-decoration:none}
-a:focus-visible{outline:2px solid var(--gold);outline-offset:5px;border-radius:4px}
-.shell{width:min(1120px,calc(100% - 64px));margin-inline:auto}
-.cover{min-height:clamp(570px,82svh,790px);display:flex;flex-direction:column;background:linear-gradient(0deg,var(--base),transparent 32%),linear-gradient(90deg,#130e22f5 1%,#130e22c9 30%,#130e2210 72%),url("cover.webp") center 42%/cover}
-.nav{display:flex;justify-content:space-between;align-items:center;padding-block:20px;border-bottom:1px solid #f4d39144;font-size:.94rem}
-.brand{font-weight:750;letter-spacing:.08em}
-.nav a:last-child,footer a{color:var(--soft)}
-.cover-copy{margin-block:auto;padding-block:60px 84px}
-.status{display:inline-block;margin:0 0 20px;color:var(--gold);font-size:.92rem;font-weight:750;letter-spacing:.15em;border-block:1px solid #f4d39177;padding:5px 0}
-h1,h2,h3{line-height:1.2;margin:0}
-h1{font-family:"Songti TC","Noto Serif TC","PMingLiU",serif;font-size:clamp(3rem,7.5vw,6.8rem);letter-spacing:.035em;text-shadow:0 5px 25px #0a0712}
-h1 span{display:block;margin-bottom:.5rem;color:var(--gold);font:700 .32em/1 system-ui,sans-serif;letter-spacing:.22em}
-.lead{font-size:clamp(1.1rem,2.15vw,1.55rem);color:var(--soft);margin:1.4rem 0}
-.preview-link{display:inline-flex;align-items:center;gap:1em;min-height:48px;padding:9px 20px;background:var(--gold);color:#21172c;font-weight:750;border-radius:5px}
-.preview-link:hover{background:var(--paper)}
-.cover-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
-.secondary-link{background:#1b132b;border:1px solid var(--gold);color:var(--paper)}
-.secondary-link:hover{background:#312342}
-.text-link{display:inline-flex;align-items:center;min-height:44px;gap:.5em;color:var(--gold);text-decoration:underline;text-underline-offset:.26em}
-.text-link:hover{color:var(--paper)}
-.cover-actions .text-link{padding-inline:6px}
-.update-hint{margin:.66rem 0 0;color:var(--soft);font-size:.94rem}
-main{padding-block:56px 68px}
-.section-head{border-bottom:1px solid var(--rule);padding-bottom:24px;margin-bottom:28px}
-h2{font-size:clamp(1.7rem,4vw,2.4rem)}
-.section-head p,figcaption p{color:var(--soft);margin:7px 0 0}
-.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-figure{margin:0}
-figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--rule);border-radius:8px}
-figcaption{padding-top:16px}
-h3{font-size:1.3rem;color:var(--gold)}
-footer{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;border-top:1px solid var(--rule);padding-block:24px 32px}
-@media(max-width:680px){
-  .shell{width:calc(100% - 36px)}
-  .cover{min-height:650px;background:linear-gradient(0deg,var(--base) 2%,#141022dd 29%,#14102200 75%),linear-gradient(180deg,#120c20e0 0%,transparent 22%),url("cover.webp") 87% top/auto 77% no-repeat}
-  .cover-copy{margin-top:auto;margin-bottom:0;padding-block:174px 40px}
-  .status{margin-bottom:13px}
-  .lead{margin:1rem 0}
-  .desktop{display:none}
-  main{padding-block:24px 48px}
-  .features{grid-template-columns:1fr}
-}
-.intro .section-head p{max-width:70ch}
-.contents{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 12px}
-.contents a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);border-bottom:1px solid var(--rule)}
-.contents a:hover,.contents a:focus-visible{color:var(--paper)}
-.game-section{padding-block:52px;border-bottom:1px solid var(--rule);scroll-margin-top:16px}
-.game-section:last-child{border-bottom:0;padding-bottom:0}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 30px;margin:0 0 30px;padding-left:1.4em}
-.steps li{padding-left:4px}
-.steps li::marker{color:var(--gold);font-weight:700}
-.steps p,.split p,.account p{color:var(--soft)}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 38px;align-items:center}
-.game-facts{display:flex;flex-wrap:wrap;gap:12px 27px;margin:20px 0}
-.game-facts div{display:flex;flex-direction:column-reverse}
-.game-facts dt{font-size:.95rem;color:var(--soft)}
-.game-facts dd{margin:0;color:var(--gold);font-size:1.65rem;font-weight:700;line-height:1.2}
-.feature-list{margin:15px 0 0;padding:0;list-style:none}
-.feature-list li{padding:8px 0;border-bottom:1px solid #57445f66}
-.feature-list li:last-child{border-bottom:0}
-.feature-list strong{display:block;color:var(--gold)}
-.feature-list span{color:var(--soft)}
-.account .features{margin-top:23px}
-figure a{display:block;border-radius:8px}
-figure a:hover img{border-color:var(--gold)}
-@media(max-width:680px){
- .game-section{padding-block:34px}
- .steps,.split{grid-template-columns:1fr}
- .steps{gap:0}
- .contents{column-gap:14px}
-}
+body{margin:0;background:var(--base);color:var(--paper);font-family:"PingFang TC","Microsoft JhengHei",system-ui,sans-serif;font-size:1.0625rem;line-height:1.8}
+.shell{width:min(46rem,calc(100% - 2.25rem));margin-inline:auto}
+a{color:var(--gold);text-underline-offset:.24em}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.site-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1.2rem;padding-block:1rem;border-bottom:1px solid var(--rule);font-size:.94rem}
+.site-nav a,.contents a{display:inline-flex;align-items:center;min-height:44px}
+h1,h2{line-height:1.25;text-wrap:balance}
+h1{margin:2.7rem 0 .72rem;font-size:clamp(2rem,7.3vw,3.7rem);letter-spacing:.025em}
+h2{margin:0 0 .7rem;font-size:clamp(1.4rem,5vw,1.85rem)}
+.lead,p,li{color:var(--soft)}
+.lead{font-size:clamp(1.05rem,3.3vw,1.2rem);margin:0 0 1.8rem}
+.contents{display:flex;flex-wrap:wrap;gap:.12rem 1.2rem;border-block:1px solid var(--rule);padding-block:.4rem}
+section{padding-block:1.6rem;border-bottom:1px solid var(--rule);scroll-margin-top:.8rem}
+section p{margin:.7rem 0 0}
+ol{margin:.7rem 0 0;padding-left:1.3rem}
+li+li{margin-top:.7rem}
+strong,li::marker{color:var(--gold)}
+footer{padding-block:1.2rem 2rem;color:var(--soft);font-size:.9rem}
