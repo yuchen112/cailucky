@@ -74,7 +74,7 @@
 <details><summary>手機可以安裝嗎？</summary><p>這份安裝包適用於 Windows x64 電腦。可在手機瀏覽說明並複製<a href="../#download">工作台下載頁</a>的連結，再到電腦開啟。</p></details>
 <details><summary>為什麼影音工具顯示尚未開通？</summary><p>核對左側底部的帳號名稱或信箱。影音工具會根據目前登入帳號的開通狀態顯示。</p></details>
 <details><summary>安裝檔被安全性軟體攔截時怎麼辦？</summary><p>先確認檔案來自官網下載入口，再使用 <kbd>Get-FileHash -Algorithm SHA256</kbd> 比對下方校驗值。若校驗值不同、檔案遭隔離或防毒軟體回報威脅，請停止安裝並查看 Windows 安全性的「保護歷程記錄」。</p><p><a href="https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app">Microsoft 的保護歷程記錄說明</a></p></details>
-<details><summary>SHA-256 校驗值</summary><p>可在 PowerShell 用 <kbd>Get-FileHash</kbd> 計算下載檔的 SHA-256，再依檔名比對對應的官方校驗值。<a href="https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.24/CxQ-Workbench-Setup-0.7.24-x64-SHA256.txt">完整安裝包 SHA-256</a> · <a href="https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.24/CxQ-Workbench-Update-0.7.23-to-0.7.24-x64-SHA256.txt">0.7.23 小型更新包 SHA-256</a> · <a href="https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.24/CxQ-Workbench-Update-0.7.22-to-0.7.24-x64-SHA256.txt">0.7.22 小型更新包 SHA-256</a> · <a href="https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.24/CxQ-Workbench-Update-0.7.21-to-0.7.24-x64-SHA256.txt">0.7.21 小型更新包 SHA-256</a> · <a href="https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.24/CxQ-Workbench-Update-0.7.20-to-0.7.24-x64-SHA256.txt">0.7.20 小型更新包 SHA-256</a></p></details>
+<details><summary>SHA-256 校驗值</summary><p>可在 PowerShell 用 <kbd>Get-FileHash -Algorithm SHA256</kbd> 計算下載檔的 SHA-256，再與下方校驗值比對。</p><p>0.7.25 Windows x64 完整安裝包<br><code>FED1ED860F959F238BA9699AECDEEAF6D18BE5A2EDAFF9050E606C82F7886E69</code></p><p><a href="https://github.com/yuchen112/cailucky/releases/download/workbench-v0.7.25/CxQ-Workbench-Setup-0.7.25-x64-SHA256.txt">下載官方 SHA-256 校驗檔</a></p></details>
 </section>
   <nav class="doc-next" aria-label="相鄰說明">
    <a class="button" href="../#tools">← 全部使用說明</a>
@@ -87,13 +87,13 @@
 <footer class="site-footer">
  <div class="container">
   <div class="footer-info">
-   <p class="footer-product"><strong>CxQ 工作台</strong> <span class="footer-version">工作台版本 0.7.24</span></p>
+   <p class="footer-product"><strong>CxQ 工作台</strong> <span class="footer-version">工作台版本 0.7.25</span></p>
    <p class="footer-caption">© 2026 CxQ 工作台。第三方元件依各自的授權條款提供，相關授權隨安裝包附上。</p>
   </div>
   <nav class="footer-links" aria-label="工作台頁尾導覽">
    <a href="../">工作台首頁</a>
    <a href="settings.html#updates">更新說明</a>
-   <a href="https://github.com/yuchen112/cailucky/releases/tag/workbench-v0.7.24">發行說明</a>
+   <a href="https://github.com/yuchen112/cailucky/releases/tag/workbench-v0.7.25">發行說明</a>
    <a href="../../">回 CxQ 官網</a>
   </nav>
  </div>
