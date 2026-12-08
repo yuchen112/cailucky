@@ -1,17 +1,17 @@
 {
   "windows": {
-    "notes": "圖鑑新增卡牌升級預覽，支援獨立調整卡牌與效果等級並比較素質。調整八品階卡牌和英雄牌面文字的字級及對位。",
-    "bytes": 733253864,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.5/CxQ-RiftSummon-Windows-0.13.5.exe",
-    "sha256": "25a8940b93c1dc0998da7454fad4afbdbe330154ab20d1b3d1f026b8229bb30b",
-    "version": "0.13.5"
+    "bytes": 744987880,
+    "notes": "修正 Android Google 登入返回流程。編隊可卸牌並以單張卡出戰，背包改為逐件顯示，圖鑑加入三種持有篩選與七日首領資料。好友、公會及競技場各有入口，英雄保留實際取得品階，新增金幣強化與全角色時裝立繪及台詞。",
+    "version": "0.13.6",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.6/CxQ-RiftSummon-Windows-0.13.6.exe",
+    "sha256": "416fd43877be42e173874d32b440689b6ae79c0d8b4ed5b9f1a1fdfc36caed98"
   },
   "android": {
-    "notes": "圖鑑新增卡牌升級預覽，支援獨立調整卡牌與效果等級並比較素質。調整八品階卡牌和英雄牌面文字的字級及對位。",
-    "bytes": 679477048,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.5/CxQ-RiftSummon-Android-0.13.5.apk",
-    "sha256": "742e56116997699cf11e191bc6e443a538271ede3b60929443135db4718007ca",
-    "version": "0.13.5"
+    "bytes": 691228965,
+    "notes": "修正 Android Google 登入返回流程。編隊可卸牌並以單張卡出戰，背包改為逐件顯示，圖鑑加入三種持有篩選與七日首領資料。好友、公會及競技場各有入口，英雄保留實際取得品階，新增金幣強化與全角色時裝立繪及台詞。",
+    "version": "0.13.6",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.6/CxQ-RiftSummon-Android-0.13.6.apk",
+    "sha256": "fdc48efe6645f7c15a4de26c1f30564f97845dce6a65a71c382f088c8f83aff0"
   },
   "resources": {
     "base_version": "0.12.9",
