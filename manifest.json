@@ -1,17 +1,17 @@
 {
   "windows": {
-    "version": "0.13.7",
-    "bytes": 744989048,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.7/CxQ-RiftSummon-Windows-0.13.7.exe",
-    "notes": "官方信箱支援經驗之書 R、SR、S、SSR 四種附件。領取後可在背包的素材分類查看。",
-    "sha256": "93e0fd9e7bfd450637ac7f183b30c8762f844ba8ac3b24751671d6531f259d51"
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.16.0/CxQ-RiftSummon-Windows-0.16.0.exe",
+    "notes": "《CxQ 裂界召喚》全面改為 3D 冒險。到小屋衣櫃選擇十位主角，體驗四種表情動作，帶著寵物前往星縫城。開放 99 章主線、四區寵物副本和練功房。3D 進度從頭開始且存於本機，舊卡牌進度保留但不互通。",
+    "version": "0.16.0",
+    "bytes": 507800320,
+    "sha256": "b28948a3af9fd5d6be29968a5b1da7b0b1fcee6829b390860b318ecffb167f5a"
   },
   "android": {
-    "bytes": 691233061,
-    "notes": "官方信箱支援經驗之書 R、SR、S、SSR 四種附件。領取後可在背包的素材分類查看。",
-    "version": "0.13.7",
-    "sha256": "f979930b26dcaa6d3546c0dc04db5b371e9dafca54553192ecf61f2a2813f061",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.13.7/CxQ-RiftSummon-Android-0.13.7.apk"
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.16.0/CxQ-RiftSummon-Android-0.16.0.apk",
+    "notes": "《CxQ 裂界召喚》全面改為 3D 冒險。到小屋衣櫃選擇十位主角，體驗四種表情動作，帶著寵物前往星縫城。開放 99 章主線、四區寵物副本和練功房。3D 進度從頭開始且存於本機，舊卡牌進度保留但不互通。",
+    "version": "0.16.0",
+    "bytes": 459025440,
+    "sha256": "da48ea08bb9f2b733344dd5de2dfa588a0517323d1b435fb5da57e485c389558"
   },
   "resources": {
     "base_version": "0.12.9",
