@@ -1,17 +1,17 @@
 {
   "windows": {
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.16.0/CxQ-RiftSummon-Windows-0.16.0.exe",
-    "notes": "《CxQ 裂界召喚》全面改為 3D 冒險。到小屋衣櫃選擇十位主角，體驗四種表情動作，帶著寵物前往星縫城。開放 99 章主線、四區寵物副本和練功房。3D 進度從頭開始且存於本機，舊卡牌進度保留但不互通。",
-    "version": "0.16.0",
-    "bytes": 507800320,
-    "sha256": "b28948a3af9fd5d6be29968a5b1da7b0b1fcee6829b390860b318ecffb167f5a"
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.17.0/CxQ-RiftSummon-Windows-0.17.0.exe",
+    "version": "0.17.0",
+    "bytes": 508014544,
+    "notes": "《CxQ 裂界召喚》0.17.0。Google 帳號可同步 3D 進度，訪客仍存在本機。新增星縫城多人同屏、好友與郵局贈禮、裂隙魔物誌、首領半血招式、寵物融合與洗鍊。XUR 每隻 1,200 碎片，區域召喚改用鑽石。",
+    "sha256": "af8d4e4714cdf4bbba3ece4bc970e04ac0055035d0bc6dbd7c3f0c1df1cfa28f"
   },
   "android": {
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.16.0/CxQ-RiftSummon-Android-0.16.0.apk",
-    "notes": "《CxQ 裂界召喚》全面改為 3D 冒險。到小屋衣櫃選擇十位主角，體驗四種表情動作，帶著寵物前往星縫城。開放 99 章主線、四區寵物副本和練功房。3D 進度從頭開始且存於本機，舊卡牌進度保留但不互通。",
-    "version": "0.16.0",
-    "bytes": 459025440,
-    "sha256": "da48ea08bb9f2b733344dd5de2dfa588a0517323d1b435fb5da57e485c389558"
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.17.0/CxQ-RiftSummon-Android-0.17.0.apk",
+    "version": "0.17.0",
+    "bytes": 459240942,
+    "notes": "《CxQ 裂界召喚》0.17.0。Google 帳號可同步 3D 進度，訪客仍存在本機。新增星縫城多人同屏、好友與郵局贈禮、裂隙魔物誌、首領半血招式、寵物融合與洗鍊。XUR 每隻 1,200 碎片，區域召喚改用鑽石。",
+    "sha256": "79f42ffbac37d0b3c71f07f4de9029037ae1e786ea5b7ef66c53929610126e79"
   },
   "resources": {
     "base_version": "0.12.9",
