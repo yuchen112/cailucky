@@ -1,0 +1,16 @@
+{
+  "windows": {
+    "version": "0.14.0",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/rift3d-v0.14.0/CxQ-Rift3D-Windows-0.14.0.exe",
+    "sha256": "c766bbe2eb758cc6cb0878461d29dda2bac8f08ba6d8ce5373c85cff3180e3f4",
+    "bytes": 152456016,
+    "notes": "《CxQ 裂界召喚・裂隙初光》3D 試玩版。縫星城有三層街區、四座城門與五間店。可體驗第一章「斷橋哨站」、寵物體驗關「桃花迷蹤」、限時活動「百燈歸巷」和練功房「聽竹小院」。首版收錄 4 隻寵物。首次遊玩請獨立安裝，進度保存在本機，與卡牌版分開。"
+  },
+  "android": {
+    "version": "0.14.0",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/rift3d-v0.14.0/CxQ-Rift3D-Android-0.14.0.apk",
+    "sha256": "0cca957246eb661fba9ea05006bdf4c8ca0f8f365ae6d1e9683af5e394dcee6a",
+    "bytes": 96047027,
+    "notes": "《CxQ 裂界召喚・裂隙初光》3D 試玩版。縫星城有三層街區、四座城門與五間店。可體驗第一章「斷橋哨站」、寵物體驗關「桃花迷蹤」、限時活動「百燈歸巷」和練功房「聽竹小院」。首版收錄 4 隻寵物。首次遊玩請獨立安裝，進度保存在本機，與卡牌版分開。"
+  }
+}
