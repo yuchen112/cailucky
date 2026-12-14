@@ -1,17 +1,17 @@
 {
   "windows": {
-    "version": "0.23.0",
-    "notes": "《CxQ 裂界召喚》0.23.0。十位主角的八套主題服裝依身形重新剪裁，保留已解鎖的款式、分件混搭與染色。衣櫃可直接切換主角試穿、轉身比較，試穿其他主角不會消耗資源或覆蓋穿搭。",
-    "bytes": 606279688,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.23.0/CxQ-RiftSummon-Windows-0.23.0.exe",
-    "sha256": "5205a04273050582970f765f4549a207c81fac6420001b7ae442d164d383038e"
+    "sha256": "014308d443b796ff3ccd26c960c210e41be490f3f9875762bcff3cc092277d1a",
+    "notes": "星縫城新旅程。每個帳號可自訂三位角色，舊角色全數保留。十位主角的八款主題穿搭、原地動作與頭頂貼圖登場。登入後可使用附近、世界與私訊，從聊天設定開啟名片。",
+    "bytes": 636756496,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.24.0/CxQ-RiftSummon-Windows-0.24.0.exe",
+    "version": "0.24.0"
   },
   "android": {
-    "version": "0.23.0",
-    "notes": "《CxQ 裂界召喚》0.23.0。十位主角的八套主題服裝依身形重新剪裁，保留已解鎖的款式、分件混搭與染色。衣櫃可直接切換主角試穿、轉身比較，試穿其他主角不會消耗資源或覆蓋穿搭。",
-    "bytes": 557780681,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.23.0/CxQ-RiftSummon-Android-0.23.0.apk",
-    "sha256": "cc82556769402bf10e56491797907ae188ace40d362e554775be22e695e2f4ab"
+    "sha256": "1d6ce6bedb43422a5ea60855f3800de4e318d6a929e4ef8713510c4bd257477b",
+    "notes": "星縫城新旅程。每個帳號可自訂三位角色，舊角色全數保留。十位主角的八款主題穿搭、原地動作與頭頂貼圖登場。登入後可使用附近、世界與私訊，從聊天設定開啟名片。",
+    "bytes": 588322667,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.24.0/CxQ-RiftSummon-Android-0.24.0.apk",
+    "version": "0.24.0"
   },
   "resources": {
     "base_version": "0.12.9",
