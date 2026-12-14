@@ -1,17 +1,17 @@
 {
   "windows": {
-    "sha256": "fb4e3b9c4c4933155df2a758af71ab9f4d7c29b825366ff4a6ce901d4665c0f6",
-    "notes": "《CxQ 裂界召喚》0.20.1。啟動後若有新版將自動下載，顯示已下載、剩餘大小和預估時間，遊玩中可至設定的系統頁查看進度與安裝。隨身信箱直接開啟，提升讀信、翻頁與附件領取的流暢度，改善介面貼圖及大型存檔的載入。",
-    "bytes": 518259480,
-    "version": "0.20.1",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.20.1/CxQ-RiftSummon-Windows-0.20.1.exe"
+    "notes": "《CxQ 裂界召喚》0.21.1。新增十位主角與寵物並肩作戰的首頁序章、登入選角及 Lv.10 共用倉庫。擴建星縫城與小屋直達入口，寵物在家自由散步。原野新增戰鬥操作、等級與更多魔物，副本增加援軍。星卵扭蛋新增「元素扭蛋」分類，風木水火四國均有金幣與鑽石池。各池的寵物與機率請看「召喚詳情」。",
+    "version": "0.21.1",
+    "bytes": 526538936,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.21.1/CxQ-RiftSummon-Windows-0.21.1.exe",
+    "sha256": "f70f1f68309369e013dccc1ed292a0990619ffd315cdddadee8fcdf1f26bd7ab"
   },
   "android": {
-    "sha256": "d2121568dfa6c7eac07e92cfe5f82ec9d01a8f42ec4aa27c18ac3b47a0ec671f",
-    "notes": "《CxQ 裂界召喚》0.20.1。啟動後若有新版將自動下載，顯示已下載、剩餘大小和預估時間，遊玩中可至設定的系統頁查看進度與安裝。隨身信箱直接開啟，提升讀信、翻頁與附件領取的流暢度，改善介面貼圖及大型存檔的載入。",
-    "bytes": 469488585,
-    "version": "0.20.1",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.20.1/CxQ-RiftSummon-Android-0.20.1.apk"
+    "notes": "《CxQ 裂界召喚》0.21.1。新增十位主角與寵物並肩作戰的首頁序章、登入選角及 Lv.10 共用倉庫。擴建星縫城與小屋直達入口，寵物在家自由散步。原野新增戰鬥操作、等級與更多魔物，副本增加援軍。星卵扭蛋新增「元素扭蛋」分類，風木水火四國均有金幣與鑽石池。各池的寵物與機率請看「召喚詳情」。",
+    "version": "0.21.1",
+    "bytes": 477772049,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.21.1/CxQ-RiftSummon-Android-0.21.1.apk",
+    "sha256": "d9638d512d898717abdc1a87ca82e53a0bbfdd0d01fbfb50cd09e00f66123f8a"
   },
   "resources": {
     "base_version": "0.12.9",
