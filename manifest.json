@@ -1,17 +1,17 @@
 {
   "windows": {
-    "sha256": "014308d443b796ff3ccd26c960c210e41be490f3f9875762bcff3cc092277d1a",
-    "notes": "星縫城新旅程。每個帳號可自訂三位角色，舊角色全數保留。十位主角的八款主題穿搭、原地動作與頭頂貼圖登場。登入後可使用附近、世界與私訊，從聊天設定開啟名片。",
-    "bytes": 636756496,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.24.0/CxQ-RiftSummon-Windows-0.24.0.exe",
-    "version": "0.24.0"
+    "sha256": "3ae990cc067eb064917f9500a389030724ce4068ac853c146a75c631c409d9e7",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.25.0/CxQ-RiftSummon-Windows-0.25.0.exe",
+    "version": "0.25.0",
+    "notes": "戰鬥採用弧形六鍵，三招環繞普攻，跳躍與閃避分居外側。小屋、星縫城與原野安全區新增跑步鍵，快捷移至右上方。十位主角各有三招，152 種寵物新增天賦，並加入算尼歌曲輪播、場景配樂與技能音效。",
+    "bytes": 650171656
   },
   "android": {
-    "sha256": "1d6ce6bedb43422a5ea60855f3800de4e318d6a929e4ef8713510c4bd257477b",
-    "notes": "星縫城新旅程。每個帳號可自訂三位角色，舊角色全數保留。十位主角的八款主題穿搭、原地動作與頭頂貼圖登場。登入後可使用附近、世界與私訊，從聊天設定開啟名片。",
-    "bytes": 588322667,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.24.0/CxQ-RiftSummon-Android-0.24.0.apk",
-    "version": "0.24.0"
+    "sha256": "53fd77aeb71ce879abd3adac4cd5f0e86d0ff54afc076aaa43f52fda1b353352",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.25.0/CxQ-RiftSummon-Android-0.25.0.apk",
+    "version": "0.25.0",
+    "notes": "戰鬥採用弧形六鍵，三招環繞普攻，跳躍與閃避分居外側。小屋、星縫城與原野安全區新增跑步鍵，快捷移至右上方。十位主角各有三招，152 種寵物新增天賦，並加入算尼歌曲輪播、場景配樂與技能音效。",
+    "bytes": 601251742
   },
   "resources": {
     "base_version": "0.12.9",
