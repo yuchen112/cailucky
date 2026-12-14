@@ -1,17 +1,17 @@
 {
   "windows": {
-    "bytes": 563470008,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.22.0/CxQ-RiftSummon-Windows-0.22.0.exe",
-    "notes": "《CxQ 裂界召喚》0.22.0。全新無字幕首頁故事，可自訂四個常用快捷，副本加入即時引路和目標提示。十名角色可分件卸下原裝、試穿與染色，新增夢幻甜點時裝扭蛋。星縫市集開張，背包新增道具、寵物經驗書與六款可旋轉鑑賞的裝備，戰鬥中可用暖莓藥水。",
-    "version": "0.22.0",
-    "sha256": "5b1522cf67ef9158ca3de3e18f1ab5ed4187936ad49be2bc646012f6336f4658"
+    "version": "0.23.0",
+    "notes": "《CxQ 裂界召喚》0.23.0。十位主角的八套主題服裝依身形重新剪裁，保留已解鎖的款式、分件混搭與染色。衣櫃可直接切換主角試穿、轉身比較，試穿其他主角不會消耗資源或覆蓋穿搭。",
+    "bytes": 606279688,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.23.0/CxQ-RiftSummon-Windows-0.23.0.exe",
+    "sha256": "5205a04273050582970f765f4549a207c81fac6420001b7ae442d164d383038e"
   },
   "android": {
-    "bytes": 514805826,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.22.0/CxQ-RiftSummon-Android-0.22.0.apk",
-    "notes": "《CxQ 裂界召喚》0.22.0。全新無字幕首頁故事，可自訂四個常用快捷，副本加入即時引路和目標提示。十名角色可分件卸下原裝、試穿與染色，新增夢幻甜點時裝扭蛋。星縫市集開張，背包新增道具、寵物經驗書與六款可旋轉鑑賞的裝備，戰鬥中可用暖莓藥水。",
-    "version": "0.22.0",
-    "sha256": "a7b3b23f35a7927e750f0b98ab8fb9c0ee33184be0c56580ed5d0899a5ce34fc"
+    "version": "0.23.0",
+    "notes": "《CxQ 裂界召喚》0.23.0。十位主角的八套主題服裝依身形重新剪裁，保留已解鎖的款式、分件混搭與染色。衣櫃可直接切換主角試穿、轉身比較，試穿其他主角不會消耗資源或覆蓋穿搭。",
+    "bytes": 557780681,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.23.0/CxQ-RiftSummon-Android-0.23.0.apk",
+    "sha256": "cc82556769402bf10e56491797907ae188ace40d362e554775be22e695e2f4ab"
   },
   "resources": {
     "base_version": "0.12.9",
