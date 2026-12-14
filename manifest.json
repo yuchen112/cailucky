@@ -1,17 +1,17 @@
 {
   "windows": {
-    "bytes": 511607200,
-    "notes": "《CxQ 裂界召喚》0.19.0。新增 11 區首領二階段攻勢與地區首通獎勵。圖鑑可直達指定尋訪和 XUR 兌換預覽，工坊支援批量整理。提高體力上限和寵物副本碎片獎勵，調整升級恢復與百燈歸巷每日加成。加強跨裝置存檔衝突保護。",
-    "version": "0.19.0",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.19.0/CxQ-RiftSummon-Windows-0.19.0.exe",
-    "sha256": "9cdd3efa617ea19bb374bc6eadd672b255e14653bc2d6aa812cef46efbfee62e"
+    "version": "0.20.0",
+    "notes": "《CxQ 裂界召喚》0.20.0。小屋與星縫城新增星卵扭蛋、裂隙原野及星光商城入口。四區召喚分開累計保底，加入全螢幕星卵儀式與逐顆揭曉。星縫城西境關新增兩名守衛，原野有五處傳送點，登入後可自選八條分流，靠近同一獵場協力，獎勵各自結算。商城開放商品預覽，未開放購買。",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.20.0/CxQ-RiftSummon-Windows-0.20.0.exe",
+    "bytes": 518244664,
+    "sha256": "879d371bd5f41ac56fdbb26822afe442e9961d68dd60c09e8be018326facdf21"
   },
   "android": {
-    "bytes": 462838315,
-    "notes": "《CxQ 裂界召喚》0.19.0。新增 11 區首領二階段攻勢與地區首通獎勵。圖鑑可直達指定尋訪和 XUR 兌換預覽，工坊支援批量整理。提高體力上限和寵物副本碎片獎勵，調整升級恢復與百燈歸巷每日加成。加強跨裝置存檔衝突保護。",
-    "version": "0.19.0",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.19.0/CxQ-RiftSummon-Android-0.19.0.apk",
-    "sha256": "d23fe6f6b2f5028a642ec003e4289e03873fe82838b7037c6ace9f5cc0598cd9"
+    "version": "0.20.0",
+    "notes": "《CxQ 裂界召喚》0.20.0。小屋與星縫城新增星卵扭蛋、裂隙原野及星光商城入口。四區召喚分開累計保底，加入全螢幕星卵儀式與逐顆揭曉。星縫城西境關新增兩名守衛，原野有五處傳送點，登入後可自選八條分流，靠近同一獵場協力，獎勵各自結算。商城開放商品預覽，未開放購買。",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.20.0/CxQ-RiftSummon-Android-0.20.0.apk",
+    "bytes": 469476146,
+    "sha256": "e3f0341a8297ce13e345fbdf8186fb714df7c46384b600dabfcb308797111641"
   },
   "resources": {
     "base_version": "0.12.9",
