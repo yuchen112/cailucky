@@ -1,17 +1,17 @@
 {
   "windows": {
-    "bytes": 510070824,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.18.0/CxQ-RiftSummon-Windows-0.18.0.exe",
-    "notes": "《CxQ 裂界召喚》0.18.0。每週委託與地區首領獎勵登場。寵物可分別洗鍊攻擊、暴擊和防護。調整戰鬥節奏、選關整隊、體力補給與戰後結算，舊體力全數保留。",
-    "sha256": "e4538b33d711a25e0ee1f0ccec2b231b9b3b02af26018bced6b9ef24e4c97a8a",
-    "version": "0.18.0"
+    "bytes": 511607200,
+    "notes": "《CxQ 裂界召喚》0.19.0。新增 11 區首領二階段攻勢與地區首通獎勵。圖鑑可直達指定尋訪和 XUR 兌換預覽，工坊支援批量整理。提高體力上限和寵物副本碎片獎勵，調整升級恢復與百燈歸巷每日加成。加強跨裝置存檔衝突保護。",
+    "version": "0.19.0",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.19.0/CxQ-RiftSummon-Windows-0.19.0.exe",
+    "sha256": "9cdd3efa617ea19bb374bc6eadd672b255e14653bc2d6aa812cef46efbfee62e"
   },
   "android": {
-    "bytes": 461301835,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.18.0/CxQ-RiftSummon-Android-0.18.0.apk",
-    "notes": "《CxQ 裂界召喚》0.18.0。每週委託與地區首領獎勵登場。寵物可分別洗鍊攻擊、暴擊和防護。調整戰鬥節奏、選關整隊、體力補給與戰後結算，舊體力全數保留。",
-    "sha256": "c1f8678f2dfb55e1bc7957ec560ca75b739646832f530b56465deefb389620c0",
-    "version": "0.18.0"
+    "bytes": 462838315,
+    "notes": "《CxQ 裂界召喚》0.19.0。新增 11 區首領二階段攻勢與地區首通獎勵。圖鑑可直達指定尋訪和 XUR 兌換預覽，工坊支援批量整理。提高體力上限和寵物副本碎片獎勵，調整升級恢復與百燈歸巷每日加成。加強跨裝置存檔衝突保護。",
+    "version": "0.19.0",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.19.0/CxQ-RiftSummon-Android-0.19.0.apk",
+    "sha256": "d23fe6f6b2f5028a642ec003e4289e03873fe82838b7037c6ace9f5cc0598cd9"
   },
   "resources": {
     "base_version": "0.12.9",
