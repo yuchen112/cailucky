@@ -1,17 +1,17 @@
 {
   "windows": {
-    "version": "0.20.0",
-    "notes": "《CxQ 裂界召喚》0.20.0。小屋與星縫城新增星卵扭蛋、裂隙原野及星光商城入口。四區召喚分開累計保底，加入全螢幕星卵儀式與逐顆揭曉。星縫城西境關新增兩名守衛，原野有五處傳送點，登入後可自選八條分流，靠近同一獵場協力，獎勵各自結算。商城開放商品預覽，未開放購買。",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.20.0/CxQ-RiftSummon-Windows-0.20.0.exe",
-    "bytes": 518244664,
-    "sha256": "879d371bd5f41ac56fdbb26822afe442e9961d68dd60c09e8be018326facdf21"
+    "sha256": "fb4e3b9c4c4933155df2a758af71ab9f4d7c29b825366ff4a6ce901d4665c0f6",
+    "notes": "《CxQ 裂界召喚》0.20.1。啟動後若有新版將自動下載，顯示已下載、剩餘大小和預估時間，遊玩中可至設定的系統頁查看進度與安裝。隨身信箱直接開啟，提升讀信、翻頁與附件領取的流暢度，改善介面貼圖及大型存檔的載入。",
+    "bytes": 518259480,
+    "version": "0.20.1",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.20.1/CxQ-RiftSummon-Windows-0.20.1.exe"
   },
   "android": {
-    "version": "0.20.0",
-    "notes": "《CxQ 裂界召喚》0.20.0。小屋與星縫城新增星卵扭蛋、裂隙原野及星光商城入口。四區召喚分開累計保底，加入全螢幕星卵儀式與逐顆揭曉。星縫城西境關新增兩名守衛，原野有五處傳送點，登入後可自選八條分流，靠近同一獵場協力，獎勵各自結算。商城開放商品預覽，未開放購買。",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.20.0/CxQ-RiftSummon-Android-0.20.0.apk",
-    "bytes": 469476146,
-    "sha256": "e3f0341a8297ce13e345fbdf8186fb714df7c46384b600dabfcb308797111641"
+    "sha256": "d2121568dfa6c7eac07e92cfe5f82ec9d01a8f42ec4aa27c18ac3b47a0ec671f",
+    "notes": "《CxQ 裂界召喚》0.20.1。啟動後若有新版將自動下載，顯示已下載、剩餘大小和預估時間，遊玩中可至設定的系統頁查看進度與安裝。隨身信箱直接開啟，提升讀信、翻頁與附件領取的流暢度，改善介面貼圖及大型存檔的載入。",
+    "bytes": 469488585,
+    "version": "0.20.1",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.20.1/CxQ-RiftSummon-Android-0.20.1.apk"
   },
   "resources": {
     "base_version": "0.12.9",
