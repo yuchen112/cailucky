@@ -1,17 +1,17 @@
 {
   "windows": {
-    "version": "0.17.1",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.17.1/CxQ-RiftSummon-Windows-0.17.1.exe",
-    "bytes": 508014640,
-    "notes": "《CxQ 裂界召喚》0.17.1。修正遊玩中的雲端核對與斷線重試，統一讀檔後的寵物分解編號。Google 帳號可同步 3D 進度，訪客仍存在本機。新增星縫城多人同屏、好友與郵局贈禮、裂隙魔物誌、首領半血招式、寵物融合與洗鍊。XUR 每隻 1,200 碎片，區域召喚改用鑽石。",
-    "sha256": "f8effa75539fac0076b274142d13f363646c2ffadbd81de1a61c2f0fa0f2a97e"
+    "bytes": 510070824,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.18.0/CxQ-RiftSummon-Windows-0.18.0.exe",
+    "notes": "《CxQ 裂界召喚》0.18.0。每週委託與地區首領獎勵登場。寵物可分別洗鍊攻擊、暴擊和防護。調整戰鬥節奏、選關整隊、體力補給與戰後結算，舊體力全數保留。",
+    "sha256": "e4538b33d711a25e0ee1f0ccec2b231b9b3b02af26018bced6b9ef24e4c97a8a",
+    "version": "0.18.0"
   },
   "android": {
-    "version": "0.17.1",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.17.1/CxQ-RiftSummon-Android-0.17.1.apk",
-    "bytes": 459240942,
-    "notes": "《CxQ 裂界召喚》0.17.1。修正遊玩中的雲端核對與斷線重試，統一讀檔後的寵物分解編號。Google 帳號可同步 3D 進度，訪客仍存在本機。新增星縫城多人同屏、好友與郵局贈禮、裂隙魔物誌、首領半血招式、寵物融合與洗鍊。XUR 每隻 1,200 碎片，區域召喚改用鑽石。",
-    "sha256": "012b6c5c01b2f21bfb1b72b24e8ba7f0535d516a170d07136837cce764be7bf9"
+    "bytes": 461301835,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.18.0/CxQ-RiftSummon-Android-0.18.0.apk",
+    "notes": "《CxQ 裂界召喚》0.18.0。每週委託與地區首領獎勵登場。寵物可分別洗鍊攻擊、暴擊和防護。調整戰鬥節奏、選關整隊、體力補給與戰後結算，舊體力全數保留。",
+    "sha256": "c1f8678f2dfb55e1bc7957ec560ca75b739646832f530b56465deefb389620c0",
+    "version": "0.18.0"
   },
   "resources": {
     "base_version": "0.12.9",
