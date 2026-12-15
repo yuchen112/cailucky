@@ -1,17 +1,17 @@
 {
   "windows": {
-    "sha256": "4d9a68dd6030ea0473770151e360cc5958215882cc800ab6ec150c44fcbf938f",
-    "notes": "新增今日行程、八類快捷和可收合任務。角色中心可試演技能及比較裝備，背包、圖鑑、商店與結算介面換新。星縫城新增茶庭、鞦韆、晝夜景色與地圖指引，改善多人與寵物戰鬥的技能及傷害顯示。",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.31.0/CxQ-RiftSummon-Windows-0.31.0.exe",
-    "bytes": 677901640,
-    "version": "0.31.0"
+    "bytes": 704656952,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.32.0/CxQ-RiftSummon-Windows-0.32.0.exe",
+    "sha256": "713041a21827ce9b5ec873dfb59978474ee566b39f6623c8123b3470f6fd6bcb",
+    "notes": "衣櫃限當前角色使用，可收藏單品、記錄三組搭配。重新製作八款動態特效與足跡，修正換角後的聊天與倉庫顯示。日常手持進入戰鬥後自動切換。更新轉職演出、技能試用、商店街與遊樂場導覽。",
+    "version": "0.32.0"
   },
   "android": {
-    "sha256": "4aa4e374df9556fa89bb4f73370b9c4c69f0ae03d62ddc5c123479de2891e756",
-    "notes": "新增今日行程、八類快捷和可收合任務。角色中心可試演技能及比較裝備，背包、圖鑑、商店與結算介面換新。星縫城新增茶庭、鞦韆、晝夜景色與地圖指引，改善多人與寵物戰鬥的技能及傷害顯示。",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.31.0/CxQ-RiftSummon-Android-0.31.0.apk",
-    "bytes": 628997061,
-    "version": "0.31.0"
+    "bytes": 655786662,
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.32.0/CxQ-RiftSummon-Android-0.32.0.apk",
+    "sha256": "3ecb985cfdf944ec33327cd1194c05d25527ed85b935419d0ab935b14f606d1c",
+    "notes": "衣櫃限當前角色使用，可收藏單品、記錄三組搭配。重新製作八款動態特效與足跡，修正換角後的聊天與倉庫顯示。日常手持進入戰鬥後自動切換。更新轉職演出、技能試用、商店街與遊樂場導覽。",
+    "version": "0.32.0"
   },
   "resources": {
     "base_version": "0.12.9",
