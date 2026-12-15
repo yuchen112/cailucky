@@ -1,17 +1,17 @@
 {
   "windows": {
-    "sha256": "3ae990cc067eb064917f9500a389030724ce4068ac853c146a75c631c409d9e7",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.25.0/CxQ-RiftSummon-Windows-0.25.0.exe",
-    "version": "0.25.0",
-    "notes": "戰鬥採用弧形六鍵，三招環繞普攻，跳躍與閃避分居外側。小屋、星縫城與原野安全區新增跑步鍵，快捷移至右上方。十位主角各有三招，152 種寵物新增天賦，並加入算尼歌曲輪播、場景配樂與技能音效。",
-    "bytes": 650171656
+    "bytes": 660137560,
+    "version": "0.26.0",
+    "notes": "星縫城新旅程。十位主角各有三種職業，新增旅人檔案、轉職、穿搭背包與新手手冊。十一區故事地圖開放支線、隱藏關與挑戰。西境關外新增分級獵區，好友可依角色名搜尋，並可使用自訂頭像與小屋留言板。",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.26.0/CxQ-RiftSummon-Windows-0.26.0.exe",
+    "sha256": "651e0e62193a738d1067cc9a1d0b36aa191d9df4511074056088a0051a6926f4"
   },
   "android": {
-    "sha256": "53fd77aeb71ce879abd3adac4cd5f0e86d0ff54afc076aaa43f52fda1b353352",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.25.0/CxQ-RiftSummon-Android-0.25.0.apk",
-    "version": "0.25.0",
-    "notes": "戰鬥採用弧形六鍵，三招環繞普攻，跳躍與閃避分居外側。小屋、星縫城與原野安全區新增跑步鍵，快捷移至右上方。十位主角各有三招，152 種寵物新增天賦，並加入算尼歌曲輪播、場景配樂與技能音效。",
-    "bytes": 601251742
+    "bytes": 611267423,
+    "version": "0.26.0",
+    "notes": "星縫城新旅程。十位主角各有三種職業，新增旅人檔案、轉職、穿搭背包與新手手冊。十一區故事地圖開放支線、隱藏關與挑戰。西境關外新增分級獵區，好友可依角色名搜尋，並可使用自訂頭像與小屋留言板。",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.26.0/CxQ-RiftSummon-Android-0.26.0.apk",
+    "sha256": "2dc77f95fe361af24c76be808547d66f4426b400b37249788eb1942f4e3bf514"
   },
   "resources": {
     "base_version": "0.12.9",
