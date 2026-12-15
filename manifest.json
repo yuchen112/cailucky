@@ -1,17 +1,17 @@
 {
   "windows": {
-    "bytes": 704656952,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.32.0/CxQ-RiftSummon-Windows-0.32.0.exe",
-    "sha256": "713041a21827ce9b5ec873dfb59978474ee566b39f6623c8123b3470f6fd6bcb",
-    "notes": "衣櫃限當前角色使用，可收藏單品、記錄三組搭配。重新製作八款動態特效與足跡，修正換角後的聊天與倉庫顯示。日常手持進入戰鬥後自動切換。更新轉職演出、技能試用、商店街與遊樂場導覽。",
-    "version": "0.32.0"
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.33.0/CxQ-RiftSummon-Windows-0.33.0.exe",
+    "notes": "寵物召喚券、資源與信箱附件",
+    "version": "0.33.0",
+    "sha256": "6f646b7de71ea4195921b8eb32212feb1c8e20565386425abd7f79ba48255bb0",
+    "bytes": 712607576
   },
   "android": {
-    "bytes": 655786662,
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.32.0/CxQ-RiftSummon-Android-0.32.0.apk",
-    "sha256": "3ecb985cfdf944ec33327cd1194c05d25527ed85b935419d0ab935b14f606d1c",
-    "notes": "衣櫃限當前角色使用，可收藏單品、記錄三組搭配。重新製作八款動態特效與足跡，修正換角後的聊天與倉庫顯示。日常手持進入戰鬥後自動切換。更新轉職演出、技能試用、商店街與遊樂場導覽。",
-    "version": "0.32.0"
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.33.0/CxQ-RiftSummon-Android-0.33.0.apk",
+    "notes": "寵物召喚券、資源與信箱附件",
+    "version": "0.33.0",
+    "sha256": "b01b4dd1d5df23be497e3a51803cbc0bb33bdbdcbf134fcb907c6e2b9a87e410",
+    "bytes": 663742854
   },
   "resources": {
     "base_version": "0.12.9",
