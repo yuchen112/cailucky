@@ -1,17 +1,17 @@
 {
   "windows": {
-    "bytes": 660137560,
-    "version": "0.26.0",
-    "notes": "星縫城新旅程。十位主角各有三種職業，新增旅人檔案、轉職、穿搭背包與新手手冊。十一區故事地圖開放支線、隱藏關與挑戰。西境關外新增分級獵區，好友可依角色名搜尋，並可使用自訂頭像與小屋留言板。",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.26.0/CxQ-RiftSummon-Windows-0.26.0.exe",
-    "sha256": "651e0e62193a738d1067cc9a1d0b36aa191d9df4511074056088a0051a6926f4"
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.30.0/CxQ-RiftSummon-Windows-0.30.0.exe",
+    "sha256": "3ab1c76e53355353d2fa009a73c5c082c01f10eebfa5f8f724e699b61d41644c",
+    "notes": "星縫城北城的星命神殿開放。創角從冒險者出發，Lv.5 學習技能樹，Lv.10 可挑戰轉職試煉。十位主角各三條職業路線，新增四格技能、拖曳瞄準、三組技能配置與進階職裝。原有角色保留等級和資源，首次轉職免費。",
+    "version": "0.30.0",
+    "bytes": 672129304
   },
   "android": {
-    "bytes": 611267423,
-    "version": "0.26.0",
-    "notes": "星縫城新旅程。十位主角各有三種職業，新增旅人檔案、轉職、穿搭背包與新手手冊。十一區故事地圖開放支線、隱藏關與挑戰。西境關外新增分級獵區，好友可依角色名搜尋，並可使用自訂頭像與小屋留言板。",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.26.0/CxQ-RiftSummon-Android-0.26.0.apk",
-    "sha256": "2dc77f95fe361af24c76be808547d66f4426b400b37249788eb1942f4e3bf514"
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.30.0/CxQ-RiftSummon-Android-0.30.0.apk",
+    "sha256": "95d73d58118dc0766069b444fc983b1edd1a50378fb711850b4a3b3465109bff",
+    "notes": "星縫城北城的星命神殿開放。創角從冒險者出發，Lv.5 學習技能樹，Lv.10 可挑戰轉職試煉。十位主角各三條職業路線，新增四格技能、拖曳瞄準、三組技能配置與進階職裝。原有角色保留等級和資源，首次轉職免費。",
+    "version": "0.30.0",
+    "bytes": 623266700
   },
   "resources": {
     "base_version": "0.12.9",
