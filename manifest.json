@@ -1,17 +1,17 @@
 {
   "windows": {
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.33.0/CxQ-RiftSummon-Windows-0.33.0.exe",
-    "notes": "寵物召喚券、資源與信箱附件",
-    "version": "0.33.0",
-    "sha256": "6f646b7de71ea4195921b8eb32212feb1c8e20565386425abd7f79ba48255bb0",
-    "bytes": 712607576
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.37.0/CxQ-RiftSummon-Windows-0.37.0.exe",
+    "notes": "星夢樂園與鬼屋、11 區冒險地圖、寵物替換、戰鬥技能、原野導覽、信箱與快捷改進",
+    "sha256": "2a12ba3ceb501ce4ec53a47c29ea22af752afc602610d0a09d49c6312c100e24",
+    "version": "0.37.0",
+    "bytes": 764660064
   },
   "android": {
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.33.0/CxQ-RiftSummon-Android-0.33.0.apk",
-    "notes": "寵物召喚券、資源與信箱附件",
-    "version": "0.33.0",
-    "sha256": "b01b4dd1d5df23be497e3a51803cbc0bb33bdbdcbf134fcb907c6e2b9a87e410",
-    "bytes": 663742854
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.37.0/CxQ-RiftSummon-Android-0.37.0.apk",
+    "notes": "星夢樂園與鬼屋、11 區冒險地圖、寵物替換、戰鬥技能、原野導覽、信箱與快捷改進",
+    "sha256": "577a7e5649362538fc90bc0a964ac258a4edf4ab538a78572dd0007c1cb74bac",
+    "version": "0.37.0",
+    "bytes": 715547795
   },
   "resources": {
     "base_version": "0.12.9",
