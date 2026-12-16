@@ -1,17 +1,17 @@
 {
   "windows": {
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.37.0/CxQ-RiftSummon-Windows-0.37.0.exe",
-    "notes": "星夢樂園與鬼屋、11 區冒險地圖、寵物替換、戰鬥技能、原野導覽、信箱與快捷改進",
-    "sha256": "2a12ba3ceb501ce4ec53a47c29ea22af752afc602610d0a09d49c6312c100e24",
-    "version": "0.37.0",
-    "bytes": 764660064
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.38.0/CxQ-RiftSummon-Windows-0.38.0.exe",
+    "notes": "星夢樂園鬼屋八館重製，入館隨機體驗一館，沿途跟著路標前進，隨時可呼叫工作人員離場。導覽車改為私人搭乘，無須等候其他玩家。",
+    "version": "0.38.0",
+    "bytes": 798278016,
+    "sha256": "78d19c59059808a58ddb36837ed5ac502a8258db0893dd911c8425e96dba4a6e"
   },
   "android": {
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.37.0/CxQ-RiftSummon-Android-0.37.0.apk",
-    "notes": "星夢樂園與鬼屋、11 區冒險地圖、寵物替換、戰鬥技能、原野導覽、信箱與快捷改進",
-    "sha256": "577a7e5649362538fc90bc0a964ac258a4edf4ab538a78572dd0007c1cb74bac",
-    "version": "0.37.0",
-    "bytes": 715547795
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.38.0/CxQ-RiftSummon-Android-0.38.0.apk",
+    "notes": "星夢樂園鬼屋八館重製，入館隨機體驗一館，沿途跟著路標前進，隨時可呼叫工作人員離場。導覽車改為私人搭乘，無須等候其他玩家。",
+    "version": "0.38.0",
+    "bytes": 749057061,
+    "sha256": "407df409d88ad47a647b4d635bba9a9017cc55825b6ca4d7055ba9b1a2448d9a"
   },
   "resources": {
     "base_version": "0.12.9",
