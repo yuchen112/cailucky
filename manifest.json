@@ -1,17 +1,17 @@
 {
   "windows": {
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.38.0/CxQ-RiftSummon-Windows-0.38.0.exe",
-    "notes": "星夢樂園鬼屋八館重製，入館隨機體驗一館，沿途跟著路標前進，隨時可呼叫工作人員離場。導覽車改為私人搭乘，無須等候其他玩家。",
-    "version": "0.38.0",
-    "bytes": 798278016,
-    "sha256": "78d19c59059808a58ddb36837ed5ac502a8258db0893dd911c8425e96dba4a6e"
+    "version": "0.40.0",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.0/CxQ-RiftSummon-Windows-0.40.0.exe",
+    "bytes": 671147520,
+    "sha256": "c04beba4f7a930b4869b7838bf4a25dcff7cf2a8708666a714bbb55edf1b7946",
+    "notes": "《無垠紀元：四方之境》Android 限 8.0 以上且支援 ARM64，請勿解除安裝或清除資料。Windows、Android 均須更新。請用原 Google 帳號登入，保留角色名稱與貨幣，其餘進度重新開始。每個舊帳號的回歸禮寄至最後使用的角色。"
   },
   "android": {
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.38.0/CxQ-RiftSummon-Android-0.38.0.apk",
-    "notes": "星夢樂園鬼屋八館重製，入館隨機體驗一館，沿途跟著路標前進，隨時可呼叫工作人員離場。導覽車改為私人搭乘，無須等候其他玩家。",
-    "version": "0.38.0",
-    "bytes": 749057061,
-    "sha256": "407df409d88ad47a647b4d635bba9a9017cc55825b6ca4d7055ba9b1a2448d9a"
+    "version": "0.40.0",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.0/CxQ-RiftSummon-Android-0.40.0.apk",
+    "bytes": 442600491,
+    "sha256": "645a1f9faa16095fe081d4455b51ec37054404c43b70cc148ef2c86bc9d1c5d0",
+    "notes": "《無垠紀元：四方之境》Android 限 8.0 以上且支援 ARM64，請勿解除安裝或清除資料。Windows、Android 均須更新。請用原 Google 帳號登入，保留角色名稱與貨幣，其餘進度重新開始。每個舊帳號的回歸禮寄至最後使用的角色。"
   },
   "resources": {
     "base_version": "0.12.9",
