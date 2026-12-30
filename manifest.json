@@ -1,17 +1,17 @@
 {
   "windows": {
-    "version": "0.40.0",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.0/CxQ-RiftSummon-Windows-0.40.0.exe",
-    "bytes": 671147520,
-    "sha256": "c04beba4f7a930b4869b7838bf4a25dcff7cf2a8708666a714bbb55edf1b7946",
-    "notes": "《無垠紀元：四方之境》Android 限 8.0 以上且支援 ARM64，請勿解除安裝或清除資料。Windows、Android 均須更新。請用原 Google 帳號登入，保留角色名稱與貨幣，其餘進度重新開始。每個舊帳號的回歸禮寄至最後使用的角色。"
+    "version": "0.40.40",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.40/CxQ-RiftSummon-Windows-0.40.40.exe",
+    "bytes": 905377792,
+    "sha256": "53d06df038b4db53ce84014759fbd97d854b1319935b7c781004db20ff591645",
+    "notes": "《無垠紀元：四方之境》0.40.40　自由旅人登場。新增紙娃娃創角與換裝、五個角色欄位、走跑動作、衣料刺繡與旅人開場。0.40.0 玩家請用原帳號直接更新，保留進度。Windows 與 Android 同步更新。Android 限 8.0 以上 ARM64，請勿解除安裝或清除資料。"
   },
   "android": {
-    "version": "0.40.0",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.0/CxQ-RiftSummon-Android-0.40.0.apk",
-    "bytes": 442600491,
-    "sha256": "645a1f9faa16095fe081d4455b51ec37054404c43b70cc148ef2c86bc9d1c5d0",
-    "notes": "《無垠紀元：四方之境》Android 限 8.0 以上且支援 ARM64，請勿解除安裝或清除資料。Windows、Android 均須更新。請用原 Google 帳號登入，保留角色名稱與貨幣，其餘進度重新開始。每個舊帳號的回歸禮寄至最後使用的角色。"
+    "version": "0.40.40",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.40/CxQ-RiftSummon-Android-0.40.40.apk",
+    "bytes": 673819661,
+    "sha256": "5cbc7f68bf50dd6a98c73c504d314f7b4f27a6898e450bd1326985f490f466bd",
+    "notes": "《無垠紀元：四方之境》0.40.40　自由旅人登場。新增紙娃娃創角與換裝、五個角色欄位、走跑動作、衣料刺繡與旅人開場。0.40.0 玩家請用原帳號直接更新，保留進度。Windows 與 Android 同步更新。Android 限 8.0 以上 ARM64，請勿解除安裝或清除資料。"
   },
   "resources": {
     "base_version": "0.12.9",
