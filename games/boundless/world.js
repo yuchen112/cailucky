@@ -99,40 +99,6 @@
   document.documentElement.classList.add('js');
   if (location.hash) requestAnimationFrame(() => route(location.hash));
 
-  // The two choices select the same ordered trio as the in-game adoption desk.
-  const pets = [
-    ['柴犬','焰尾迴旋'], ['波士頓梗','短程衝鋒'], ['迷你安哥拉兔','棉絮甘露'],
-    ['紅貴賓犬','旋舞鼓舞'], ['雪納瑞','鐵鬚碎甲'], ['英國藍貓','月藍屏障'],
-    ['奶油博美犬','燈火絨球'], ['米格魯犬','循跡猛撲'], ['紅白琉金','漩流纏身'], ['美式短毛貓','銀紋追獵']
-  ];
-  const matches = [[0,7,1],[3,5,0],[7,3,9],[6,0,3],[2,5,3],[5,9,2],[4,1,9],[8,2,5],[9,8,4]];
-  const prompts = [
-    ['晴天的午後，想和牠去哪裡？', ['跑上山丘，看看遠方','在花園曬太陽','沿著溪流找寶藏']],
-    ['遇到一條陌生的小徑，你會怎麼做？', ['跟著牠一起衝出去','先陪牠觀察四周','試試看另一條路']]
-  ];
-  const quiz = $('#quiz-content');
-  const answers = [];
-  function question(initial = false) {
-    const step = answers.length;
-    if (step < 2) {
-      const [heading, options] = prompts[step];
-      quiz.innerHTML = '<p tabindex="-1"><small>0' + (step+1) + ' / 02</small>' + heading + '</p>' +
-        options.map((item,i) => '<button class="answer"><b>' + 'ABC'[i] + '</b>' + item + '</button>').join('') +
-        (step ? '<button class="again">回上一題</button>' : '');
-      all('.answer', quiz).forEach((button,i) => button.onclick = () => { answers.push(i); question(); });
-      if (step) $('.again', quiz).onclick = () => { answers.pop(); question(); };
-    } else {
-      quiz.innerHTML = '<p tabindex="-1">這三位小夥伴想認識你！</p><div class="lineup">' +
-        matches[answers[0]*3 + answers[1]].map(i =>
-          '<div><img width="138" height="138" alt="" src="media/pet' + i + '.webp"><strong>' +
-          pets[i][0] + '</strong><span>' + pets[i][1] + '</span></div>').join('') +
-        '</div><button class="again">再測一次</button>';
-      $('.again', quiz).onclick = () => { answers.length = 0; question(); };
-    }
-    if (!initial) $('p',quiz).focus({preventScroll:true});
-  }
-  question(true);
-
   const viewer = $('#viewer'), player = $('#player'), shots = all('.shot img');
   let slide = -1;
   function openViewer(title) {
