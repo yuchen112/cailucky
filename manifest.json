@@ -1,17 +1,17 @@
 {
   "windows": {
-    "version": "0.40.40",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.40/CxQ-RiftSummon-Windows-0.40.40.exe",
-    "bytes": 905377792,
-    "sha256": "53d06df038b4db53ce84014759fbd97d854b1319935b7c781004db20ff591645",
-    "notes": "《無垠紀元：四方之境》0.40.40　自由旅人登場。新增紙娃娃創角與換裝、五個角色欄位、走跑動作、衣料刺繡與旅人開場。0.40.0 玩家請用原帳號直接更新，保留進度。Windows 與 Android 同步更新。Android 限 8.0 以上 ARM64，請勿解除安裝或清除資料。"
+    "version": "0.40.47",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.47/CxQ-RiftSummon-Windows-0.40.47.exe",
+    "bytes": 965897728,
+    "sha256": "b48674e9a851de5462ff6f7349174664a68b701d62d6f15852ba205582a086dc",
+    "notes": "《無垠紀元：四方之境》0.40.47　星夢樂園新增大型海盜船與高空升降設施，調整旅人動作、服裝單品、商店和互動。新增旅人百科，查詢各項服務的位置及負責人物。請用原帳號直接更新，勿移除遊戲或清除資料。Android 需 8.0 以上 ARM64。"
   },
   "android": {
-    "version": "0.40.40",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.40/CxQ-RiftSummon-Android-0.40.40.apk",
-    "bytes": 673819661,
-    "sha256": "5cbc7f68bf50dd6a98c73c504d314f7b4f27a6898e450bd1326985f490f466bd",
-    "notes": "《無垠紀元：四方之境》0.40.40　自由旅人登場。新增紙娃娃創角與換裝、五個角色欄位、走跑動作、衣料刺繡與旅人開場。0.40.0 玩家請用原帳號直接更新，保留進度。Windows 與 Android 同步更新。Android 限 8.0 以上 ARM64，請勿解除安裝或清除資料。"
+    "version": "0.40.47",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.47/CxQ-RiftSummon-Android-0.40.47.apk",
+    "bytes": 724090950,
+    "sha256": "e279988c02a2e5b44f1dfc45de2821cc9fd152ea13f3b9f7657378d2dfc77632",
+    "notes": "《無垠紀元：四方之境》0.40.47　星夢樂園新增大型海盜船與高空升降設施，調整旅人動作、服裝單品、商店和互動。新增旅人百科，查詢各項服務的位置及負責人物。請用原帳號直接更新，勿移除遊戲或清除資料。Android 需 8.0 以上 ARM64。"
   },
   "resources": {
     "base_version": "0.12.9",
