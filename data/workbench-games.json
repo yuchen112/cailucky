@@ -1,15 +1,5 @@
 [
   {
-    "name": "CxQ 心光對決",
-    "path": "games/heartlight-duel/arcade/index.html?v=20261108-buffered1",
-    "cover": "assets/game-covers/redrawn-20261008/heartlight-duel-thumb.webp?v=20261008-polish3",
-    "description": "開發中",
-    "group": "官網遊戲",
-    "width": 16,
-    "height": 9,
-    "open": false
-  },
-  {
     "name": "CxQ 幸運小鎮",
     "path": "games/lucky-town/index.html?v=20261108-buffered1",
     "cover": "assets/game-covers/redrawn-20261008/lucky-town-thumb.webp?v=20261008-polish3",
@@ -78,18 +68,6 @@
     "width": 0,
     "height": 0,
     "open": true
-  },
-  {
-    "name": "CxQ 裂界召喚",
-    "path": "games/rift-summon/index.html",
-    "cover": "assets/game-covers/rift-summon-arena-thumb.jpg",
-    "description": "橫向回合制卡牌冒險。查看 Android 與 Windows 實測版、玩法介紹及版本更新。",
-    "group": "官網遊戲",
-    "width": 16,
-    "height": 9,
-    "open": false,
-    "siteOpen": true,
-    "status": "0.13.5 實測版"
   },
   {
     "name": "CxQ 心境織境",

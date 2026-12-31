@@ -2,80 +2,317 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#141022">
-  <meta name="description" content="下載《無垠紀元：四方之境》Windows 或 Android 最新版。查看《CxQ 裂界召喚》3D 版舊帳號的登入方式、進度調整和初代旅人回歸禮。">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#092f35">
+  <title>無垠紀元：四方之境｜遊戲官網 · CxQ</title>
+  <meta name="description" content="從晨曦花都出發，遇見你的第一隻寵物。搭飛行計程車探索四方，逛星夢樂園、經營莊園、出海釣魚，與夥伴並肩遠征。查看玩法、寵物配對和遊戲實拍。">
+  <link rel="canonical" href="https://yuchen112.github.io/cailucky/games/boundless/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="無垠紀元：四方之境｜官方下載">
-  <meta property="og:description" content="帶上你的寵物，從晨曦花都出發。查看遊戲更新方式與初代旅人回歸禮。">
-  <title>無垠紀元：四方之境｜官方下載 · CxQ</title>
-  <link rel="icon" href="chest.png" type="image/png">
-  <link rel="preload" href="dawn.webp" as="image">
-  <link rel="stylesheet" href="boundless.css">
-  <script src="release.js" defer></script>
+  <meta property="og:title" content="無垠紀元：四方之境｜遊戲官網">
+  <meta property="og:description" content="晴天的午後，想和牠去哪裡？試試領養所的兩道問題，認識陪你踏上旅途的夥伴。">
+  <meta property="og:url" content="https://yuchen112.github.io/cailucky/games/boundless/">
+  <meta property="og:image" content="https://yuchen112.github.io/cailucky/games/boundless/media/harbor.webp">
+  <link rel="icon" href="media/kitten.webp" type="image/webp">
+  <link rel="preload" as="image" href="media/harbor.webp" fetchpriority="high">
+  <link rel="stylesheet" href="boundless.css?v=world1">
+  <script defer src="world.js?v=1"></script>
 </head>
 <body>
-  <nav class="wrap top" aria-label="網站導覽">
-    <a href="../../" class="brand"><span aria-hidden="true">✦</span> CxQ official</a>
-    <a href="../../?view=game-hub">返回遊戲列表 <span aria-hidden="true">↗</span></a>
-  </nav>
-  <header class="banner">
-    <img src="dawn.webp" alt="" width="1672" height="941" fetchpriority="high">
-    <div>
-      <h1>無垠紀元<span>：四方之境</span></h1>
-      <p>帶上你的寵物，從晨曦花都出發。</p>
+<a class="skip" href="#atlas">跳至世界導覽</a>
+<svg width="0" height="0" class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.7v14.6l12-7.3z" fill="currentColor"/></symbol>
+  <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.1"/><path d="m15.8 7.2-5.6 3.1-2.3 6.3 5.6-3.1zM12 1v3m0 16v3M1 12h3m16 0h3"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="enlarge" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+  <symbol id="navicon" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+</svg>
+
+<header class="mast" id="mast">
+  <div class="bar">
+    <a class="brand" href="#home" aria-label="無垠紀元，回到首頁"><img src="media/star.webp" width="40" height="40" alt="">CxQ</a>
+    <nav id="links" aria-label="主要導覽">
+      <a href="#home" aria-current="location">遊戲首頁</a>
+      <a href="#atlas">世界導覽</a>
+      <a href="#partners">旅人與寵物</a>
+      <a href="#handbook">玩法手札</a>
+      <a href="#gallery">實機畫廊</a>
+    </nav>
+    <a class="back" href="../../?view=game-hub"><svg class="ic left"><use href="#arrow"/></svg>返回遊戲館</a>
+    <button id="menu" aria-expanded="false" aria-controls="links" aria-label="展開導覽"><svg class="ic"><use href="#navicon"/></svg></button>
+  </div>
+</header>
+<main>
+<section class="hero" id="home" aria-label="遊戲首頁">
+  <img class="keyart" alt="一隻披著星紋披風的橘貓，坐在晨曦花都上方的石橋，望向湖水與山城瀑布。" src="media/harbor.webp" width="1672" height="941" fetchpriority="high">
+  <div class="motes" aria-hidden="true"></div>
+  <div class="intro">
+    <h1><img alt="無垠紀元：四方之境" width="1150" height="410" src="media/title.webp" fetchpriority="high"></h1>
+    <p>遇見一隻小夥伴，走遍四方之境。</p>
+    <div class="hero-actions">
+      <a href="#atlas" class="gilt"><svg class="ic"><use href="#compass"/></svg>探索世界</a>
+      <button class="film" data-film><span class="ring"><svg class="ic"><use href="#play"/></svg></span>觀看實機</button>
     </div>
-  </header>
-  <main class="wrap">
-    <section class="download" aria-labelledby="downloads">
-      <div class="row">
-        <h2 id="downloads">下載遊戲</h2>
-        <button type="button" id="refresh" disabled>重新檢查</button>
-      </div>
-      <p id="status" role="status">正在確認最新版本…</p>
-      <noscript>請開啟瀏覽器的 JavaScript，再重新載入以檢查最新版。</noscript>
-      <div class="versions">
-        <a id="windows" aria-disabled="true" referrerpolicy="no-referrer">
-          <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M2 5 14 3.3V15H2zm14-2L30 1v14H16zM2 17h12v11.7L2 27zm14 0h14v14l-14-2z"/></svg>
-          <span><b>Windows</b><small>x64 · EXE</small></span>
-          <span class="version">檢查中</span>
-        </a>
-        <a id="android" aria-disabled="true" referrerpolicy="no-referrer">
-          <svg aria-hidden="true" viewBox="0 0 32 32"><path fill-rule="evenodd" d="M1 25A15 15 0 0 1 8 12.3L4.5 6.2a1 1 0 0 1 1.7-1l3.6 6.2a15 15 0 0 1 12.4 0l3.6-6.2a1 1 0 1 1 1.7 1L24 12.3A15 15 0 0 1 31 25ZM9 17a1.6 1.6 0 1 0 0 3.2A1.6 1.6 0 0 0 9 17Zm14 0a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2Z"/></svg>
-          <span><b>Android</b><small>8.0 以上 · ARM64 · APK</small></span>
-          <span class="version">檢查中</span>
-        </a>
-      </div>
-      <details id="files" hidden>
-        <summary>查看檔案大小與 SHA-256 核對碼</summary>
-        <dl id="checksums"></dl>
-      </details>
-      <p class="required"><strong>需更新至最新版才能遊玩。</strong>Windows 請先關閉舊版再執行下載檔。Android 請在原裝置開啟 APK，選擇「更新」。Android 7、僅支援 32 位元或 x86_64 的裝置無法遊玩新版。</p>
-      <aside>
-        <h3>舊版訪客請先保留原裝置資料</h3>
-        <p>請勿解除安裝、清除遊戲資料或刪除舊版存檔。訪客存檔只在本機，請在原裝置直接更新。換裝置或登入 Google 都無法自動找回訪客存檔。若原有超過 3 名角色、使用第 4 格以後的欄位，或有角色等待刪除，新版會保留舊檔並跳過匯入。</p>
-      </aside>
-    </section>
-    <section class="return" aria-labelledby="migrate">
-      <h2 id="migrate">《CxQ 裂界召喚》3D 版舊帳號</h2>
-      <p>請使用舊版已綁定的<strong>同一個 Google 帳號</strong>登入。新版保留原帳號、各角色名稱與貨幣餘額。其餘進度將重新開始，包含等級、寵物、裝備與關卡紀錄。</p>
-      <div class="parcel">
-        <img src="chest.png" alt="" width="247" height="237" loading="lazy">
-        <div>
-          <h3>初代旅人回歸禮</h3>
-          <p>每個已綁定 Google 且有角色的舊帳號只發放一次。回歸禮會寄到舊版最後使用的角色信箱。領取後可在隨身背包使用自選券。</p>
+  </div>
+  <a class="scroll" href="#atlas" aria-label="向下捲動至世界導覽"><svg class="ic"><use href="#next"/></svg></a>
+</section>
+
+<section class="paper chapter" id="atlas">
+  <div class="wrap">
+    <header class="section-heading">
+      <span>WORLD GUIDE</span>
+      <h2>世界導覽</h2>
+      <p>在這款奇幻線上角色扮演遊戲裡，你可以經營莊園、帶隊闖關，也可以約朋友過一整天的樂園假期。<br>從晨曦花都搭上飛行計程車，點選旅圖，決定下一站。</p>
+    </header>
+    <div class="atlas">
+      <div class="map">
+        <img width="1280" height="720" src="media/skyroute.webp" alt="飛行旅圖，花房車站往北是莊園與遺跡，東側是樂園和漁港。" loading="lazy">
+        <div class="pins" aria-label="選擇圖中地點">
+          <a href="#place-0" style="--x:19%;--y:65%"><span>晨曦花都</span></a>
+          <a href="#place-1" style="--x:19%;--y:30%"><span>林間小屋</span></a>
+          <a href="#place-2" style="--x:45%;--y:33%"><span>回音遺跡</span></a>
+          <a href="#place-3" style="--x:74%;--y:31%"><span>星夢樂園</span></a>
+          <a href="#place-4" style="--x:67%;--y:75%"><span>潮汐群灣</span></a>
         </div>
       </div>
-      <dl class="gifts">
-        <div><dt>金幣</dt><dd>500,000</dd></div>
-        <div><dt>鑽石</dt><dd>30,000</dd></div>
-        <div><dt>寵物經驗書</dt><dd>100 本</dd></div>
-        <div><dt>UUR 寵物自選券</dt><dd>2 張</dd></div>
-        <div><dt>時裝自選券</dt><dd>1 張</dd></div>
-        <div><dt>紀念稱號</dt><dd>初代旅人</dd></div>
-      </dl>
-    </section>
-  </main>
-  <footer class="wrap"><a href="../../">CxQ official</a><a href="#downloads">回到下載區 ↑</a></footer>
+      <div class="stops">
+        <img class="cab" src="media/taxi.webp" width="374" height="187" alt="" loading="lazy">
+        <div class="switches" role="group" aria-label="切換目的地">
+          <button data-prev aria-label="前一站"><svg class="ic left"><use href="#next"/></svg></button>
+          <span data-count>01 / 05</span>
+          <button data-next aria-label="下一站"><svg class="ic"><use href="#next"/></svg></button>
+        </div>
+        <div class="places" aria-live="polite">
+          <article id="place-0"><h3>晨曦花都</h3>
+            <p>鐘聲響起，沿著斜坡穿過市集，抬頭能看到另一條街從橋上越過。到露天茶座坐一會兒，再沿花牆走向玻璃花房車站。</p>
+            <p class="tip">找站務員霍伯，就能免費搭車前往各地。</p>
+            <a class="ink-link" href="#partners">認識第一位旅伴</a></article>
+          <article id="place-1"><h3>林間小屋</h3>
+            <p>一條小徑通往你的庭院。早上替作物澆水，收成後回屋子搬動桌椅，把最靠窗的位置留給自己和小夥伴。</p>
+            <p class="tip">房子能擴建到三層，每層都能有自己的風格。</p>
+            <a class="ink-link" href="#garden">翻開莊園手札</a></article>
+          <article id="place-2"><h3>回音遺跡</h3>
+            <p>在地下古城點亮石燈，沿著浮台走進沉沒古城，再上天空遺跡。一路解開古代機關，找出埋藏在石縫間的往事。</p>
+            <p class="tip">帶回遺物鑑定，將喜歡的藏品放上展示架。</p>
+            <a class="ink-link" href="#relic">認識考察路線</a></article>
+          <article id="place-3"><h3>星夢樂園</h3>
+            <p>九座小島由橋梁串起，坐纜車俯瞰園區，或搭環島列車直奔海盜灣。想歇歇腳，就到星果遊戲街試試手氣。</p>
+            <p class="tip">想讓海盜船盪得更高？入座後換到船頭或船尾。</p>
+            <a class="ink-link" href="#park">看看設施怎麼玩</a></article>
+          <article id="place-4"><h3>潮汐群灣</h3>
+            <p>清晨在森林湖泊守著浮標，等潮水漲起，換到珊瑚淺灘拋竿。帶著釣具前往漁港，還能登船到外海尋魚。</p>
+            <p class="tip">留意時段、天氣與今日魚況，同一處水域也會遇到不同魚種。</p>
+            <a class="ink-link" href="#fishing">查看垂釣手札</a></article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="companions chapter" id="partners">
+  <div class="wrap">
+    <header class="section-heading"><span>TRAVEL COMPANIONS</span><h2>旅人與寵物</h2></header>
+    <div class="pair">
+      <div class="about">
+        <h3>從一身喜歡的打扮開始</h3>
+        <p>選好髮型，從六套出發服裡帶走最喜歡的一套。穿上海岸漁夫的水手服，或繫上山谷礦工的腰帶，再替旅人取個名字。</p>
+        <a class="text-link" href="#style">衣櫃與造型</a>
+        <h3>陪牠從幼體長大</h3>
+        <p>到晨曦寵物領養所回答兩個問題，就能從三位夥伴中選一位同行。帶牠出門、用經驗書陪牠練習，看著牠長到自己的成年體型。</p>
+        <p>圖鑑收錄 74 位夥伴。出發前選一隻主寵，搭配兩隻支援寵物，試試攻擊、治療和守護技能的不同組合。</p>
+      </div>
+      <div class="quiz" id="quiz">
+        <img class="seal" src="media/paw.webp" width="78" height="78" alt="" loading="lazy">
+        <div class="quiz-inner">
+          <div class="quiz-title">晨曦寵物領養所</div>
+          <div id="quiz-content" aria-live="polite">
+            <p>兩個小問題，看看你會遇見哪三位旅伴。</p>
+          </div>
+          <p class="fine">官網體驗沿用遊戲配對規則，不會寫入存檔。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper chapter" id="handbook">
+  <div class="wrap">
+    <header class="section-heading"><span>TRAVELER’S JOURNAL</span><h2>玩法手札</h2>
+      <p>今天想出發遠征，還是留在島上過日子？</p>
+    </header>
+    <nav class="topics" aria-label="玩法分類">
+      <a href="#quest">主線遠征</a><a href="#garden">莊園生活</a><a href="#fishing">海島垂釣</a><a href="#mining">礦島採集</a>
+      <a href="#park">樂園遊戲</a><a href="#relic">遺跡考察</a><a href="#style">衣櫃造型</a><a href="#friends">好友與公會</a>
+    </nav>
+    <div class="entries">
+      <article id="quest" class="page">
+        <div class="painting "><img src="media/world.webp" loading="lazy" alt=""><span>01　主線遠征</span></div>
+        <div class="story">
+          <h3>從草原哨站到星海天際</h3>
+          <p>十章遠征，五十場挑戰。在遠征要塞找嚮導里昂選擇章節，確認建議等級。戰鬥中點夥伴頭像換牠上場，或按招式鍵請牠短暫支援。</p>
+          <dl>
+            <dt>先看誰在治療</dt><dd>林間營地的傘菇會替同伴回血。打斷牠的施法，或把敵人引出綠圈，戰況就會不同。</dd>
+            <dt>借地形反擊</dt><dd>面對鹿王，先引導牠朝牆面衝刺，閃身避開，再跳過角擊震波，趁牠停下時出手。</dd>
+            <dt>想練一招？</dt><dd>去試煉競技島西側打木樁，再到北廊闖五道試煉。東側有七位首領，南岸則考驗限時連擊。</dd>
+          </dl>
+        </div>
+      </article>
+      <article id="garden" class="page">
+        <div class="painting tl"><img src="media/village.webp" loading="lazy" alt=""><span>02　莊園生活</span></div>
+        <div class="story">
+          <h3>一棟小屋，四畦田</h3>
+          <p>從林間小屋開始，花一個午後整理自己的庭院。想種更多作物時，田地能從四畦擴到六畦。</p>
+          <dl>
+            <dt>種一季蔬果</dt><dd>到田邊選種播下，澆水等作物成熟，再回來採收。想換位置，移動田畦就能連作物一起搬走。</dd>
+            <dt>布置每一層</dt><dd>房子最多能擴建到三層。逐層換牆面、鋪地板、擺屏風，替餐桌和小床找個好位置。</dd>
+            <dt>留張椅子給朋友</dt><dd>開放好友拜訪，邀請朋友到家裡看看這次的新布置，讀一讀他們留下的話。</dd>
+          </dl>
+        </div>
+      </article>
+      <article id="fishing" class="page">
+        <div class="painting "><img src="media/bay.webp" loading="lazy" alt=""><span>03　海島垂釣</span></div>
+        <div class="story">
+          <h3>跟著魚汛去旅行</h3>
+          <p>潮汐群灣的圖鑑收錄 27 種魚。從溪流、森林湖泊到河口濕地，換個釣點，看看今天能遇到誰。</p>
+          <dl>
+            <dt>先到工寮找織澪買釣竿</dt><dd>對照時段和天氣挑選水域。想釣海魚，可以到珊瑚淺灘試竿，也能從漁港搭船前往外海。</dd>
+            <dt>看標、提竿、收線</dt><dd>等魚咬鉤再提竿。魚兒掙扎時留意張力，適時放鬆，等牠游慢了再收線。想歇手也能自動垂釣。</dd>
+            <dt>帶著收穫回港</dt><dd>到魚市找汐禾，核對今日漁獲委託，把需要的魚留好，其餘漁獲可以出售或帶去交易城。</dd>
+          </dl>
+        </div>
+      </article>
+      <article id="mining" class="page">
+        <div class="painting bl"><img src="media/village.webp" loading="lazy" alt=""><span>04　礦島採集</span></div>
+        <div class="story">
+          <h3>坐升降梯深入星晶礦島</h3>
+          <p>在海灣礦鎮找鎬川買好礦鎬，搭乘升降梯，進入自己的私人礦區。從普通礦坑下探水晶洞窟，深處還有熔岩礦層和深層古礦。</p>
+          <dl>
+            <dt>選一條礦路</dt><dd>出站後，搭礦車往東站、中站或西站，沿著坑道尋找想採集的礦脈。</dd>
+            <dt>揮鎬採集</dt><dd>在礦點旁開始採礦，記得保持在線。離開礦島，採集也會停止，動身前記得看看背包裡的收穫。</dd>
+            <dt>回鎮加工</dt><dd>想把原礦加工就去找燧岩，想做買賣則去找瑪璐。也可以把多採的礦物帶到雲帆交易城寄售。</dd>
+          </dl>
+        </div>
+      </article>
+      <article id="park" class="page">
+        <div class="painting br"><img src="media/village.webp" loading="lazy" alt=""><span>05　星夢樂園</span></div>
+        <div class="story">
+          <h3>九座島，從哪一站下車？</h3>
+          <p>搭環島列車或纜車，去玩雙龍雲霄飛車、激流瀑布和迷你高爾夫。海盜灣的星潮巨艦有 32 席，兩端盪得最高。</p>
+          <dl>
+            <dt>入座與換位</dt><dd>乘坐設施入座後最多等候 5 秒，滿員就提早出發。準備時可以換座，沒配到人也能自己玩。</dd>
+            <dt>星果遊戲街</dt><dd>投 1 枚星果幣玩一次娃娃機。轉動視角看準深度，移動爪子、下爪，成功把布偶送進取物口就能帶走。</dd>
+            <dt>古堡與馬戲團</dt><dd>幽靈古堡十二館的路線隨機變化，記得看路標。玩雙環接力時，看綺霞或晴藍手上的金環，跑進對應光圈，點亮八盞燈。</dd>
+          </dl>
+        </div>
+      </article>
+      <article id="relic" class="page">
+        <div class="painting "><img src="media/portal.webp" loading="lazy" alt=""><span>06　遺跡考察</span></div>
+        <div class="story">
+          <h3>聽石門後的回音</h3>
+          <p>回音遺跡有五處考察地。走入地下古城與森林神殿，越過沉沒古城的水道，再去沙漠石殿、天空遺跡尋找線索。</p>
+          <dl>
+            <dt>解讀機關</dt><dd>留意日曜編鐘的順序、星軌天儀的位置和潮汐水輪的變化。每一處謎題都藏在眼前的環境裡。</dd>
+            <dt>走過水道</dt><dd>觀察移動平台接近岸邊的時機，等腳下站穩，再往下一段橋面移動。</dd>
+            <dt>帶回一件往事</dt><dd>考察帶回的遺物可以鑑定、收藏和展示。想繼續追查海底的故事，還有獨立的海藏殿支線。</dd>
+          </dl>
+        </div>
+      </article>
+      <article id="style" class="page">
+        <div class="painting "><img src="media/studio.webp" loading="lazy" alt=""><span>07　衣櫃造型</span></div>
+        <div class="story">
+          <h3>把今天穿成喜歡的樣子</h3>
+          <p>隨時打開衣櫃，從帽子、眼鏡到鞋履、背飾和手持裝飾，分開挑選 18 個部位的單品。髮型另有自己的欄位。</p>
+          <dl>
+            <dt>自由混搭</dt><dd>上衣和下身能各自換穿。選擇連身裝會蓋過這兩個部位，換回分件時再搭配。</dd>
+            <dt>試穿再出門</dt><dd>旋轉、拉近角色，切換走路、跑步或坐下等試穿動作。把喜歡的組合存進六組穿搭，下次直接換上。</dd>
+            <dt>找花都職人</dt><dd>到錦瑟服裝店的髮型屋找綺梳換髮色，找芙璃調整五官。想替衣物換色，找靛青挑選主色、副色與飾邊，解鎖後就能重複使用。</dd>
+          </dl>
+        </div>
+      </article>
+      <article id="friends" class="page">
+        <div class="painting tr"><img src="media/gate.webp" loading="lazy" alt=""><span>08　好友與公會</span></div>
+        <div class="story">
+          <h3>在花都相識，在四方重逢</h3>
+          <p>一個人也能出發。想找人同行時，邀請同一張地圖上的旅人或好友，組成兩到四人的小隊一起遠征。</p>
+          <dl>
+            <dt>日常拜訪</dt><dd>經過好友同意，就能進入對方的小屋。看看新種的菜、剛布置的客廳，離開前留下一句問候。</dd>
+            <dt>雲帆交易城</dt><dd>到中央織毯找個位置擺攤，或把允許交易的漁獲與礦物交給商店寄售，寄售期為 24 小時。</dd>
+            <dt>晴藤會館</dt><dd>在大廳找梧桐成立或加入公會，透過捐款經營領地。會長能安排庭院布置和更換建築，替大家留個聚會的地方。</dd>
+          </dl>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="gallery chapter" id="gallery">
+  <div class="wrap">
+    <header class="section-heading"><span>IN GAME</span><h2>實機畫廊</h2>
+      <p>點選畫面放大欣賞。以下為開發期間的遊戲實拍，介面與內容可能隨版本調整。</p>
+    </header>
+    <div class="shots">
+      <button class="shot" aria-label="放大晨曦花都，鐘樓廣場"><img loading="lazy" src="media/town.webp" width="1280" height="720" alt="晨曦花都 · 鐘樓廣場"><span>鐘樓廣場<svg class="ic"><use href="#enlarge"/></svg></span></button>
+      <button class="shot" aria-label="放大旅人衣櫃，試穿新衣"><img loading="lazy" src="media/wardrobe.webp" width="1280" height="720" alt="旅人衣櫃 · 試穿新衣"><span>試穿新衣<svg class="ic"><use href="#enlarge"/></svg></span></button>
+      <button class="shot" aria-label="放大林間小屋，庭院農田"><img loading="lazy" src="media/yard.webp" width="1280" height="720" alt="林間小屋 · 庭院農田"><span>庭院農田<svg class="ic"><use href="#enlarge"/></svg></span></button>
+      <button class="shot" aria-label="放大小鎮日常，午後茶座"><img loading="lazy" src="media/rest.webp" width="1280" height="720" alt="小鎮日常 · 午後茶座"><span>午後茶座<svg class="ic"><use href="#enlarge"/></svg></span></button>
+      <button class="shot" aria-label="放大潮汐群灣，海邊垂釣"><img loading="lazy" src="media/fishing.webp" width="1280" height="720" alt="潮汐群灣 · 海邊垂釣"><span>海邊垂釣<svg class="ic"><use href="#enlarge"/></svg></span></button>
+      <button class="shot" aria-label="放大星晶礦島，礦脈採集"><img loading="lazy" src="media/mine.webp" width="1280" height="720" alt="星晶礦島 · 礦脈採集"><span>礦脈採集<svg class="ic"><use href="#enlarge"/></svg></span></button>
+      <button class="shot" aria-label="放大星夢樂園，海盜船"><img loading="lazy" src="media/ship.webp" width="1280" height="720" alt="星夢樂園 · 海盜船"><span>海盜船<svg class="ic"><use href="#enlarge"/></svg></span></button>
+      <button class="shot" aria-label="放大主線遠征，迎戰傘菇"><img loading="lazy" src="media/fight.webp" width="1280" height="720" alt="主線遠征 · 迎戰傘菇"><span>迎戰傘菇<svg class="ic"><use href="#enlarge"/></svg></span></button>
+    </div>
+    <button data-film class="film"><span class="ring"><svg class="ic"><use href="#play"/></svg></span>觀看旅人動作實錄</button>
+  </div>
+</section>
+
+<section class="faq chapter paper" id="start">
+  <div class="wrap">
+    <header class="section-heading"><span>FIRST STEPS</span><h2>新手問路</h2></header>
+    <details open><summary>第一次抵達花都，先做什麼？</summary>
+      <p>創好旅人後，去晨曦寵物領養所認識第一位夥伴。喜歡冒險就從草原哨站出發，想悠閒一點可以先回林間小屋種菜，或到玻璃花房車站搭車去海島。</p></details>
+    <details><summary>職業、武器和轉職怎麼選？</summary>
+      <p>旅人有十個職系、三十種職業與八種武器。以林地系為例，藤術師持杖施術，林地遊俠用獵弓，棘槍衛持長槍。創角時可以試招，達到 15 級後，到東丘學院找星書通過試煉，就能在同系內轉職。</p>
+      <table><caption>十個職系與慣用武器</caption><tbody>
+      <tr><th scope="row">林地</th><td>藤術師<small>法杖</small></td><td>林地遊俠<small>獵弓</small></td><td>棘槍衛<small>長槍</small></td></tr>
+      <tr><th scope="row">晨光</th><td>晨光騎士<small>長劍</small></td><td>引路人<small>法杖</small></td><td>天弓手<small>獵弓</small></td></tr>
+      <tr><th scope="row">守望</th><td>守門人<small>戰鎚</small></td><td>護衛<small>長槍</small></td><td>救援手<small>巨劍</small></td></tr>
+      <tr><th scope="row">調和</th><td>藥師<small>法杖</small></td><td>樂師<small>獵弓</small></td><td>武僧<small>拳套</small></td></tr>
+      <tr><th scope="row">慶典</th><td>鼓手<small>戰鎚</small></td><td>彩球手<small>拳套</small></td><td>煙火師<small>法杖</small></td></tr>
+      <tr><th scope="row">巧藝</th><td>投幣手<small>雙刀</small></td><td>巧匠<small>戰鎚</small></td><td>疾弓手<small>獵弓</small></td></tr>
+      <tr><th scope="row">刻印</th><td>記錄師<small>法杖</small></td><td>刻印師<small>長劍</small></td><td>鐘匠<small>戰鎚</small></td></tr>
+      <tr><th scope="row">巡夜</th><td>夜行者<small>雙刀</small></td><td>巡夜人<small>法杖</small></td><td>月刃使<small>巨劍</small></td></tr>
+      <tr><th scope="row">潮汐</th><td>潮汐使<small>法杖</small></td><td>渡船人<small>長槍</small></td><td>弦樂師<small>獵弓</small></td></tr>
+      <tr><th scope="row">星象</th><td>織夢師<small>獵弓</small></td><td>幻術師<small>法杖</small></td><td>星象師<small>法杖</small></td></tr>
+      </tbody></table></details>
+    <details><summary>除了主線，還能去哪裡練習戰鬥？</summary>
+      <p>到星脈原野巡獵，在不同地貌間尋找對手。想專心練招，可以從晨曦花都的榮耀競技館前往試煉競技島，從木樁練習開始，再挑戰首領與限時連擊。</p></details>
+    <details><summary>寵物會一直長大嗎？</summary>
+      <p>寵物從 0 級幼體開始長大，20 級達到該品種的成年體型，之後不再變大。你仍能培養技能、提升品階。到寵物特訓場找栗夏安排隊伍，想認識新夥伴，也能到星卵召喚館找螢禾，先查看各種夥伴的召喚機率。</p></details>
+    <details><summary>衣物、家具與隨身道具分別放在哪裡？</summary>
+      <p>服飾收在衣櫃，家具回莊園後從家具櫃取用，寵物經驗書與採集材料等道具則在背包中。想換穿搭，直接開衣櫃就行。</p></details>
+    <details><summary>買家具、製作裝備、存倉和拍照要找誰？</summary>
+      <p>到梨音家具鋪試坐和挑選家具。想製作裝備或強化武器，到星鑄工坊找爐嵐。旅人達到 10 級後，可找星隙郵筒右側的晴安存取寵物與適用時裝。想留下旅途紀念，就到光影攝影館找澄映取景，拍好的照片收在「我的旅人」裡的旅行相簿。</p></details>
+    <details><summary>哪些玩法需要連線？</summary>
+      <p>主線可以獨自挑戰。與其他旅人組隊、交易和使用公會服務時，請先登入 Google 帳號並保持連線。官網上的領養所體驗不需登入。</p></details>
+  </div>
+</section>
+</main>
+<footer>
+  <a href="#home" class="to-top"><svg class="ic"><use href="#next"/></svg>回到頂端</a>
+  <p><img src="media/star.webp" width="32" height="32" alt=""> 無垠紀元：四方之境</p>
+  <a href="../../?view=game-hub">CxQ 遊戲館</a>
+</footer>
+
+<dialog id="viewer" aria-labelledby="caption">
+  <div class="frame">
+    <div class="caption"><span id="caption"></span><button aria-label="關閉" autofocus data-close><svg class="ic"><use href="#close"/></svg></button></div>
+    <div id="player"></div>
+    <div class="switches" id="gallery-controls">
+      <button aria-label="上一張" data-before><svg class="ic left"><use href="#next"/></svg></button>
+      <span id="shot-number" aria-live="polite"></span>
+      <button aria-label="下一張" data-after><svg class="ic"><use href="#next"/></svg></button>
+    </div>
+  </div>
+</dialog>
 </body>
 </html>
