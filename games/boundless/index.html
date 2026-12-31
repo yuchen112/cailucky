@@ -14,8 +14,8 @@
   <meta property="og:image" content="https://yuchen112.github.io/cailucky/games/boundless/media/harbor.webp">
   <link rel="icon" href="media/kitten.webp" type="image/webp">
   <link rel="preload" as="image" href="media/harbor.webp" fetchpriority="high">
-  <link rel="stylesheet" href="boundless.css?v=guide2">
-  <script defer src="world.js?v=guide2"></script>
+  <link rel="stylesheet" href="boundless.css?v=companions3">
+  <script defer src="world.js?v=companions3"></script>
 </head>
 <body>
 <a class="skip" href="#atlas">跳至世界導覽</a>
@@ -122,6 +122,8 @@
         <p>從晨曦寵物領養所選一位夥伴同行。帶牠出門冒險，用經驗書陪牠練習，看著牠長到自己的成年體型。</p>
         <p>圖鑑收錄 74 位夥伴。出發前選一隻主寵，搭配兩隻支援寵物，試試攻擊、治療和守護技能的不同組合。</p>
         <p>遇上強敵時，迷你安哥拉兔能替你恢復生命，英國藍貓會撐起護盾。想搶在對手前面出招，紅貴賓犬的旋舞正好能幫上忙。</p>
+        <button class="gilt" id="take-test" aria-haspopup="dialog" aria-controls="match">測測你的旅伴默契<svg class="ic"><use href="#arrow"/></svg></button>
+        <p class="disclaimer">官網趣味測驗共 10 題，僅供參考，不會發放寵物。</p>
       </div>
       <section class="album" aria-labelledby="starter-pets">
         <img class="seal" src="media/paw.webp" width="78" height="78" alt="" loading="lazy">
@@ -312,6 +314,18 @@
   <p><img src="media/star.webp" width="32" height="32" alt=""> 無垠紀元：四方之境</p>
   <a href="../../?view=game-hub">CxQ 遊戲館</a>
 </footer>
+
+<dialog id="match" aria-labelledby="test-title" aria-describedby="test-notice">
+  <div class="quiz-inner">
+    <div class="quiz-head">
+      <img src="media/paw.webp" width="44" height="44" alt="">
+      <h2 id="test-title">旅伴默契測驗</h2>
+      <button id="close-test" aria-label="關閉測驗" autofocus><svg class="ic"><use href="#close"/></svg></button>
+    </div>
+    <p id="test-notice">官網趣味測驗，不會發放寵物或改動遊戲存檔。</p>
+    <div id="quiz-content" aria-live="polite"></div>
+  </div>
+</dialog>
 
 <dialog id="viewer" aria-labelledby="caption">
   <div class="frame">
