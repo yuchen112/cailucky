@@ -1,17 +1,17 @@
 {
   "windows": {
-    "version": "0.40.51",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.51/CxQ-RiftSummon-Windows-0.40.51.exe",
-    "bytes": 976154112,
-    "sha256": "a8c6713f58d0244625dcfbc78f025d7a33912d28606388c918085475420b4f6c",
-    "notes": "《無垠紀元：四方之境》0.40.51　全新旅人與小貓 App 圖示。調整旅人與人形居民的臉頰、下巴、眼神與笑容，改善面飾隨表情變化時的貼合度。請直接更新並使用原帳號，勿解除安裝或清除資料。Android 需 8.0 以上 ARM64。"
+    "version": "0.40.52",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.52/CxQ-RiftSummon-Windows-0.40.52.exe",
+    "bytes": 1257132032,
+    "sha256": "16e1109ac4b27a6bfd8afb39dcd20358bcc6646e935819497a315cefe892017b",
+    "notes": "《無垠紀元：四方之境》0.40.52　新增戰鬥技能書，可自由配置三招主動技、一招奧義及兩項被動技能。新增職業戰技與武器特效、魔力及藥劑快捷欄，改善連擊、閃避、平台跳躍與關卡結算。請直接更新並使用原帳號，勿解除安裝或清除資料。Android 需 8.0 以上 ARM64。"
   },
   "android": {
-    "version": "0.40.51",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.51/CxQ-RiftSummon-Android-0.40.51.apk",
-    "bytes": 735248602,
-    "sha256": "c253b10d96e538346f877c5a494eb3e455126dc42a7419ccb3440fe802c56d3f",
-    "notes": "《無垠紀元：四方之境》0.40.51　全新旅人與小貓 App 圖示。調整旅人與人形居民的臉頰、下巴、眼神與笑容，改善面飾隨表情變化時的貼合度。請直接更新並使用原帳號，勿解除安裝或清除資料。Android 需 8.0 以上 ARM64。"
+    "version": "0.40.52",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.52/CxQ-RiftSummon-Android-0.40.52.apk",
+    "bytes": 1010675836,
+    "sha256": "2dd46f2ba3a459b4c78059c9d278a4b8cd4bb0a5b577b31ab8d4fdf16170e317",
+    "notes": "《無垠紀元：四方之境》0.40.52　新增戰鬥技能書，可自由配置三招主動技、一招奧義及兩項被動技能。新增職業戰技與武器特效、魔力及藥劑快捷欄，改善連擊、閃避、平台跳躍與關卡結算。請直接更新並使用原帳號，勿解除安裝或清除資料。Android 需 8.0 以上 ARM64。"
   },
   "resources": {
     "base_version": "0.12.9",
