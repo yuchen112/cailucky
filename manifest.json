@@ -1,17 +1,17 @@
 {
   "windows": {
-    "version": "0.40.54",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.54/CxQ-RiftSummon-Windows-0.40.54.exe",
-    "bytes": 1265026048,
-    "sha256": "322e614264752419dce01bdfb8db40aa54860030ade3f0ce70a91ad1d0c385e7",
-    "notes": "《無垠紀元：四方之境》0.40.54　翻開莊園書架挑選小屋與庭院，在莊園背包實景布置，每棟保留各自的擴建與布置。調整服飾、染色、美容、寵物、家具、工坊及公會等價格。新創角贈衣限本人，舊收藏保留。生活收購每帳號每日 7,500 金，未結農款可待領。離線商城購金可選鑽石或彩鑽，每顆 100 金，每日合計限 10 顆。請使用原帳號覆蓋更新，勿解除安裝或清除資料。Android 需 8.0 以上 ARM64。"
+    "version": "0.40.55",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.55/CxQ-RiftSummon-Windows-0.40.55.exe",
+    "bytes": 1265074176,
+    "sha256": "ebc1bb664512c1f44e5038f17b7ec31528c0691fc5fb7d9ebea4685024c5653e",
+    "notes": "《無垠紀元：四方之境》0.40.55　每位旅人都有 8 格表情動作快捷。展開「快捷」點「編輯」，可自由換位、移除及儲存已學會的動作。電腦版探索時可按數字鍵 1 至 8。新增「踢球」及「浪子踢球」，調整原野探索、戰鬥碰撞與隨身換裝。請使用原帳號覆蓋更新，勿解除安裝或清除資料。Android 需 8.0 以上 ARM64。"
   },
   "android": {
-    "version": "0.40.54",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.54/CxQ-RiftSummon-Android-0.40.54.apk",
-    "bytes": 1018913818,
-    "sha256": "c036fe12724ce9f4d03f8b129968ca6c1e00e73f0a5f0da0d35b5893078ea1f7",
-    "notes": "《無垠紀元：四方之境》0.40.54　翻開莊園書架挑選小屋與庭院，在莊園背包實景布置，每棟保留各自的擴建與布置。調整服飾、染色、美容、寵物、家具、工坊及公會等價格。新創角贈衣限本人，舊收藏保留。生活收購每帳號每日 7,500 金，未結農款可待領。離線商城購金可選鑽石或彩鑽，每顆 100 金，每日合計限 10 顆。請使用原帳號覆蓋更新，勿解除安裝或清除資料。Android 需 8.0 以上 ARM64。"
+    "version": "0.40.55",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.55/CxQ-RiftSummon-Android-0.40.55.apk",
+    "bytes": 1019048986,
+    "sha256": "411e6a280880da0cdfb26defc40c7cafeb05381844a48548509e3d857e78fcb1",
+    "notes": "《無垠紀元：四方之境》0.40.55　每位旅人都有 8 格表情動作快捷。展開「快捷」點「編輯」，可自由換位、移除及儲存已學會的動作。電腦版探索時可按數字鍵 1 至 8。新增「踢球」及「浪子踢球」，調整原野探索、戰鬥碰撞與隨身換裝。請使用原帳號覆蓋更新，勿解除安裝或清除資料。Android 需 8.0 以上 ARM64。"
   },
   "resources": {
     "base_version": "0.12.9",
