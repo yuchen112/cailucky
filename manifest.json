@@ -1,17 +1,17 @@
 {
   "windows": {
-    "version": "0.40.53",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.53/CxQ-RiftSummon-Windows-0.40.53.exe",
-    "bytes": 1258171392,
-    "sha256": "885c95673af3afd3625874a87eb152750383a8cb37dbe5b2fef5f4be99461dc7",
-    "notes": "《無垠紀元：四方之境》0.40.53　試煉競技島南側新增懸橋教練陪練，可自由追擊、跳台、穿層與倒地受身。更新主線副本高低地形、怪物追擊及技能特效，重整官方商城與預覽。教練陪練不計積分，雲端商城僅開放預覽。請直接覆蓋更新並使用原帳號，勿解除安裝或清除資料。Android 需 8.0 以上 ARM64。"
+    "version": "0.40.54",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.54/CxQ-RiftSummon-Windows-0.40.54.exe",
+    "bytes": 1265026048,
+    "sha256": "322e614264752419dce01bdfb8db40aa54860030ade3f0ce70a91ad1d0c385e7",
+    "notes": "《無垠紀元：四方之境》0.40.54　翻開莊園書架挑選小屋與庭院，在莊園背包實景布置，每棟保留各自的擴建與布置。調整服飾、染色、美容、寵物、家具、工坊及公會等價格。新創角贈衣限本人，舊收藏保留。生活收購每帳號每日 7,500 金，未結農款可待領。離線商城購金可選鑽石或彩鑽，每顆 100 金，每日合計限 10 顆。請使用原帳號覆蓋更新，勿解除安裝或清除資料。Android 需 8.0 以上 ARM64。"
   },
   "android": {
-    "version": "0.40.53",
-    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.53/CxQ-RiftSummon-Android-0.40.53.apk",
-    "bytes": 1011919972,
-    "sha256": "b1d136a0cc4e84565d8df3afa7b5ff8521fe4d6c6ffb2d4b7bdbc61055f7830e",
-    "notes": "《無垠紀元：四方之境》0.40.53　試煉競技島南側新增懸橋教練陪練，可自由追擊、跳台、穿層與倒地受身。更新主線副本高低地形、怪物追擊及技能特效，重整官方商城與預覽。教練陪練不計積分，雲端商城僅開放預覽。請直接覆蓋更新並使用原帳號，勿解除安裝或清除資料。Android 需 8.0 以上 ARM64。"
+    "version": "0.40.54",
+    "url": "https://github.com/yuchen112/cailucky/releases/download/v0.40.54/CxQ-RiftSummon-Android-0.40.54.apk",
+    "bytes": 1018913818,
+    "sha256": "c036fe12724ce9f4d03f8b129968ca6c1e00e73f0a5f0da0d35b5893078ea1f7",
+    "notes": "《無垠紀元：四方之境》0.40.54　翻開莊園書架挑選小屋與庭院，在莊園背包實景布置，每棟保留各自的擴建與布置。調整服飾、染色、美容、寵物、家具、工坊及公會等價格。新創角贈衣限本人，舊收藏保留。生活收購每帳號每日 7,500 金，未結農款可待領。離線商城購金可選鑽石或彩鑽，每顆 100 金，每日合計限 10 顆。請使用原帳號覆蓋更新，勿解除安裝或清除資料。Android 需 8.0 以上 ARM64。"
   },
   "resources": {
     "base_version": "0.12.9",
